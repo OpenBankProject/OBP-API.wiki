@@ -26,33 +26,23 @@ At time of writing, the current **stable** API version is [1.2.1](https://github
 During the authentication process, the user is redirected by the client application to login and grant access. For the sandbox you can use the following credentials:
 	
 
-    "email":"joe.bloggs@example.com"
-    "password":"qwerty"
+    joe.bloggs@example.com / qwerty
 
+    robert.x.d.n@example.com / 8596d7de
 
-    "email":"robert.x.d.n@example.com"
-    "password":"8596d7de"
+    susan.x.d.n@example.com / c979bc0f
 
-    "email":"susan.x.d.n@example.com"
-    "password":"c979bc0f"
+    anil.x.d.n@example.com / 3597ea23
 
-    "email":"anil.x.d.n@example.com"
-    "password":"3597ea23"
+    ellie.x.d.n@example.com / b1db8ad6
 
-    "email":"ellie.x.d.n@example.com"
-    "password":"b1db8ad6"
+    robert.y.f.n@example.com / 6392db56
 
-    "email":"robert.y.f.n@example.com"
-    "password":"6392db56"
+    susan.y.f.n@example.com / 437061c4
 
-    "email":"susan.y.f.n@example.com"
-    "password":"437061c4"
+    anil.y.f.n@example.com / f7de9f2b
 
-    "email":"anil.y.f.n@example.com"
-    "password":"f7de9f2b"
-
-    "email":"ellie.y.f.n@example.com"
-    "password":"a2354110"
+    ellie.y.f.n@example.com / a2354110
 
 
 
