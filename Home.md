@@ -22,13 +22,13 @@ Customer facing retail banking and fintech applications for consumers, SMEs, ass
 [https://apisandbox.openbankproject.com/obp/v1.4.0](https://apisandbox.openbankproject.com/obp/v1.4.0)
 
 ####API Explorer:
-Use the [OBP API Explorer](https://sofisandbox.openbankproject.com/api-explorer) to browse and test the API.
+Use the [OBP API Explorer](https://apiexplorersandbox.openbankproject.com) to browse and test the API.
 
 
 
 ####This OBP instance contains simulated test accounts for test banks: 
-* [Bank X](https://sofisandbox.openbankproject.com/api-explorer?bank_id=obp-bankx-n)
-* [Bank Y](https://sofisandbox.openbankproject.com/api-explorer?bank_id=obp-bankx-y) 
+* [Bank X](https://apiexplorersandbox.openbankproject.com/?bank_id=obp-bankx-n)
+* [Bank Y](https://apiexplorersandbox.openbankproject.com/?bank_id=obp-banky-n) 
 
 ####Public Data
 Some sandbox data has a public view available, which does not require OAuth to access. For example, here is a list of transactions: 
