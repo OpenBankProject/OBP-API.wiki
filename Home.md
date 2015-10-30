@@ -21,11 +21,14 @@ https://apiexplorersandbox.openbankproject.com
 
 https://sofisandbox.openbankproject.com/
 
-4) Example bank customer login:
+Now,
 
-Robert, married, retired 63, no mortgage runs a charity has savings.
+A) Register as a developer using 1 above.
 
-robert.x.d.n@example.com / 8596d7de 
+B) Build your App.. See the SDKs below to help you!
+
+C) Logout and login as an Example Bank Customer e.g. robert.x.d.n@example.com / 8596d7de (see more logins below)
+
 
 The logins *above and below* are valid for *all three* services since 2 and 3 above are Apps that authenticate against the API using OAuth just like any other App.
 
