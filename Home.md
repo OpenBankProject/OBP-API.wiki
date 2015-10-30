@@ -11,13 +11,11 @@ There are three services of interest when using the OBP sandbox
 
 https://apisandbox.openbankproject.com/
 
-2) The API Explorer:
-- It's better to use this domain rather than other links to similar pages:
+2) The API Explorer (better to use this domain rather than other links to similar pages):
 
 https://apiexplorersandbox.openbankproject.com
 
-3) Social Finance:
-(This app can be used to browse the accounts, transactions, edit counterparties etc.)
+3) Social Finance (An app to browse the transactions, edit counterparties etc.):
 
 https://sofisandbox.openbankproject.com/
 
@@ -30,7 +28,7 @@ B) Build your App.. See the SDKs below to help you!
 C) Logout and login as an Example Bank Customer e.g. robert.x.d.n@example.com / 8596d7de (see more logins below)
 
 
-The logins *above and below* are valid for *all three* services since 2 and 3 above are Apps that authenticate against the API using OAuth just like any other App.
+The logins above and below are valid for *all three* services since 2 and 3 above are Apps that authenticate against the API using OAuth just like any other App.
 
 Note that developers register yourselves as developers (to get your API keys), so once you have done that, you should *logout* and *login as a customer* in order to see some transaction data.
 
