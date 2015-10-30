@@ -1,27 +1,170 @@
-Welcome to the OBP-API wiki!
+####Hello!
 
-* [REST API V1.2.1 Stable](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.2.1)
+This is the **General** OBP API sandbox.
+ 
 
-* [Sandbox](https://github.com/OpenBankProject/OBP-API/wiki/Sandbox)
+####Overview
+Open Bank Project is an open source API for banks providing a common RESTful interface for developers to build customer facing applications. You can use it as a flexible toolbox of data and services to help realise (a.k.a. hack!) your ideas together. For the hackathons, developers have access to *simulated* transaction data for imaginary customers.   
 
-* [Overview diagram of OBP Architecture](https://github.com/OpenBankProject/OBP-API/wiki/Open-Bank-Project-Architecture)
+####What sort of applications can I build with the OBP API?
+Customer facing retail banking and fintech applications for consumers, SMEs, associations, charities, governments and NGOs; including (but not limited to!) Personal Finance Management (PFM) Solutions, online accounting integration, financial widgets, Savings Apps, Education Apps, Gamification, Peace of Mind Apps, Transparency Apps, Crowd funding, on boarding, CRM etc.. 
 
-* [OAuth 1.0a Server](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-1.0-Server)
+####What data and services can I access?
+* Account information, balance and transaction history of multiple bank accounts
+* Enrich bank transactions with metadata (tags, comments, urls and geolocation) for example to link a receipt or video to a transaction
+* Create/Access different views on accounts. Each view grants a subset of the data to a restricted group of users. For example, a customer could offer special views on his account to his accountants, auditors or regulators. A charity might open their accounts to the public
+* Initiate payments
+* Access Customer messages
+* Access data related to branches, ATMs and financial products
 
-####Application registration
-OBP protected resources use OAuth. You can use one of our sandboxes [(register here)](https://apisandbox.openbankproject.com/consumer-registration) to test.
-You will get a consumer key and consumer secret for the calls requiring OAuth authentication.
+
+####API Endpoint:
+[https://apisandbox.openbankproject.com/obp/v1.4.0](https://apisandbox.openbankproject.com/obp/v1.4.0)
+
+####API Explorer:
+Use the [OBP API Explorer](https://sofisandbox.openbankproject.com/api-explorer) to browse and test the API.
+
+
+
+####This OBP instance contains simulated test accounts for test banks: 
+* [Bank X](https://sofisandbox.openbankproject.com/api-explorer?bank_id=obp-bankx-n)
+* [Bank Y](https://sofisandbox.openbankproject.com/api-explorer?bank_id=obp-bankx-y) 
+
+####Public Data
+Some sandbox data has a public view available, which does not require OAuth to access. For example, here is a list of transactions: 
+https://apisandbox.openbankproject.com/obp/v1.2.1/banks/rbs/accounts/savings-kids-john/public/transactions
+
+
+####Important Note to Developers:
+In order to build and test your Apps, you will use **two** different logins:
+
+* 1) Your developer login to get your API keys (see Application registration below)
+* 2) One or more simulated customer logins to access transaction data etc. (See customer logins below)
+
+
+####Application registration 
+Please register your application [here](https://apisandbox.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** authentication.
+
 
 ####OAuth
-The best way to get started with OBP and OAuth is probably to fork one of our Starter SDKs. They take care of the basic OAuth flow:
+To get started with OBP and OAuth we recommend you use (and fork) one of our Starter SDKs / snippets:
 
-* [Hello-OBP-OAuth1.0a-Python](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Python)
-* [Hello-OBP-OAuth1.0a-Django](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Django)
-* [Hello-OBP-OAuth1.0a-Node](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Node)
-* [Hello-OBP-OAuth1.0a-Mac](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Mac)
-* [Hello-OBP-OAuth1.0a-IOS](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-IOS)
-* [Hello-OBP-OAuth1.0a-Android](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Android)
+* [Python](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Python)
+* [Django](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Django)
+* [Node](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Node)
+* [Mac](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Mac)
+* [IOS](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-IOS)
+* [Android](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Android)
+* [PHP](https://github.com/solonas/OBP-PHP-HelloWorld)
+* [C#](http://obp.sckhoo.com/obpwalkthrough/Page5_accesingprotectedresources.aspx)
+ 
+**Note**: Make sure you use the correct domain in all calls i.e. ***apisandbox.openbankproject.com*** !
 
-We're sometimes asked about OAuth 1 and 2. So far we stick with OAuth 1.0a because it's stable ([RFC](https://tools.ietf.org/html/rfc5849)) is used by the likes of Twitter and Mastercard and according to the lead author of OAuth is more secure than OAuth2. For more info, see [OAuth 2 and the road to hell](http://hueniverse.com/2012/07/26/oauth-2-0-and-the-road-to-hell/) or [this stack overflow article](http://stackoverflow.com/questions/4113934/how-is-oauth-2-different-from-oauth-1)
+####FAQ:
+
+*   Q: I'm getting a 401 even if I enter the right consumer key and secret. Is the endpoint: rbs...  ?
+
+    A: No, its apisandbox.openbankproject.com
+
+*   Q: I'm getting 404's / errors
+
+    A: Avoid trailing slashes:
+
+    https://apisandbox.openbankproject.com/obp/v1.4.0
+    200 OK
+
+    https://apisandbox.openbankproject.com/obp/v1.4.0/
+    404 Not Found
+
+    https://apisandbox.openbankproject.com/obp/v1.4.0/banks
+    200 OK
+
+    https://apisandbox.openbankproject.com/obp/v1.4.0/banks/
+    200 OK {"error":"error"}
+
+    https://apisandbox.openbankproject.com/obp/v1.4.0/banks/rbs-rbs-c
+    200 OK
+
+    https://apisandbox.openbankproject.com/obp/v1.4.0/banks/rbs-rbs-c/
+    404 Not Found
+
+*   Q: I'm getting 404s when POSTing
+
+    A: Check you have the correct JSON body, headers and encoding. If in doubt, see an example [here](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Python/blob/master/hello_payments.py) 
+
+*   Q: Why am I not seeing any data for the test user?
+
+    A: Make sure you are using the correct bank_id/account_id for the user. Use the OBP API Explorer to [check](https://sofisandbox.openbankproject.com/api-explorer)
+
+*   Q: It still doesn't work. Why?
+
+    A: Double check parameters are spelt correctly (including http vs https etc.)
+
+    A: Check your encoding (use UTF8)
+
+ 
+
+Technical details about the OAuth flow including getting a request token, redirecting the user, getting an access token and accessing protected resources are available [here](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-1.0-Server). Please ask us (see below) if you are stuck with this. Also you may like to [use this tutorial on OAuth](http://obp.sckhoo.com/)
+
+
+####API documentation
+* For the current **stable** API version [see 1.2.1](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.2.1). 
+
+* For the latest draft [see 1.4.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.4.0)
+
+
+* Try the [OBP API Explorer](https://sofisandbox.openbankproject.com/api-explorer) to browse and test the API.
+
+
+####Customer logins
+
+During the OAuth login, the user of your app will be asked for a customer username/password.
+
+Here are some simulated customer logins to test your App / OAuth flow:
+
+    
+    joe.bloggs@example.com / qwerty
+    
+	Robert, married, retired 63, no mortgage runs a charity has savings.
+    robert.x.d.n@example.com / 8596d7de
+
+	Susan 39 single mum of two  works a admin job. Rents.
+    susan.x.d.n@example.com / c979bc0f
+
+	Anil, single 21 has his own business, owns a house, nice car and disposable income.
+    anil.x.d.n@example.com / 3597ea23
+
+	Ellie 26, works in retail, married. Husband has good job. Her money is all for luxuries.
+    ellie.x.d.n@example.com / b1db8ad6
+
+    robert.y.f.n@example.com / 6392db56
+
+    susan.y.f.n@example.com / 437061c4
+
+    anil.y.f.n@example.com / f7de9f2b
+
+    ellie.y.f.n@example.com / a2354110
+    
+    
+
+
+
+To get different logins just for you / your team please ask a member of the Open Bank Project team. 
+
+You can use this [application](https://sofisandbox.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/passwords).
+
+####Questions / Contact?
+
+
+* To contact Open Bank Project use:
+
+    Email: contact@openbankproject.com 
+ 		
+    Twitter: **[@OpenBankProject](https://twitter.com/openbankproject)**
+
+    Slack: [openbankproject.slack.com/](https://openbankproject.slack.com/) Please email or tweet us for access
+
+ 
+
 
 
