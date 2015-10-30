@@ -29,6 +29,41 @@ login: joe.bloggs@example.com
 <br />
 password: qwerty
 
+`
+    "email":"robert.x.d.n@example.com",
+    "password":"8596d7de",
+    "display_name":"Robert X.D.N"
+
+    "email":"susan.x.d.n@example.com",
+    "password":"c979bc0f",
+    "display_name":"Susan X.D.N"
+
+    "email":"anil.x.d.n@example.com",
+    "password":"3597ea23",
+    "display_name":"Anil X.D.N"
+
+    "email":"ellie.x.d.n@example.com",
+    "password":"b1db8ad6",
+    "display_name":"Ellie X.D.N"
+
+    "email":"robert.y.f.n@example.com",
+    "password":"6392db56",
+    "display_name":"Robert Y.F.N"
+
+    "email":"susan.y.f.n@example.com",
+    "password":"437061c4",
+    "display_name":"Susan Y.F.N"
+
+    "email":"anil.y.f.n@example.com",
+    "password":"f7de9f2b",
+    "display_name":"Anil Y.F.N"
+
+    "email":"ellie.y.f.n@example.com",
+    "password":"a2354110",
+    "display_name":"Ellie Y.F.N"
+
+`
+
 6. ####Social Finance Application
 The sandbox data is also available through a web application called Social Finance Application [here](https://sofisandbox.openbankproject.com/) and the default user credentials are the same as above.
 
