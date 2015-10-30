@@ -30,7 +30,7 @@ Use the [OBP API Explorer](https://sofisandbox.openbankproject.com/api-explorer)
 * [Bank X](https://sofisandbox.openbankproject.com/api-explorer?bank_id=obp-bankx-n)
 * [Bank Y](https://sofisandbox.openbankproject.com/api-explorer?bank_id=obp-bankx-y) 
 
-1. ####Public Data
+####Public Data
 Some sandbox data has a public view available, which does not require OAuth to access. For example, here is a list of transactions: 
 https://apisandbox.openbankproject.com/obp/v1.2.1/banks/rbs/accounts/savings-kids-john/public/transactions
 
@@ -150,12 +150,10 @@ Here are some simulated customer logins to test your App / OAuth flow:
 
 To get different logins just for you / your team please ask a member of the Open Bank Project team. 
 
-You can use this [application](https://sofisandbox.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
+You can use this [application](https://sofisandbox.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/passwords).
 
 ####Questions / Contact?
-* For questions about the hackathon events please see:
- 
- 		http://www.hackmakethebank.com/
+
 
 * To contact Open Bank Project use:
 
