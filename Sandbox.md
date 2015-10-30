@@ -25,6 +25,7 @@ At time of writing, the current **stable** API version is [1.2.1](https://github
 5. ####Data access
 During the authentication process, the user is redirected by the client application to login and grant access. For the sandbox you can use the following credentials:
 	
+
 ```
 
     joe.bloggs@example.com / qwerty
@@ -45,7 +46,9 @@ During the authentication process, the user is redirected by the client applicat
 
     ellie.y.f.n@example.com / a2354110
 
+
 ```
+
 
 6. ####Social Finance Application
 The sandbox data is also available through a web application called Social Finance Application [here](https://sofisandbox.openbankproject.com/) and the default user credentials are the same as above.
