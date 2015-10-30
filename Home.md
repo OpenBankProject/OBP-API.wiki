@@ -1,6 +1,28 @@
 ####Hello!
 
 Welcome. This page is about the **General** OBP API sandbox.
+
+
+####TL;DR
+
+
+1) The actual OBP API:
+https://apisandbox.openbankproject.com/
+
+2) The API Explorer:
+- It's better to use this domain rather than other links to similar pages:
+https://apiexplorersandbox.openbankproject.com
+
+3) Social Finance:
+(This app can be used to browse the accounts, transactions, edit counterparties etc.)
+https://sofisandbox.openbankproject.com/
+
+
+The logins *below* valid for *all three* services since 2 and 3 are Apps that authenticate against the API using OAuth just like any other App.
+
+Note that developers register your selves as developers (to get your API keys), so once you have done that, you should *logout* and *login as a customer* in order to see some transaction data.
+
+
  
 
 ####Overview
