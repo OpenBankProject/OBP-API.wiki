@@ -29,7 +29,11 @@ login: joe.bloggs@example.com
 <br />
 password: qwerty
 
-`
+<br />
+or use the following:
+	
+
+
     "email":"robert.x.d.n@example.com",
     "password":"8596d7de",
     "display_name":"Robert X.D.N"
@@ -62,7 +66,8 @@ password: qwerty
     "password":"a2354110",
     "display_name":"Ellie Y.F.N"
 
-`
+
+
 
 6. ####Social Finance Application
 The sandbox data is also available through a web application called Social Finance Application [here](https://sofisandbox.openbankproject.com/) and the default user credentials are the same as above.
