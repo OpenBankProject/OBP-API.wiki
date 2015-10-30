@@ -25,14 +25,10 @@ A) Register as a developer using 1 above.
 
 B) Build your App.. See the SDKs below to help you!
 
-C) Logout and login as an Example Bank Customer e.g. robert.x.d.n@example.com / 8596d7de (see more logins below)
+C) (Logout and) Login as an Example Bank Customer e.g. robert.x.d.n@example.com / 8596d7de (see more logins below)
 
 
 The logins above and below are valid for *all three* services since 2 and 3 above are Apps that authenticate against the API using OAuth just like any other App.
-
-Note: In order to see example transaction data, you should logout as a developer and login as a customer!
-
-
  
 
 ####Overview
