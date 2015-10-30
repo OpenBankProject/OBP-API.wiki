@@ -30,7 +30,7 @@ C) Logout and login as an Example Bank Customer e.g. robert.x.d.n@example.com / 
 
 The logins above and below are valid for *all three* services since 2 and 3 above are Apps that authenticate against the API using OAuth just like any other App.
 
-Note that developers register yourselves as developers (to get your API keys), so once you have done that, you should *logout* and *login as a customer* in order to see some transaction data.
+Note: In order to see example transaction data, you should logout as a developer and login as a customer!
 
 
  
