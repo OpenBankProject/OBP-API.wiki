@@ -30,7 +30,7 @@ Now,
 
 A) Register as a developer using 1 above.
 
-B) Build your App using 4. See the [**SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/Sandbox#oauth) below to help you!
+B) Build your App using 4. See the [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS) to help you!
 
 C) (Logout and) Login as an Example Bank Customer e.g. robert.x.d.n@example.com / 8596d7de (see more logins below)
 
@@ -82,7 +82,7 @@ Please register your application [here](https://apisandbox.openbankproject.com/c
 
 
 ####OAuth
-To get started with OBP and OAuth we recommend you use (and fork) one of our (**Starter SDKs / snippets**)[https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS]
+To get started with OBP and OAuth we recommend you use (and fork) one of our [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
  
 **Note**: Make sure you use the correct domain in all calls i.e. for this sandbox use: **apisandbox.openbankproject.com** !
 
