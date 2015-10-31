@@ -32,13 +32,9 @@ A) Register as a developer using 1 above.
 
 B) Build your App! See the [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS) to help you!
 
-C) (Logout and) Login as an Example Bank Customer e.g. robert.x.d.n@example.com / 8596d7de (see more logins below)
-
+C) Login as an Example Bank Customer e.g. robert.x.d.n@example.com / 8596d7de (see more logins below). You may need to logout on 1 above first. See [here](https://sofisandbox.openbankproject.com/banks/obp-bankx-n/accounts/37749aba-59f1-4641-9af2-076c5c3a1056/owner) for some of "Roberts" transactions.
 
 The logins above and below are valid for *all three* services since 2 and 3 above are Apps that authenticate against the API using OAuth just like any other App.
-
-See [here](https://sofisandbox.openbankproject.com/banks/obp-bankx-n/accounts/37749aba-59f1-4641-9af2-076c5c3a1056/owner) for an example account you can work with. ( Login using robert.x.d.n@example.com / 8596d7de ) 
- 
 
 ####Overview
 Open Bank Project is an open source API for banks providing a common RESTful interface for developers to build customer facing applications. You can use it as a flexible toolbox of data and services to help realise (a.k.a. hack!) your ideas together. For the hackathons, developers have access to *simulated* transaction data for imaginary customers.   
