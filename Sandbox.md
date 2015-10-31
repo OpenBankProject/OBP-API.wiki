@@ -1,6 +1,34 @@
 ####Hello!
 
-This is the **General** OBP API sandbox.
+Welcome. This page is about the **General** OBP API sandbox.
+
+
+####TL;DR
+
+There are three services of interest when using the OBP sandbox
+
+1) The actual OBP API:
+
+https://apisandbox.openbankproject.com/
+
+2) The API Explorer (better to use this domain rather than other links to similar pages):
+
+https://apiexplorersandbox.openbankproject.com
+
+3) Social Finance (An app to browse the transactions, edit counterparties etc.):
+
+https://sofisandbox.openbankproject.com/
+
+Now,
+
+A) Register as a developer using 1 above.
+
+B) Build your App.. See the SDKs below to help you!
+
+C) (Logout and) Login as an Example Bank Customer e.g. robert.x.d.n@example.com / 8596d7de (see more logins below)
+
+
+The logins above and below are valid for *all three* services since 2 and 3 above are Apps that authenticate against the API using OAuth just like any other App.
  
 
 ####Overview
@@ -22,13 +50,13 @@ Customer facing retail banking and fintech applications for consumers, SMEs, ass
 [https://apisandbox.openbankproject.com/obp/v1.4.0](https://apisandbox.openbankproject.com/obp/v1.4.0)
 
 ####API Explorer:
-Use the [OBP API Explorer](https://sofisandbox.openbankproject.com/api-explorer) to browse and test the API.
+Use the [OBP API Explorer](https://apiexplorersandbox.openbankproject.com) to browse and test the API.
 
 
 
 ####This OBP instance contains simulated test accounts for test banks: 
-* [Bank X](https://sofisandbox.openbankproject.com/api-explorer?bank_id=obp-bankx-n)
-* [Bank Y](https://sofisandbox.openbankproject.com/api-explorer?bank_id=obp-bankx-y) 
+* [Bank X](https://apiexplorersandbox.openbankproject.com/?bank_id=obp-bankx-n)
+* [Bank Y](https://apiexplorersandbox.openbankproject.com/?bank_id=obp-banky-n) 
 
 ####Public Data
 Some sandbox data has a public view available, which does not require OAuth to access. For example, here is a list of transactions: 
@@ -47,7 +75,7 @@ Please register your application [here](https://apisandbox.openbankproject.com/c
 
 
 ####OAuth
-To get started with OBP and OAuth we recommend you use (and fork) one of our Starter SDKs:
+To get started with OBP and OAuth we recommend you use (and fork) one of our Starter SDKs / snippets:
 
 * [Python](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Python)
 * [Django](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Django)
@@ -56,6 +84,7 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our Sta
 * [IOS](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-IOS)
 * [Android](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Android)
 * [PHP](https://github.com/solonas/OBP-PHP-HelloWorld)
+* [C#](http://obp.sckhoo.com/)
  
 **Note**: Make sure you use the correct domain in all calls i.e. ***apisandbox.openbankproject.com*** !
 
