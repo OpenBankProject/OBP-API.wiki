@@ -36,6 +36,8 @@ C) (Logout and) Login as an Example Bank Customer e.g. robert.x.d.n@example.com 
 
 
 The logins above and below are valid for *all three* services since 2 and 3 above are Apps that authenticate against the API using OAuth just like any other App.
+
+See [here](https://sofisandbox.openbankproject.com/banks/obp-bankx-n/accounts/37749aba-59f1-4641-9af2-076c5c3a1056/owner) for an example account you can work with. ( Login using robert.x.d.n@example.com / 8596d7de ) 
  
 
 ####Overview
