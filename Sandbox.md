@@ -93,7 +93,7 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our Sta
 * [PHP](https://github.com/solonas/OBP-PHP-HelloWorld)
 * [C#](http://obp.sckhoo.com/)
  
-**Note**: Make sure you use the correct domain in all calls i.e. ***apisandbox.openbankproject.com*** !
+**Note**: Make sure you use the correct domain in all calls i.e. if using the general sandbox use **apisandbox.openbankproject.com** !
 
 ####FAQ:
 
