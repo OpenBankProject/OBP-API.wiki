@@ -5,7 +5,7 @@ Welcome. This page is about the **General** OBP API sandbox.
 
 ####TL;DR
 
-Sservices of interest:
+To build an app connecting to this sandbox you need to know:
 
 1) The actual OBP API:
 
