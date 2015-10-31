@@ -30,7 +30,7 @@ Now,
 
 A) Register as a developer using 1 above.
 
-B) Build your App using 4. See the [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS) to help you!
+B) Build your App! See the [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS) to help you!
 
 C) (Logout and) Login as an Example Bank Customer e.g. robert.x.d.n@example.com / 8596d7de (see more logins below)
 
