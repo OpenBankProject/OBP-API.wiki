@@ -1,5 +1,5 @@
 ####OAuth
-To get started with OBP and OAuth we recommend you use (and fork) one of our Starter SDKs / snippets:
+To get started with OBP and OAuth we recommend you use (and fork) one of our Starter SDKs:
 
 * [Python](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Python)
 * [Django](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Django)
@@ -8,6 +8,7 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our Sta
 * [IOS](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-IOS)
 * [Android](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Android)
 * [PHP](https://github.com/solonas/OBP-PHP-HelloWorld)
+
 * [C#](http://obp.sckhoo.com/) (this contains a nice OAuth walk through)
  
 **Note**: Make sure you use the correct domain in all calls i.e. if using the general sandbox use **apisandbox.openbankproject.com**, if using another sandbox or production instance, use that!
