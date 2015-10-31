@@ -5,7 +5,7 @@ Welcome. This page is about the **General** OBP API sandbox.
 
 ####TL;DR
 
-There are three services of interest when using the OBP sandbox
+Sservices of interest:
 
 1) The actual OBP API:
 
@@ -19,11 +19,18 @@ https://apiexplorersandbox.openbankproject.com
 
 https://sofisandbox.openbankproject.com/
 
+4) The stable and draft APIs endpoint are:
+
+https://apisandbox.openbankproject.com/obp/v1.2.1
+
+https://apisandbox.openbankproject.com/obp/v1.4.0
+
+
 Now,
 
 A) Register as a developer using 1 above.
 
-B) Build your App.. See the SDKs below to help you!
+B) Build your App using 4. See the **SDKs** below to help you!
 
 C) (Logout and) Login as an Example Bank Customer e.g. robert.x.d.n@example.com / 8596d7de (see more logins below)
 
