@@ -19,7 +19,7 @@ https://apiexplorersandbox.openbankproject.com
 
 https://sofisandbox.openbankproject.com/
 
-See [here](https://sofisandbox.openbankproject.com/banks/obp-bankx-n/accounts/37749aba-59f1-4641-9af2-076c5c3a1056/owner) to see some metadata (tags, counterparty images etc). Use the following login:
+See [here](https://sofisandbox.openbankproject.com/banks/obp-bankx-n/accounts/37749aba-59f1-4641-9af2-076c5c3a1056/owner) for an example account with metadata (tags, counterparty images etc). Use the following login:
 
      username: robert.x.d.n@example.com, password 8596d7de
 
