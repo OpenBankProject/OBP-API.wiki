@@ -23,18 +23,13 @@ If your App needs access to private data and services, you will need to [registe
 You will get a consumer key and consumer secret for the calls requiring OAuth authentication.
 
 ####OAuth
-Then, the best way to get started with OBP and OAuth is probably to fork one of our Starter SDKs:
-
-* [Hello-OBP-OAuth1.0a-Python](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Python)
-* [Hello-OBP-OAuth1.0a-Django](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Django)
-* [Hello-OBP-OAuth1.0a-Node](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Node)
-* [Hello-OBP-OAuth1.0a-Mac](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Mac)
-* [Hello-OBP-OAuth1.0a-IOS](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-IOS)
-* [Hello-OBP-OAuth1.0a-Android](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Android)
+To get started with OBP and OAuth we recommend you use (and fork) one of our [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
  
+**Important**: Make sure you use the correct domain in all calls e.g. [https://ulsterbank.openbankproject.com/oauth/authorize?oauth_token=NPcudxy0yU5T3tBzho7iCotZ3cnetKwcTIRlX0iwRl0](https://ulsterbank.openbankproject.com/oauth/authorize?oauth_token=NPcudxy0yU5T3tBzho7iCotZ3cnetKwcTIRlX0iwRl0)
+
 Many more details about the OAuth requirements: getting a request token, redirecting the user, getting an access token and accessing protected resources are available [here](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-1.0-Server).
 <br />
-**Important**: Make sure you use the correct domain in all calls e.g. [https://ulsterbank.openbankproject.com/oauth/authorize?oauth_token=NPcudxy0yU5T3tBzho7iCotZ3cnetKwcTIRlX0iwRl0](https://ulsterbank.openbankproject.com/oauth/authorize?oauth_token=NPcudxy0yU5T3tBzho7iCotZ3cnetKwcTIRlX0iwRl0)
+
 
 ####API documentation
 For the current **stable** API version [see 1.2.1](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.2.1). The active **draft** version [is 1.3](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.3.0).
