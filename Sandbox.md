@@ -5,13 +5,13 @@ Welcome. This page is about the **General** OBP API sandbox.
 
 ####TL;DR
 
-To build an app connecting to this sandbox you need to know:
+Useful links and minimal instructions:
 
-1) The actual OBP API:
+1) The OBP API:
 
 https://apisandbox.openbankproject.com/
 
-2) The API Explorer (better to use this domain rather than other links to similar pages):
+2) The API Explorer:
 
 https://apiexplorersandbox.openbankproject.com
 
@@ -19,7 +19,7 @@ https://apiexplorersandbox.openbankproject.com
 
 https://sofisandbox.openbankproject.com/
 
-4) The stable and draft APIs endpoint are:
+4) The stable and draft APIs endpoints:
 
 https://apisandbox.openbankproject.com/obp/v1.2.1
 
