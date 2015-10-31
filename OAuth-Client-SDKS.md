@@ -8,7 +8,6 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our Sta
 * [IOS](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-IOS)
 * [Android](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Android)
 * [PHP](https://github.com/solonas/OBP-PHP-HelloWorld)
-
-* [C#](http://obp.sckhoo.com/) (this contains a nice OAuth walk through)
+* [C#](http://obp.sckhoo.com/) (this is a nice OAuth walk through with C# snippets)
  
 **Note**: Make sure you use the correct domain in all calls i.e. if using the general sandbox use **apisandbox.openbankproject.com**, if using another sandbox or production instance, use that!
