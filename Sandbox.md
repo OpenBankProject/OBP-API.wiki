@@ -15,9 +15,17 @@ https://apisandbox.openbankproject.com/
 
 https://apiexplorersandbox.openbankproject.com
 
-3) Social Finance (An app to browse the transactions, edit counterparties etc.):
+3) Example data on Social Finance (An App to browse the transactions, edit counterparties etc.):
 
 https://sofisandbox.openbankproject.com/
+
+See [here](https://sofisandbox.openbankproject.com/banks/obp-bankx-n/accounts/37749aba-59f1-4641-9af2-076c5c3a1056/owner) to see some metadata (tags, counterparty images etc). Use the following login:
+
+     username: robert.x.d.n@example.com, password 8596d7de
+
+
+
+
 
 4) The stable and draft APIs endpoints:
 
@@ -25,11 +33,7 @@ https://apisandbox.openbankproject.com/obp/v1.2.1
 
 https://apisandbox.openbankproject.com/obp/v1.4.0
 
-5) Example Account showing metadata: 
 
-See [here](https://sofisandbox.openbankproject.com/banks/obp-bankx-n/accounts/37749aba-59f1-4641-9af2-076c5c3a1056/owner) Login using:
-
-     username: robert.x.d.n@example.com, password 8596d7de
 
 
 Now,
