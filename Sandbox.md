@@ -82,18 +82,9 @@ Please register your application [here](https://apisandbox.openbankproject.com/c
 
 
 ####OAuth
-To get started with OBP and OAuth we recommend you use (and fork) one of our Starter SDKs / snippets:
-
-* [Python](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Python)
-* [Django](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Django)
-* [Node](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Node)
-* [Mac](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Mac)
-* [IOS](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-IOS)
-* [Android](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Android)
-* [PHP](https://github.com/solonas/OBP-PHP-HelloWorld)
-* [C#](http://obp.sckhoo.com/)
+To get started with OBP and OAuth we recommend you use (and fork) one of our (**Starter SDKs / snippets**)[https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS]
  
-**Note**: Make sure you use the correct domain in all calls i.e. if using the general sandbox use **apisandbox.openbankproject.com** !
+**Note**: Make sure you use the correct domain in all calls i.e. for this sandbox use: **apisandbox.openbankproject.com** !
 
 ####FAQ:
 
