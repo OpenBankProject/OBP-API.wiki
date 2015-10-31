@@ -25,6 +25,10 @@ https://apisandbox.openbankproject.com/obp/v1.2.1
 
 https://apisandbox.openbankproject.com/obp/v1.4.0
 
+5) Example Account showing metadata: 
+
+See [here](https://sofisandbox.openbankproject.com/banks/obp-bankx-n/accounts/37749aba-59f1-4641-9af2-076c5c3a1056/owner) (login as "Robert", password below)
+
 
 Now,
 
