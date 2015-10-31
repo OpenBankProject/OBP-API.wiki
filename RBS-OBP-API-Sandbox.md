@@ -45,15 +45,7 @@ Please register your application [here](https://rbs.openbankproject.com/consumer
 
 
 ####OAuth
-To get started with OBP and OAuth we recomend you use (and fork) one of our Starter SDKs:
-
-* [Python](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Python)
-* [Django](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Django)
-* [Node](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Node)
-* [Mac](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Mac)
-* [IOS](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-IOS)
-* [Android](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Android)
-* [PHP](https://github.com/solonas/OBP-PHP-HelloWorld)
+To get started with OBP and OAuth we recommend you use (and fork) one of our [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
  
 **Note**: Many examples in the docs / SDKs use the general OBP sandbox domain. Make sure you use the correct domain in all calls i.e. ***rbs.openbankproject.com*** !
 
