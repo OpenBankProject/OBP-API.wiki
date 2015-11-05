@@ -4040,3 +4040,56 @@ The possible values for the error code are:
 
 1 : Transaction Request failed.
 2 : Incorrect answer to one or more questions. You may try to answer the challenge again.
+
+
+
+
+
+
+<a name="resource-docs-obp"></a>
+### Resource Docs (OBP format):
+
+Provides a list of resource documents so that the OBP API Explorer (and other apps) can display and work with the API documentation. In the future this information will be used to create Swagger and RAML files.
+
+* operation_id is concatenation of version and function and should be unque (the aim of this is to allow links to code)
+* version references the version that the API call is defined in 
+* function is the (scala) function
+* request_url is empty for the root call, else the path.
+* summary is a short description inline with the swagger terminology.
+* description can contain html markup
+
+**Request:**
+Verb: GET
+URL: /resource-docs/obp
+
+**Response:**    
+
+Headers:
+
+      http code: 200 OK  
+
+Body: 
+
+    {
+
+        "resource_docs": 
+    [
+    {
+        "operation_id": "1_2_1-root",
+        "request_verb": "GET",
+        "request_url": "",
+        "summary": "The root of the API",
+        "description": "<p>Returns information about:</p><ul>  <li>API version</li>  <li>Hosted by information</li>  <li>Git Commit</li></ul>",
+        "example_request_body": { },
+        "success_response_body": { },
+        "implemented_by": 
+        {
+            "version": "1_2_1",
+            "function": "root"
+        
+    }]
+    }
+
+
+
+
