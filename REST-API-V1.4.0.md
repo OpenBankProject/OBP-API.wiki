@@ -4052,7 +4052,7 @@ The possible values for the error code are:
 <a name="resource-docs-obp"></a>
 ### Resource Docs (OBP format):
 
-Provides a list of resource documents so that the OBP API Explorer (and other apps) can display and work with the API documentation. In the future this information will be used to create Swagger and RAML files.
+Provides a list of resource documents so that the [OBP API Explorer](https://github.com/OpenBankProject/API-Explorer) (and other apps) can display and work with the API documentation. In the future this information will be used to create Swagger and RAML files.
 
 * operation_id is concatenation of version and function and should be unque (the aim of this is to allow links to code)
 * version references the version that the API call is defined in 
