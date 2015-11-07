@@ -157,7 +157,7 @@ Here are some simulated customer logins to test your App / OAuth flow:
     joe.bloggs@example.com / qwerty
     
 
-    (On BANK_ID obp-bankx-n)
+    THESE ARE FOR BANK_ID obp-bankx-n
 
 	Robert, married, retired 63, no mortgage runs a charity has savings.
     robert.x.d.n@example.com / 8596d7de
@@ -170,6 +170,9 @@ Here are some simulated customer logins to test your App / OAuth flow:
 
 	Ellie 26, works in retail, married. Husband has good job. Her money is all for luxuries.
     ellie.x.d.n@example.com / b1db8ad6
+
+
+  THESE ARE FOR BANK_ID obp-banky-n
 
     robert.y.f.n@example.com / 6392db56
 
