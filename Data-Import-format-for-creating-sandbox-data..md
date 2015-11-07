@@ -12431,6 +12431,9 @@ If you would like to create new banks, accounts and transactions on our sandbox,
   }
 
 
+You can post this json to the following url: /obp/vsandbox
+
+
 Notes:
 
 * bank id must be unique
