@@ -12431,8 +12431,9 @@ If you would like to create new banks, accounts and transactions on our sandbox,
   }
 
 
-You can post this json to the following url: /obp/vsandbox
+You can post this json to the following url: 
 
+POST /obp/vsandbox/v1.0/data-import?secret_token=CHANGE_ME HTTP/1.1
 
 Notes:
 
