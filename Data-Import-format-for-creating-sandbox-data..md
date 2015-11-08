@@ -12431,10 +12431,6 @@ If you would like to create new banks, accounts and transactions on our sandbox,
   }
 ```
 
-You can post this json to the following url: 
-
-POST /obp/vsandbox/v1.0/data-import?secret_token=CHANGE_ME HTTP/1.1
-
 Notes:
 
 * bank id must be unique
@@ -12451,5 +12447,13 @@ Notes:
 * transactions.details.new_balance: represented as a string (the balance of the account after this transaction)
 * transactions.details.value: represented as a string (the amount of the transaction, negative if money left the account, positive if it came in)
 
-
 Once the data has been imported you can view it / manage it using: https://sofisandbox.openbankproject.com
+
+# Custom instance
+
+If you have your own instance of the API, you can post this json to the following url: 
+
+POST /obp/vsandbox/v1.0/data-import?secret_token=CHANGE_ME HTTP/1.1
+
+The secret_token you can find in the API's props file, e.g. `src/main/resources/props/default.props` .
+As stated above, afterwards you can check on the data via your custom instance of SoFi or the API Explorer.
