@@ -4,7 +4,7 @@ If you would like to create new banks, accounts and transactions on our sandbox,
 
 
 
-
+```json
   {
     "banks":[{
       "id":"obp-bank-x-gh",
@@ -12429,7 +12429,7 @@ If you would like to create new banks, accounts and transactions on our sandbox,
       "actual_date":"2015-02-14T00:00:00.000Z"
     }]
   }
-
+```
 
 You can post this json to the following url: 
 
