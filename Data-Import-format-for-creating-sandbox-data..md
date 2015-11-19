@@ -30,3 +30,18 @@ POST /obp/vsandbox/v1.0/data-import?secret_token=CHANGE_ME HTTP/1.1
 
 The secret_token you can find in the API's props file, e.g. `src/main/resources/props/default.props` .
 As stated above, afterwards you can check on the data via your custom instance of SoFi or the API Explorer.
+
+# Docker instance
+
+If you are using an OBP Docker image e.g.:
+https://hub.docker.com/r/openbankproject/obp-full/ 
+
+Follow the link to it's docker file e.g.
+https://github.com/OpenBankProject/OBP-Docker
+
+and then the props e.g.
+https://github.com/OpenBankProject/OBP-Docker/blob/master/props/OBP-API.default.props
+
+use the value in sandbox_data_import_secret in the POST request above.
+
+
