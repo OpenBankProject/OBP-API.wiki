@@ -42,6 +42,6 @@ https://github.com/OpenBankProject/OBP-Docker
 and then the props e.g.
 https://github.com/OpenBankProject/OBP-Docker/blob/master/props/OBP-API.default.props
 
-use the value in sandbox_data_import_secret in the POST request above.
+use the value in sandbox_data_import_secret for the "CHANGE_ME" value in the POST request above.
 
 
