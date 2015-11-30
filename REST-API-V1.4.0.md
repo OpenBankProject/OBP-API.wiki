@@ -5,6 +5,7 @@
 # Index
 
 * [About](#about)
+* [Licence](#licence)
 * [Implementation hints](#implementation-hints)
 * [Root](#root)
 * Banks
@@ -105,7 +106,17 @@ For full compliance, all the baseline and optional end points must be implemente
 <a name="implementation-hints"></a>
 ### Implementation hints and notes.
 
-The implementation of V1.4.0 has not started yet
+The reference implementation of V1.4.0 is largely complete
+
+
+<a name="licence"></a>
+### Licence.
+
+
+<a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-sa/4.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" property="dct:title">Open Bank Project v1.4.0</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.4.0" property="cc:attributionName" rel="cc:attributionURL">Open Bank Project / TESOBE Ltd</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-sa/4.0/">Creative Commons Attribution-ShareAlike 4.0 International License</a>.<br />Based on a work at <a xmlns:dct="http://purl.org/dc/terms/" href="https://apisandbox.openbankproject.com/obp/v1.4.0/resource-docs/obp" rel="dct:source">https://apisandbox.openbankproject.com/obp/v1.4.0/resource-docs/obp</a>.
+
+
+
 
 <a name="root"></a>
 #Root
