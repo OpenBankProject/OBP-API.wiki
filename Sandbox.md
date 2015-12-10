@@ -23,7 +23,7 @@ See [here](https://sofisandbox.openbankproject.com/banks/obp-bankx-n/accounts/37
 
      username: robert.x.d.n@example.com, password 8596d7de
 
-     (this user has accounts on the bank with bank_id obp-bankx-n)
+     (this user has accounts with bank_id obp-bankx-n)
 
 4) The stable and draft APIs endpoints:
 
