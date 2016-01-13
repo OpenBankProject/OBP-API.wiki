@@ -1,6 +1,6 @@
 ####Hello,
 
-This is a special page for the **Ulster Bank** OBP API sandbox instance created for the [Hack Make the Bank](http://www.hackmakethebank.com) hackathons in Dublin and Belfast.
+This is a special page for the **Ulster Bank** OBP API sandbox instance created for the [Hack Make the Bank](http://www.hackmakethebank.com) hackathon in Dublin.
  
 ####Public Data
 Some sandbox accounts have public views available. For example, here is a list of public accounts on the sandbox: 
