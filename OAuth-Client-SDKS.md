@@ -6,6 +6,7 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our Sta
 * [Node](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Node)
 * [Mac](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Mac)
 * [IOS](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-IOS)
+* [IOS Experimental new version](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-IOS/tree/experimental)
 * [Android](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Android)
 * [Scala](https://github.com/OpenBankProject/Social-Finance) (liftweb)
 * [PHP](https://github.com/solonas/OBP-PHP-HelloWorld)
