@@ -1,3 +1,8 @@
+####Direct Login
+For trusted apps / sandbox mode:
+* [Python] https://github.com/OpenBankProject/Hello-OBP-DirectLogin-Python/blob/master/hello_obp.py
+
+
 ####OAuth
 To get started with OBP and OAuth we recommend you use (and fork) one of our Starter SDKs:
 
