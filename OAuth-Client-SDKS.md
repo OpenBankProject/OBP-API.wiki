@@ -1,6 +1,6 @@
-####Direct Login
+####Direct Login (uses JWT)
 For trusted apps / sandbox mode:
-* [Python] https://github.com/OpenBankProject/Hello-OBP-DirectLogin-Python/blob/master/hello_obp.py
+* [Python](https://github.com/OpenBankProject/Hello-OBP-DirectLogin-Python/blob/master/hello_obp.py)
 
 
 ####OAuth
