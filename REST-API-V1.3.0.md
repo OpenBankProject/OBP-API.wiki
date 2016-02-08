@@ -1,6 +1,6 @@
 # Version: 1.3.0
 
-# Status: DRAFT
+# Status: STABLE
 
 # Index
 
@@ -92,7 +92,7 @@ For full compliance, all the baseline and optional end points must be implemente
 <a name="implementation-hints"></a>
 ### Implementation hints and notes.
 
-The implementation of V1.3.0 is work in progress
+The implementation of V1.3.0 is complete
 
 <a name="root"></a>
 #Root
