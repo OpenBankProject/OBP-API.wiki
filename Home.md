@@ -1,6 +1,8 @@
 Welcome to the OBP-API wiki!
 
-* [REST API V1.2.1 Stable](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.2.1)
+* [REST API V1.3.0 Stable](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.3.0)
+
+* [REST API V2.0.0 Draft](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V2.0.0)
 
 * [Sandbox](https://github.com/OpenBankProject/OBP-API/wiki/Sandbox)
 
