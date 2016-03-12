@@ -1,5 +1,3 @@
-1. DirectLogin
-
 1.1.  Authentication
 
    An authentication request includes several parameters.  Parameter
