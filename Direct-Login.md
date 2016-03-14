@@ -3,10 +3,7 @@
 
 ###1) Get your App key
 
-Either click the **Get App Key** button on the OBP API or visit: 
-
-	/consumer-registration 
-
+On the OBP API portal click the **Get App Key** button. You may need to register/login first.
 Copy and paste the conumser key for step two below. 
 
 ###2) Authenticate
