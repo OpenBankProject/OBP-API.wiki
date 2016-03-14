@@ -28,7 +28,7 @@ Headers:
                     consumer_key="your-consumer-key-from-step-one"
 
 
-You should recieve token:
+You should recieve a token:
 
 	{"token":"a-long-token-string"}
 
