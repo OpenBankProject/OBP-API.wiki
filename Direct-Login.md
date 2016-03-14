@@ -9,7 +9,7 @@ Copy and paste the conumser key for step two below.
 ###2) Authenticate
 
 
-Action
+Using your favorite http client:
 
 	POST /my/logins/direct
 
