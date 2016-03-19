@@ -27,9 +27,9 @@ See [here](https://sofisandbox.openbankproject.com/banks/obp-bankx-n/accounts/37
 
 4) The stable and draft APIs endpoints:
 
-https://apisandbox.openbankproject.com/obp/v1.2.1
-
 https://apisandbox.openbankproject.com/obp/v1.4.0
+
+https://apisandbox.openbankproject.com/obp/v2.0.0
 
 
 
