@@ -19,7 +19,7 @@ https://apiexplorersandbox.openbankproject.com
 
 https://sofisandbox.openbankproject.com/
 
-See [here](https://sofisandbox.openbankproject.com/banks/obp-bankx-n/accounts/37749aba-59f1-4641-9af2-076c5c3a1056/owner) (login first) for an example account. You will need to login with these credentials:
+See [here](https://sofisandbox.openbankproject.com/banks/obp-bankx-n/accounts/37749aba-59f1-4641-9af2-076c5c3a1056/owner) (login first with the credentials below) for an example account.
 
      username: robert.x.d.n@example.com, password 8596d7de
 
