@@ -29,8 +29,15 @@ Use the [OBP API Explorer](https://enbdg-apiexplorer.openbankproject.com/) to br
 
 
 ####This OBP instance contains simulated test accounts for: 
-* [Royal Bank of Scotland](https://rbs-sofi.openbankproject.com/api-explorer?bank_id=rbs-rbs-c)
-* [Natwest Bank](https://rbs-sofi.openbankproject.com/api-explorer?bank_id=rbs-natwest-c) 
+
+* [Emirates NBD UAE]
+* [Emirates NBD Saudi Arabia]
+* [Emirates NBD Singapore]
+* [Emirates NBD London]
+* [Emirates NBD Egypt]
+* [Emirates Islamic UAE]
+
+
 
 
 
