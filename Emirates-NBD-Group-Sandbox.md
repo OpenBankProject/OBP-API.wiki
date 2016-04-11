@@ -113,32 +113,20 @@ During the OAuth login, the user of your app will be asked for a customer userna
 Here are some simulated customer logins to test your App / OAuth flow:
 
 
-    Robert, married, retired 63, no mortgage runs a charity has savings.
-    username : robert.r.c@example.com
-    password : e9470e20
+    Abdulrahman
+    username : abdulrahman.uo.uae@example.com
+    password : 2a6177
 
-    Susan 39 single mum of two  works a admin job. Rents. 
-    username : susan.r.c@example.com
-    password : e00ef2ca
-
-    Anil, single 21 has his own business, owns a house, nice car and disposable income.
-    username : anil.r.c@example.com
-    password : 40f2a819
-
-    Ellie 26, works in retail, married. Husband has good job. Her money is all for luxuries.
-    username : ellie.r.c@example.com
-    password : f92b9eb4
+    Sultan
+    username : sultan.uo.uae@example.com
+    password : 53272b
 
 
+To get different logins just for your team please ask a member of the Open Bank Project team. 
 
-To get different logins just for you / your team please ask a member of the Open Bank Project team. 
-
-You can use this [application](https://rbs-sofi.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
+You can use this [application](https://enbdg-sofi.openbankproject.com) to browse your transaction data (use the above username/password).
 
 ####Questions / Contact?
-* For questions about the hackathon events please see:
- 
- 		http://www.hackmakethebank.com/
 
 * To contact Open Bank Project use:
 
@@ -146,6 +134,5 @@ You can use this [application](https://rbs-sofi.openbankproject.com) which also 
  		
     Twitter: **[@OpenBankProject](https://twitter.com/openbankproject)**
 
-    Hackpad (for notes): https://hackpad.com/RBS-Hack-Make-the-Bank-Hackathon-1xLIdvsGrV7 
 
  
