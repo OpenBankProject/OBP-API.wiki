@@ -129,10 +129,9 @@ Here are some simulated customer logins to test your App / OAuth flow:
     username : sultan.uo.uae@example.com
     password : 53272b
 
+You can use the [Sofi application](https://enbdg-sofi.openbankproject.com) to browse your transaction data (use the above username/password).
 
 To get different logins just for your team please ask a member of the Open Bank Project team. 
-
-You can use this [application](https://enbdg-sofi.openbankproject.com) to browse your transaction data (use the above username/password).
 
 ####Questions / Contact?
 
