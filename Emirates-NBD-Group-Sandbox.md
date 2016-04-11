@@ -102,7 +102,7 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 
  
 
-Technical details about the OAuth flow including getting a request token, redirecting the user, getting an access token and accessing protected resources are available [here](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-1.0-Server). Please ask us (see below) if you are stuck with this.
+Technical details about the OAuth flow are available [here](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-1.0-Server). *However* we recomend using an OAuth SDK or Direct Login [to start with] (https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS). Please ask us (see below) if you are stuck with this.
 
 
 ####API documentation
