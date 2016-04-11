@@ -30,12 +30,12 @@ Use the [OBP API Explorer](https://enbdg-apiexplorer.openbankproject.com/) to br
 
 ####This OBP instance contains simulated test accounts for: 
 
-* [Emirates NBD UAE]
-* [Emirates NBD Saudi Arabia]
-* [Emirates NBD Singapore]
-* [Emirates NBD London]
-* [Emirates NBD Egypt]
-* [Emirates Islamic UAE]
+* Emirates NBD UAE
+* Emirates NBD Saudi Arabia
+* Emirates NBD Singapore
+* Emirates NBD London
+* Emirates NBD Egypt
+* Emirates Islamic UAE
 
 
 
@@ -47,6 +47,7 @@ In order to build and test your Apps, you will use two different logins:
 * 1) Your developer login to get your API keys (see Application registration below)
 * 2) One or more simulated customer logins to access transaction data etc. (See customer logins below)
 
+To logout [go here] (https://enbdg.openbankproject.com)
 
 ####Application registration 
 Please register your application [here](https://enbdg.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** authentication. You can also use the consumer key for "Direct Login"
