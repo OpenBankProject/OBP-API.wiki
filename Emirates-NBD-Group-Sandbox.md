@@ -136,9 +136,9 @@ You can use this [application](https://enbdg-sofi.openbankproject.com) to browse
 
 ####Questions / Contact?
 
-* To contact Open Bank Project use:
+* To contact Open Bank Project about the use of this sandbox use:
 
-    Email: contact@openbankproject.com 
+    Email: contact@openbankproject.com (we will invite you to our Slack channel)
  		
     Twitter: **[@OpenBankProject](https://twitter.com/openbankproject)**
 
