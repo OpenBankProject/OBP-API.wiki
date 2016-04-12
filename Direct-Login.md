@@ -41,7 +41,7 @@ e.g.
 
 Action:
 
-	POST /obp/v2.0.0/banks/obp-bankx-n/accounts/my-new-account-id
+	PUT /obp/v2.0.0/banks/obp-bankx-n/accounts/my-new-account-id
 
 Body:
 	
