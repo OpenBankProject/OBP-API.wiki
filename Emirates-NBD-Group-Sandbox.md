@@ -3,8 +3,10 @@
 This is a special page for the **Emirates NBD Group** OBP API sandbox created for the [Emirates NBD Group
 FinTech Challenge 2016](http://www.enbdgroupfintechchallenge.com/).
 
-Members of the Open Bank Project team will be on site. If you have any questions, please ask us!  
+Members of the Open Bank Project team will be on site. If you have any questions, please ask us! 
 
+TL;DR Go here: [Emirates ENBDG OBP API Sandbox](https://enbdg.openbankproject.com/) 
+ 
 ####Overview
 Open Bank Project is an open source API for banks providing a common RESTful interface for developers to build customer facing applications. You can use it as a flexible toolbox of data and services to help build your ideas. For the hackathons, developers have access to *simulated* transaction data for typical customers.   
 
