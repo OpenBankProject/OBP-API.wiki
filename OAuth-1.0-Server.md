@@ -12,9 +12,14 @@
 * [Integration Example](#integration-example-with-a-bank-bank-end-)
 
 <span id="introduction"></span>
+
+# TL;DR
+
+See and use our (OAuth SDKs and examples)[https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS]
+
 # Introduction
 
-The following steps will explain how to connect to the [Open Bank Project live server](https://api.openbankproject.com/) OAuth Server 1.0a. This authentication mechanism is necessary so a third party application can consume the Open Bank project API securely.    
+The following steps will explain how to connect an instance of the [Open Bank Project](https://api.openbankproject.com/) OAuth Server 1.0a. You may well want to use a different host. This authentication mechanism is necessary so a third party application can consume the Open Bank project API securely.    
 
 The following documentation is based on the [OAuth 1.0a specification](http://tools.ietf.org/html/rfc5849) so if you need more details you can refer to it.  
 
