@@ -50,7 +50,7 @@ _POST **BASE-URL**/oauth/initiate_ with the following parameters :
 **Example :**
 
 POST /oauth/initiate HTTP/1.1 <br />
-Host: demo.openbankproject.com <br />
+Host: api.openbankproject.com <br />
 Authorization: OAuth <br />
               oauth_callback="http%3A%2F%2Fprinter.example.com%2Fready",<br />
               oauth_consumer_key="cChZNFj6T5R0TigYB9yd1w",<br />
@@ -102,7 +102,7 @@ The request token is also passed as oauth_token parameter  of the **header**.
 **Example :** 
 
 POST /oauth/token HTTP/1.1 <br />
-Host: demo.openbankproject.com <br />
+Host: api.openbankproject.com <br />
 Authorization: OAuth <br />
               oauth_verifier="9312832",<br />
         oauth_token=”aze2342352aze”,<br />
@@ -167,7 +167,7 @@ Explained shortly below the example.
    
 **Example:** 
      POST /oauth/token HTTP/1.1 <br />
-     Host: demo.openbankproject.com <br /> 
+     Host: api.openbankproject.com <br /> 
      Content-Type: application/x-www-form-urlencoded <br /> 
      Authorization: OAuth <br />
                     oauth_consumer_key="91919", <br /> 
@@ -179,7 +179,7 @@ Explained shortly below the example.
 
 Is represented by the following signature base string (line breaks are for display purposes only): 
 
-POST&https%3A%2F%2Fdemo.openbankproject.com&oauth_consumer_key%3D91919%26oauth_nonce%3DDFXOQFZVK8K46KDR11%26oauth_signature_method%3Dhmac-sha256%26oauth_timestamp%3D1340878170%26oauth_token%3DOGESD9MrWQEGPXOyPjHCRrCw7BPelWJjnomibV6bePU%26oauth_verifier%3DT0dXUDBZR09LUVlGTU9NSlhIUUc%26oauth_version%3D1
+POST&https%3A%2F%2Fapi.openbankproject.com&oauth_consumer_key%3D91919%26oauth_nonce%3DDFXOQFZVK8K46KDR11%26oauth_signature_method%3Dhmac-sha256%26oauth_timestamp%3D1340878170%26oauth_token%3DOGESD9MrWQEGPXOyPjHCRrCw7BPelWJjnomibV6bePU%26oauth_verifier%3DT0dXUDBZR09LUVlGTU9NSlhIUUc%26oauth_version%3D1
 
 **The request parameters normalization :** 
 
