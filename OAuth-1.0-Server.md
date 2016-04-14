@@ -15,7 +15,7 @@
 
 # TL;DR
 
-See and use our (OAuth SDKs and examples)[https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS]
+See and use our [OAuth SDKs and examples](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
 
 # Introduction
 
