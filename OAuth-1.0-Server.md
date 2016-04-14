@@ -1,6 +1,7 @@
 # Index
 
 * [Introduction](#introduction)
+* [TL;DR](#TL;DR)
 * OAuth flow
     * [Step 1: Obtaining a request token](#step-1--obtaining-a-request-token-)
     * [Step 2: Redirecting the user](#step-2--redirecting-the-user)
