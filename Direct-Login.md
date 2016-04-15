@@ -65,8 +65,19 @@ Headers:
 	Content-Type:  application/json
 	
 	Authorization: DirectLogin token="your-token-from-step-2"
+
+Here is another example:
 	
-	
+	PUT /obp/v2.0.0/banks/enbd-egy--p3/accounts/newaccount1 HTTP/1.1
+	Authorization: DirectLogin token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyIiOiIifQ.C8hJZNPDI59OOu78pYs4BWp0YY_21C6r4A9VbgfZLMA"
+	Content-Type: application/json
+	Cookie: JSESSIONID=7h1ssu6d7j151u08p37a6tsx1
+	Host: 127.0.0.1:8080
+	Connection: close
+	User-Agent: Paw/2.3.3 (Macintosh; OS X/10.11.3) GCDHTTPRequest
+	Content-Length: 60
+
+	{"type":"CURRENT","balance":{"currency":"USD","amount":"0"}}	
 
 
 ###More information
