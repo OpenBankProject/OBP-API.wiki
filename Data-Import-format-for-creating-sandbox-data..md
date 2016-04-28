@@ -55,9 +55,12 @@ If you wish to sync your sandbox / OBP instance with an incoming source of trans
 You will need to set the following in your Props file:
 importer_secret=change_me
 
-See the test for this endpoint for the format required: [here](https://github.com/OpenBankProject/OBP-API/blob/develop/src/test/scala/code/management/ImporterTest.scala)
+See the test for this endpoint for the json format required: [here](https://github.com/OpenBankProject/OBP-API/blob/develop/src/test/scala/code/management/ImporterTest.scala)
 
-2) Use the OBP Kafka connector to source transactions in real time. See [here for a docker image of this](https://hub.docker.com/r/openbankproject/obp-full-kafka/)
+2) Use the OBP Kafka connector to source transactions in real time. See [here](https://hub.docker.com/r/openbankproject/obp-full-kafka/). You can write your OBP Kafka connector in any language you like.
+
+3) Write your own connector (in Scala / Java) to source accounts and transactions.
+
 
 
 
