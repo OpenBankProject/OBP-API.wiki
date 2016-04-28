@@ -55,7 +55,7 @@ If you wish to sync your sandbox / OBP instance with an incoming source of trans
 to POST new transactions. You will need to set the following in your Props file:
 importer_secret=change_me
 
-See the test for this endpoint for the json format required: [here](https://github.com/OpenBankProject/OBP-API/blob/develop/src/test/scala/code/management/ImporterTest.scala)
+See this [test](https://github.com/OpenBankProject/OBP-API/blob/develop/src/test/scala/code/management/ImporterTest.scala) for the json format required
 
 ### 2) Use the OBP Kafka connector to source transactions in real time. 
 
