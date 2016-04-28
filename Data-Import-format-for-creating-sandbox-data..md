@@ -4,7 +4,7 @@ If you would like to create new banks, accounts and transactions on our sandbox,
 
 An **example file for data import can be found in the [[repo|https://raw.githubusercontent.com/OpenBankProject/OBP-API/develop/src/main/scala/code/api/sandbox/example_data/2016-04-28/example_import.json]].**
 
-If you wish to create your own sandbox, follow the (Custom Instance)[https://github.com/OpenBankProject/OBP-API/wiki/Data-Import-format-for-creating-sandbox-data.#custom-instance] instructions below. 
+If you wish to create your own sandbox, follow the [Custom Instance](https://github.com/OpenBankProject/OBP-API/wiki/Data-Import-format-for-creating-sandbox-data.#custom-instance) instructions below. 
 
 Notes:
 
