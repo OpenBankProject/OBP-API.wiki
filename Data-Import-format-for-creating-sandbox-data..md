@@ -57,6 +57,8 @@ importer_secret=change_me
 
 See the test for this endpoint for the format required: [here](https://github.com/OpenBankProject/OBP-API/blob/develop/src/test/scala/code/management/ImporterTest.scala)
 
+2) Use the OBP Kafka connector to source transactions in real time. See [here for a docker image of this](https://hub.docker.com/r/openbankproject/obp-full-kafka/)
+
 
 
 
