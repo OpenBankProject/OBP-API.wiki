@@ -46,4 +46,20 @@ https://github.com/OpenBankProject/OBP-Docker/blob/master/props/OBP-API.default.
 
 use the value in sandbox_data_import_secret for the "CHANGE_ME" value in the POST request above.
 
+# Add more transactions after initial import
+
+If you wish to sync your sandbox / OBP instance with an incoming source of transactions you have at least 3 choices:
+
+1) Use the management endpoint: /obp_transactions_saver/api/transactions to POST new transactions. 
+
+You will need to set the following in your Props file:
+importer_secret=change_me
+
+See the test for this endpoint for the format required: [here](https://github.com/OpenBankProject/OBP-API/blob/develop/src/test/scala/code/management/ImporterTest.scala)
+
+
+
+
+
+
 
