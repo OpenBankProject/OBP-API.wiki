@@ -2,7 +2,7 @@ This page refers to a **data import** format. (The API does *not* return data li
 
 If you would like to create new banks, accounts and transactions on our sandbox, use this json format and send the file to us at  contact AT openbankproject.com and we'll import it for you.
 
-An example file for data import can be found in the [[repo|https://raw.githubusercontent.com/OpenBankProject/OBP-API/develop/src/main/scala/code/api/sandbox/example_data/example_import.json]].
+An *example file for data import* can be found in the [[repo|https://github.com/OpenBankProject/OBP-API/blob/develop/src/main/scala/code/api/sandbox/example_data/2016-04-28/example_import.json]].
 
 Notes:
 
