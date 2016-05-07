@@ -122,14 +122,247 @@ During the OAuth login, the user of your app will be asked for a customer userna
 
 Here are some simulated customer logins to test your App / OAuth flow:
 
-
-    Abdulrahman
-    username : abdulrahman.uo.uae@example.com
-    password : 2a6177
-
-    Sultan
-    username : sultan.uo.uae@example.com
-    password : 53272b
+      "users":[{
+        "email":"abdulrahman.unbd1.uae@example.com",
+        "password":"d0b26a",
+        "display_name":"Abdulrahman UNbd1 Uae"
+      },{
+        "email":"sultan.unbd1.uae@example.com",
+        "password":"8bc616",
+        "display_name":"Sultan UNbd1 Uae"
+      },{
+        "email":"shoaib.unbd1.uae@example.com",
+        "password":"830711",
+        "display_name":"Shoaib UNbd1 Uae"
+      },{
+        "email":"hassan.unbd1.uae@example.com",
+        "password":"9df03b",
+        "display_name":"Hassan UNbd1 Uae"
+      },{
+        "email":"aneez.unbd1.uae@example.com",
+        "password":"eabdfa",
+        "display_name":"Aneez UNbd1 Uae"
+      },{
+        "email":"siham.unbd1.uae@example.com",
+        "password":"c4ae70",
+        "display_name":"Siham UNbd1 Uae"
+      },{
+        "email":"sura.unbd1.uae@example.com",
+        "password":"dff618",
+        "display_name":"Sura UNbd1 Uae"
+      },{
+        "email":"bejoy.unbd1.uae@example.com",
+        "password":"a30579",
+        "display_name":"Bejoy UNbd1 Uae"
+      },{
+        "email":"stacy.unbd1.uae@example.com",
+        "password":"fc3559",
+        "display_name":"Stacy UNbd1 Uae"
+      },{
+        "email":"danielle.unbd1.uae@example.com",
+        "password":"dd2444",
+        "display_name":"Danielle UNbd1 Uae"
+      },{
+        "email":"abdulrahman.anbd1.ksa@example.com",
+        "password":"3e3614",
+        "display_name":"Abdulrahman ANbd1 Ksa"
+      },{
+        "email":"sultan.anbd1.ksa@example.com",
+        "password":"da44f4",
+        "display_name":"Sultan ANbd1 Ksa"
+      },{
+        "email":"shoaib.anbd1.ksa@example.com",
+        "password":"b67918",
+        "display_name":"Shoaib ANbd1 Ksa"
+      },{
+        "email":"hassan.anbd1.ksa@example.com",
+        "password":"d3497e",
+        "display_name":"Hassan ANbd1 Ksa"
+      },{
+        "email":"aneez.anbd1.ksa@example.com",
+        "password":"d76e2d",
+        "display_name":"Aneez ANbd1 Ksa"
+      },{
+        "email":"siham.anbd1.ksa@example.com",
+        "password":"d8005f",
+        "display_name":"Siham ANbd1 Ksa"
+      },{
+        "email":"sura.anbd1.ksa@example.com",
+        "password":"fe9ab7",
+        "display_name":"Sura ANbd1 Ksa"
+      },{
+        "email":"bejoy.anbd1.ksa@example.com",
+        "password":"d15daf",
+        "display_name":"Bejoy ANbd1 Ksa"
+      },{
+        "email":"stacy.anbd1.ksa@example.com",
+        "password":"c88465",
+        "display_name":"Stacy ANbd1 Ksa"
+      },{
+        "email":"danielle.anbd1.ksa@example.com",
+        "password":"bf07e0",
+        "display_name":"Danielle ANbd1 Ksa"
+      },{
+        "email":"abdulrahman.snbd1.sin@example.com",
+        "password":"d4abc8",
+        "display_name":"Abdulrahman SNbd1 Sin"
+      },{
+        "email":"sultan.snbd1.sin@example.com",
+        "password":"52e204",
+        "display_name":"Sultan SNbd1 Sin"
+      },{
+        "email":"shoaib.snbd1.sin@example.com",
+        "password":"734f07",
+        "display_name":"Shoaib SNbd1 Sin"
+      },{
+        "email":"hassan.snbd1.sin@example.com",
+        "password":"300849",
+        "display_name":"Hassan SNbd1 Sin"
+      },{
+        "email":"aneez.snbd1.sin@example.com",
+        "password":"493b30",
+        "display_name":"Aneez SNbd1 Sin"
+      },{
+        "email":"siham.snbd1.sin@example.com",
+        "password":"6ac793",
+        "display_name":"Siham SNbd1 Sin"
+      },{
+        "email":"sura.snbd1.sin@example.com",
+        "password":"3e8ba7",
+        "display_name":"Sura SNbd1 Sin"
+      },{
+        "email":"bejoy.snbd1.sin@example.com",
+        "password":"2d3439",
+        "display_name":"Bejoy SNbd1 Sin"
+      },{
+        "email":"stacy.snbd1.sin@example.com",
+        "password":"be1b50",
+        "display_name":"Stacy SNbd1 Sin"
+      },{
+        "email":"danielle.snbd1.sin@example.com",
+        "password":"514865",
+        "display_name":"Danielle SNbd1 Sin"
+      },{
+        "email":"abdulrahman.lnbd1.lon@example.com",
+        "password":"b2c64b",
+        "display_name":"Abdulrahman LNbd1 Lon"
+      },{
+        "email":"sultan.lnbd1.lon@example.com",
+        "password":"d34b0b",
+        "display_name":"Sultan LNbd1 Lon"
+      },{
+        "email":"shoaib.lnbd1.lon@example.com",
+        "password":"847dde",
+        "display_name":"Shoaib LNbd1 Lon"
+      },{
+        "email":"hassan.lnbd1.lon@example.com",
+        "password":"9b6bb3",
+        "display_name":"Hassan LNbd1 Lon"
+      },{
+        "email":"aneez.lnbd1.lon@example.com",
+        "password":"0581d6",
+        "display_name":"Aneez LNbd1 Lon"
+      },{
+        "email":"siham.lnbd1.lon@example.com",
+        "password":"8c6943",
+        "display_name":"Siham LNbd1 Lon"
+      },{
+        "email":"sura.lnbd1.lon@example.com",
+        "password":"c5e5f3",
+        "display_name":"Sura LNbd1 Lon"
+      },{
+        "email":"bejoy.lnbd1.lon@example.com",
+        "password":"871c6f",
+        "display_name":"Bejoy LNbd1 Lon"
+      },{
+        "email":"stacy.lnbd1.lon@example.com",
+        "password":"8f398d",
+        "display_name":"Stacy LNbd1 Lon"
+      },{
+        "email":"danielle.lnbd1.lon@example.com",
+        "password":"d8ee91",
+        "display_name":"Danielle LNbd1 Lon"
+      },{
+        "email":"abdulrahman.enbd1.egy@example.com",
+        "password":"e6bf53",
+        "display_name":"Abdulrahman ENbd1 Egy"
+      },{
+        "email":"sultan.enbd1.egy@example.com",
+        "password":"03e8e3",
+        "display_name":"Sultan ENbd1 Egy"
+      },{
+        "email":"shoaib.enbd1.egy@example.com",
+        "password":"1bf075",
+        "display_name":"Shoaib ENbd1 Egy"
+      },{
+        "email":"hassan.enbd1.egy@example.com",
+        "password":"3a0e4e",
+        "display_name":"Hassan ENbd1 Egy"
+      },{
+        "email":"aneez.enbd1.egy@example.com",
+        "password":"706bba",
+        "display_name":"Aneez ENbd1 Egy"
+      },{
+        "email":"siham.enbd1.egy@example.com",
+        "password":"1e3ac7",
+        "display_name":"Siham ENbd1 Egy"
+      },{
+        "email":"sura.enbd1.egy@example.com",
+        "password":"b86c14",
+        "display_name":"Sura ENbd1 Egy"
+      },{
+        "email":"bejoy.enbd1.egy@example.com",
+        "password":"d92737",
+        "display_name":"Bejoy ENbd1 Egy"
+      },{
+        "email":"stacy.enbd1.egy@example.com",
+        "password":"d0251a",
+        "display_name":"Stacy ENbd1 Egy"
+      },{
+        "email":"danielle.enbd1.egy@example.com",
+        "password":"645af8",
+        "display_name":"Danielle ENbd1 Egy"
+      },{
+        "email":"abdulrahman.inbd1.ei@example.com",
+        "password":"cd02fd",
+        "display_name":"Abdulrahman INbd1 Ei"
+      },{
+        "email":"sultan.inbd1.ei@example.com",
+        "password":"424bf9",
+        "display_name":"Sultan INbd1 Ei"
+      },{
+        "email":"shoaib.inbd1.ei@example.com",
+        "password":"cf6dc1",
+        "display_name":"Shoaib INbd1 Ei"
+      },{
+        "email":"hassan.inbd1.ei@example.com",
+        "password":"15f56b",
+        "display_name":"Hassan INbd1 Ei"
+      },{
+        "email":"aneez.inbd1.ei@example.com",
+        "password":"dd2d39",
+        "display_name":"Aneez INbd1 Ei"
+      },{
+        "email":"siham.inbd1.ei@example.com",
+        "password":"bd00ea",
+        "display_name":"Siham INbd1 Ei"
+      },{
+        "email":"sura.inbd1.ei@example.com",
+        "password":"c348e1",
+        "display_name":"Sura INbd1 Ei"
+      },{
+        "email":"bejoy.inbd1.ei@example.com",
+        "password":"312014",
+        "display_name":"Bejoy INbd1 Ei"
+      },{
+        "email":"stacy.inbd1.ei@example.com",
+        "password":"39cc63",
+        "display_name":"Stacy INbd1 Ei"
+      },{
+        "email":"danielle.inbd1.ei@example.com",
+        "password":"3d2e0c",
+        "display_name":"Danielle INbd1 Ei"
+      }]
 
 You can use the [Sofi application](https://enbdg-sofi.openbankproject.com) to browse your transaction data (use the above username/password).
 
