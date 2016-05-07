@@ -116,7 +116,7 @@ Technical details about the OAuth flow are available [here](https://github.com/O
 * Try the [OBP API Explorer](https://enbdg-apiexplorer.openbankproject.com/) to browse and test the API.
 
 
-####Example Customer Logins
+####Customer Logins
 
 During the OAuth login, the user of your app will be asked for a customer username/password.
 
