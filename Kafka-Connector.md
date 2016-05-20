@@ -34,6 +34,8 @@ https://github.com/OpenBankProject/OBP-Kafka-Python
 The following KafkaInbound* classes give an indication of the basic data that is requested over the Kafka queue. These classes are serialised before sending over the Kafka queue. For the current status see the bottom of this file: 
 https://github.com/OpenBankProject/OBP-API/blob/develop/src/main/scala/code/bankconnectors/KafkaMappedConnector.scala
 
+Bank:
+
       case class KafkaInboundBank(
                                   id : String,
                                   short_name : String,
@@ -41,8 +43,100 @@ https://github.com/OpenBankProject/OBP-API/blob/develop/src/main/scala/code/bank
                                   logo : String,
                                   website : String)
 
+User:
+    
+      case class KafkaInboundValidatedUser(
+                                           email : String,
+                                           display_name : String)
 
-      /** Bank Branches
+Account and Transaction related:
+
+      case class KafkaInboundAccount(
+                                      id : String,
+                                      bank : String,
+                                      label : String,
+                                      number : String,
+                                      type : String,
+                                      balance : KafkaInboundBalance,
+                                      IBAN : String,
+                                      owners : List[String],
+                                      generate_public_view : Boolean,
+                                      generate_accountants_view : Boolean,
+                                      generate_auditors_view : Boolean)
+
+      case class KafkaInboundBalance(
+                                     currency : String,
+                                     amount : String)
+
+      case class KafkaInboundTransaction(
+                                          id : String,
+                                          this_account : KafkaInboundAccountId,
+                                          counterparty : Option[KafkaInboundTransactionCounterparty],
+                                          details : KafkaInboundTransactionDetails)
+
+      case class KafkaInboundTransactionCounterparty(
+                                               name : Option[String],  // Also known as Label
+                                               account_number : Option[String])
+
+      case class KafkaInboundAccountId(
+                                       id : String,
+                                       bank : String)
+
+
+
+      case class KafkaInboundTransactionDetails(
+                                            type : String,
+                                            description : String,
+                                            posted : String,
+                                            completed : String,
+                                            new_balance : String,
+                                            value : String)
+
+
+Customer (basic info only here):
+
+      case class KafkaInboundCustomer(
+                                       name: String,
+                                       number : String // customer number
+                                     )
+
+Customer related:
+
+      case class KafkaInboundCrmEvent(
+                                       id : String, // crmEventId
+                                       bank_id : String,
+                                       customer: KafkaInboundCustomer,
+                                       category : String,
+                                       detail : String,
+                                       channel : String,
+                                       actual_date: String
+                                     )
+
+Bank Open Data:
+
+      case class KafkaInboundAtm(
+                                  id : String,
+                                  bank_id: String,
+                                  name : String,
+                                  address : KafkaInboundAddress,
+                                  location : KafkaInboundLocation,
+                                  meta : KafkaInboundMeta
+                               )
+
+
+      case class KafkaInboundProduct(
+                                     bank_id : String,
+                                     code: String,
+                                     name : String,
+                                     category : String,
+                                     family : String,
+                                     super_family : String,
+                                     more_info_url : String,
+                                     meta : KafkaInboundMeta
+                                   )
+
+
+  /** Bank Branches
         *
         * @param id Uniquely identifies the Branch within the Bank. SHOULD be url friendly (no spaces etc.) Used in URLs
         * @param bank_id MUST match bank_id in Banks
@@ -101,88 +195,4 @@ https://github.com/OpenBankProject/OBP-API/blob/develop/src/main/scala/code/bank
                                       latitude : Double,
                                       longitude : Double)
 
-      case class KafkaInboundUser(
-                                  email : String,
-                                  password : String,
-                                  display_name : String)
 
-      case class KafkaInboundValidatedUser(
-                                           email : String,
-                                           display_name : String)
-
-      case class KafkaInboundAccount(
-                                      id : String,
-                                      bank : String,
-                                      label : String,
-                                      number : String,
-                                      type : String,
-                                      balance : KafkaInboundBalance,
-                                      IBAN : String,
-                                      owners : List[String],
-                                      generate_public_view : Boolean,
-                                      generate_accountants_view : Boolean,
-                                      generate_auditors_view : Boolean)
-
-      case class KafkaInboundBalance(
-                                     currency : String,
-                                     amount : String)
-
-      case class KafkaInboundTransaction(
-                                          id : String,
-                                          this_account : KafkaInboundAccountId,
-                                          counterparty : Option[KafkaInboundTransactionCounterparty],
-                                          details : KafkaInboundTransactionDetails)
-
-      case class KafkaInboundTransactionCounterparty(
-                                               name : Option[String],  // Also known as Label
-                                               account_number : Option[String])
-
-      case class KafkaInboundAccountId(
-                                       id : String,
-                                       bank : String)
-
-      case class KafkaInboundTransactionDetails(
-                                            type : String,
-                                            description : String,
-                                            posted : String,
-                                            completed : String,
-                                            new_balance : String,
-                                            value : String)
-
-
-      case class KafkaInboundAtm(
-                                  id : String,
-                                  bank_id: String,
-                                  name : String,
-                                  address : KafkaInboundAddress,
-                                  location : KafkaInboundLocation,
-                                  meta : KafkaInboundMeta
-                               )
-
-
-      case class KafkaInboundProduct(
-                                     bank_id : String,
-                                     code: String,
-                                     name : String,
-                                     category : String,
-                                     family : String,
-                                     super_family : String,
-                                     more_info_url : String,
-                                     meta : KafkaInboundMeta
-                                   )
-
-
-      case class KafkaInboundCrmEvent(
-                                       id : String, // crmEventId
-                                       bank_id : String,
-                                       customer: KafkaInboundCustomer,
-                                       category : String,
-                                       detail : String,
-                                       channel : String,
-                                       actual_date: String
-                                     )
-
-      case class KafkaInboundCustomer(
-                                       name: String,
-                                       number : String // customer number
-                                     )
