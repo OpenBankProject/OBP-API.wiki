@@ -29,7 +29,7 @@ https://hub.docker.com/r/openbankproject/obp-full-kafka/
 Run a south side Python Client (this is Apache licensed so you can use it as a starting point for a Proof of Concept) 
 https://github.com/OpenBankProject/OBP-Kafka-Python 
 
-## Data quick look
+## Message / Data format quick look
 
 The following KafkaInbound* classes give an indication of the basic data that is requested over the Kafka queue. These classes are serialised before sending over the Kafka queue. For the current status see the bottom of this file: 
 https://github.com/OpenBankProject/OBP-API/blob/develop/src/main/scala/code/bankconnectors/KafkaMappedConnector.scala
