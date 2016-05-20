@@ -10,13 +10,13 @@ The Kafka connector provides the following advantages when connecting OBP to a c
 * Connector Code (south of the Kafka queue) is not restricted to a JVM language (Scala, Java, Clojure etc.) You can use any language that speaks Kafka e.g. Python, Go, C# etc.
 
 
-	   OBP
-	    |
-	North side (Scala or any JVM language)
-	  Kafka
-	South side (Any language)
-	    | 
-	Core Banking
+		   OBP
+		    |
+		North side (Scala or any JVM language)
+		  Kafka
+		South side (Any language)
+		    | 
+		Core Banking
 
 ## Status
 
