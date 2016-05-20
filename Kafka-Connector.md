@@ -31,7 +31,7 @@ https://github.com/OpenBankProject/OBP-Kafka-Python
 
 ## Message / Data format quick look
 
-The following KafkaInbound* classes give an indication of the data that is requested over the Kafka queue. These classes are currently serialised to json for the queue. For the current status use the ~~force~~ [source] 
+The following KafkaInbound* classes give an indication of the data that is requested over the Kafka queue. These classes are currently serialised to json for the queue. For the current status, use the ~~force~~ [source] 
 (https://github.com/OpenBankProject/OBP-API/blob/develop/src/main/scala/code/bankconnectors/KafkaMappedConnector.scala)
 
 Bank:
