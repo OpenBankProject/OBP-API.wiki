@@ -12,9 +12,9 @@ The Kafka connector provides the following advantages when connecting OBP to a c
 
 		   OBP
 		    |
-		North side (Scala or any JVM language)
+		North side connector (Scala or any JVM language)
 		  Kafka
-		South side (Any language)
+		South side connector (Any language)
 		    | 
 		Core Banking
 
