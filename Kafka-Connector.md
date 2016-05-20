@@ -22,14 +22,14 @@ The Kafka connector provides the following advantages when connecting OBP to a c
 
 The Kafka Connector is under rapid development. TESOBE is using it as the prefered method to connect to core banking systems (with south side code so far in Go, Scala and Python).
 
-## Quick Try 
+## Try using Docker 
 Run the OBP Kafka Docker Image:
 https://hub.docker.com/r/openbankproject/obp-full-kafka/
 
-Run a south side Python Client (this is Apache licensed so you can use it as a starting point for a Proof of Concept) 
+And run an example Python script on the south side to respond to requests on the queue
 https://github.com/OpenBankProject/OBP-Kafka-Python 
 
-## Message / Data format quick look
+## Message / Data requirements
 
 The following KafkaInbound* classes give an indication of the data that is requested over the Kafka queue. These classes are currently serialised to json for the queue. For the current status, use the ~~force~~ [source] 
 (https://github.com/OpenBankProject/OBP-API/blob/develop/src/main/scala/code/bankconnectors/KafkaMappedConnector.scala)
