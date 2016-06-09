@@ -101,8 +101,7 @@ During the OAuth login, the user of your app will be asked for a customer userna
 
 Here is an example login to test your Direct Login or OAuth flow:
 
-    username : robert.x.0.gh@example.com
-    password : 3e3a3102
+    username / password : robert.x.0.gh@example.com / 3e3a3102
 
 Note: In order to access the proper simulated accounts, please ask a member of the Open Bank Project team for a login. You can use this [application](https://bnpparibas-sofi.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
