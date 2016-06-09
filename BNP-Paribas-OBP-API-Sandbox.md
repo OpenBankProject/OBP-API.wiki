@@ -15,12 +15,29 @@ Customer facing retail banking and fintech applications for consumers, SMEs, ass
 ####What data and services can I access?
 
 This OBP instance contains a mixture of dummy customer related data (see the list below) and anonymised BNP Paribas warehouse data. 
+
+####Dummy Customer related data / APIs include:
  
 * Account information, balance and transaction history of multiple bank accounts
 * Enrich bank transactions with metadata (tags, comments, urls and geolocation) for example to link a receipt or video to a transaction
 * Create/Access different views on accounts. Each view grants a subset of the data to a restricted group of users. For example, a customer could offer special views on his account to his accountants, auditors or regulators. A charity might open their accounts to the public
 * Initiate payments
 * Onboard Customers (KYC etc.)
+
+####Anonymised Data Warehouse data:
+
+To get access to the Anonymised Data Warehouse data please
+
+1) **Logout** here https://bnpparibas-api.openbankproject.com/
+
+2) **Register** a username / password that will be used in your App to get access to the anonymised datawarehouse data. 
+
+3) **Login** here as that user https://bnpparibas-apiexplorer.openbankproject.com/
+
+4) Get the user_id of this user using the API / API Explorer https://bnpparibas-apiexplorer.openbankproject.com/?version=2.0.0&ignoredefcat=true#2_0_0-getCurrentUser
+
+
+ 
 
 For the API documentation, please see the link below. 
 
