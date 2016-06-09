@@ -20,10 +20,7 @@ This OBP instance contains a mixture of dummy customer related data (see the lis
 * Enrich bank transactions with metadata (tags, comments, urls and geolocation) for example to link a receipt or video to a transaction
 * Create/Access different views on accounts. Each view grants a subset of the data to a restricted group of users. For example, a customer could offer special views on his account to his accountants, auditors or regulators. A charity might open their accounts to the public
 * Initiate payments
-* Access Customer messages
-* List credit/debit cards held by a customer
-* Access data related to branches, ATMs and financial products 
-
+* Onboard Customers (KYC etc.)
 
 For the API documentation, please see the link below. 
 
@@ -64,15 +61,6 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
     https://bnpparibas.openbankproject.com/obp/v1.4.0/banks/bnpparibas-xx-a1/
     404 Not Found
 
-*   Q: Why am I not seeing any data for the test user?
-
-    A: You need to use a test user appropriate to your city. This is encoded in the email address as the first initial, so:
-
-    -   xxxxx.b.p@example.com --> .be --> Brussels
-    -   xxxxx.f.p@example.com --> .fr --> Paris
-    -   xxxxx.i.p@example.com --> .it --> Rome
-    -   xxxxx.t.p@example.com --> .tr --> Istanbul
-    -   xxxxx.u.p@example.com --> .us --> San Francisco
 
 *   Q: Why doesn't it work?
 
@@ -94,12 +82,12 @@ Technical details about the OAuth flow including getting a request token, redire
 
 During the OAuth login, the user of your app will be asked for a customer username/password.
 
-Here is an example login to test your OAuth flow:
+Here is an example login to test your Direct Login or OAuth flow:
 
-    username : coming soon
-    password : coming soon
+    username : robert.x.0.gh@example.com
+    password : 3e3a3102
 
-Note: In order to access the proper simulated accounts, please ask a member of the Open Bank Project team for a login. You can use this [application](https://bnp-paribas-sofi.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
+Note: In order to access the proper simulated accounts, please ask a member of the Open Bank Project team for a login. You can use this [application](https://bnpparibas-sofi.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
 ####Questions / Contact?
 * For questions about the hackathon events please see:
