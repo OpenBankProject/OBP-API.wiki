@@ -33,40 +33,40 @@ Customer facing retail banking and fintech applications for consumers, SMEs, ass
 For the API documentation, please see the link below. 
 
 ####Application registration 
-You will need to register your application [here](https://bnp-paribas.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** authentication.
+You will need to register your application [here](https://bnpparibas.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** authentication.
 
 
 ####OAuth
 To get started with OBP and OAuth we recommend you use (and fork) one of our [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
  
-**Note**: Many examples in the docs / SDKs use the general OBP sandbox domain. Make sure you use the correct domain in all calls i.e. ***bnp-paribas.openbankproject.com*** !
+**Note**: Many examples in the docs / SDKs use the general OBP sandbox domain. Make sure you use the correct domain in all calls i.e. ***bnpparibas.openbankproject.com*** !
 
 ####FAQ:
 
 *   Q: I'm getting a 401 even if I enter the right consumer key and secret. Is the endpoint: apisandbox... correct ?
 
-    A: No, its bnp-paribas.openbankproject.com
+    A: No, its bnpparibas.openbankproject.com
 
 *   Q: I'm getting 404's / errors
 
     A: Avoid trailing slashes:
 
-    https://bnp-paribas.openbankproject.com/obp/v1.4.0
+    https://bnpparibas.openbankproject.com/obp/v1.4.0
     200 OK
 
-    https://bnp-paribas.openbankproject.com/obp/v1.4.0/
+    https://bnpparibas.openbankproject.com/obp/v1.4.0/
     404 Not Found
 
-    https://bnp-paribas.openbankproject.com/obp/v1.4.0/banks
+    https://bnpparibas.openbankproject.com/obp/v1.4.0/banks
     200 OK
 
-    https://bnp-paribas.openbankproject.com/obp/v1.4.0/banks/
+    https://bnpparibas.openbankproject.com/obp/v1.4.0/banks/
     200 OK {"error":"error"}
 
-    https://bnp-paribas.openbankproject.com/obp/v1.4.0/banks/bnpparibas-xx-a1
+    https://bnpparibas.openbankproject.com/obp/v1.4.0/banks/bnpparibas-xx-a1
     200 OK
 
-    https://bnp-paribas.openbankproject.com/obp/v1.4.0/banks/bnpparibas-xx-a1/
+    https://bnpparibas.openbankproject.com/obp/v1.4.0/banks/bnpparibas-xx-a1/
     404 Not Found
 
 *   Q: Why am I not seeing any data for the test user?
@@ -91,9 +91,9 @@ Technical details about the OAuth flow including getting a request token, redire
 
 
 ####API documentation
-* For the current **stable** API version [see 1.2.1](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.2.1). 
+* For the current **stable** API version [see 1.3.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.3.0). 
 
-* For the latest draft [see 1.4.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.4.0)
+* For the latest version [see 2.0.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V2.0.0)
 
 ####Customer logins
 
@@ -101,8 +101,8 @@ During the OAuth login, the user of your app will be asked for a customer userna
 
 Here is an example login to test your OAuth flow:
 
-    username : obptest.x.a1@example.com
-    password : 2d7b7353
+    username : coming soon
+    password : coming soon
 
 Note: In order to access the proper simulated accounts, please ask a member of the Open Bank Project team for a login. You can use this [application](https://bnp-paribas-sofi.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
@@ -113,10 +113,10 @@ Note: In order to access the proper simulated accounts, please ask a member of t
 
 * To contact Open Bank Project use:
 
-    Email: bnpp@openbankproject.com 
+    Email: contact@openbankproject.com 
  		
     Twitter: **[@OpenBankProject](https://twitter.com/openbankproject)**
 
-    Hackpad (for notes): https://hackpad.com/OBP-BNPP-slveCQz1Ptt 
+    Slack: https://openbankproject.slack.com 
 
  
