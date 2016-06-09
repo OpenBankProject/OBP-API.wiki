@@ -34,10 +34,10 @@ To get access to the Anonymised Data Warehouse data please
 
 3) **Login** here as that user https://bnpparibas-apiexplorer.openbankproject.com/
 
-4) Get the user_id of this user using the API / API Explorer https://bnpparibas-apiexplorer.openbankproject.com/?version=2.0.0&ignoredefcat=true#2_0_0-getCurrentUser
+4) **Get the user_id of this user** using the API / API Explorer https://bnpparibas-apiexplorer.openbankproject.com/?version=2.0.0&ignoredefcat=true#2_0_0-getCurrentUser
 
+5) **Send us the user_id** to contact@tesobe.com 
 
- 
 
 For the API documentation, please see the link below. 
 
