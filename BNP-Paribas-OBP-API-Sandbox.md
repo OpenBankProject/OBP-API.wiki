@@ -1,6 +1,6 @@
 ####Hello!
 
-This is a special page for the **BNP Paribas** OBP API sandbox created for the [BNP Paribas International Hackathon](http://www.international-hackathon.com/) on June 17-19 2016 in Brussels, Istanbul, Paris, Rome, Berlin, London and San Fransisco.  
+This is a special page for the **BNP Paribas** OBP API sandbox created for the [BNP Paribas International Hackathon](https://international-hackathon.bnpparibas/) on June 17-19 2016 in Brussels, Istanbul, Paris, Rome, Berlin, London and San Fransisco.  
 
 
 ####Status
@@ -13,6 +13,9 @@ Open Bank Project is an open source API for banks that provides a RESTful interf
 Customer facing retail banking and fintech applications for consumers, SMEs, associations, charities, governments and NGOs; including (but not limited to!) Personal Finance Management (PFM) Solutions, online accounting integration, financial widgets, Savings Apps, Education Apps, Gamification, Peace of Mind Apps, Transparency Apps, Crowd funding, on boarding, CRM etc.. 
 
 ####What data and services can I access?
+
+This OBP instance contains a mixture of dummy customer related data (see the list below) and anonymised BNP Paribas warehouse data. 
+ 
 * Account information, balance and transaction history of multiple bank accounts
 * Enrich bank transactions with metadata (tags, comments, urls and geolocation) for example to link a receipt or video to a transaction
 * Create/Access different views on accounts. Each view grants a subset of the data to a restricted group of users. For example, a customer could offer special views on his account to his accountants, auditors or regulators. A charity might open their accounts to the public
@@ -21,14 +24,6 @@ Customer facing retail banking and fintech applications for consumers, SMEs, ass
 * List credit/debit cards held by a customer
 * Access data related to branches, ATMs and financial products 
 
-####This OBP instance contains five banks: 
-
-* BNP Paribas - France
-* BNP Paribas FORTIS - Belgium
-* Bank of the West - USA
-* TEB - Turkey
-* BNL - Italy
- 
 
 For the API documentation, please see the link below. 
 
