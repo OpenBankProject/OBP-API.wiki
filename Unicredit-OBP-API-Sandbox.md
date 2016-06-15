@@ -106,9 +106,6 @@ Here is an example login to test your Direct Login or OAuth flow:
 Note: In order to access the proper simulated accounts, please ask a member of the Open Bank Project team for a login. You can use this [application](https://unicredit-sofi.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
 ####Questions / Contact?
-* For questions about the hackathon events please see:
- 
- 		http://www.international-hackathon.com/
 
 * To contact Open Bank Project use:
 
