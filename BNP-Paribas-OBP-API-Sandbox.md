@@ -99,7 +99,7 @@ Technical details about the OAuth flow including getting a request token, redire
 
 During the OAuth login, the user of your app will be asked for a customer username/password.
 
-Here is an example logins (email / password) to test your Direct Login or OAuth flow:
+Here are some example logins (email / password) to test your Direct Login or OAuth flow:
 
 
     "email":"robin.fr.04@example.com",
