@@ -99,9 +99,26 @@ Technical details about the OAuth flow including getting a request token, redire
 
 During the OAuth login, the user of your app will be asked for a customer username/password.
 
-Here is an example login to test your Direct Login or OAuth flow:
+Here is an example logins (email / password) to test your Direct Login or OAuth flow:
 
-    username / password : robert.x.0.gh@example.com / 3e3a3102
+
+    "email":"robin.fr.04@example.com",
+    "password":"ed8992",
+    "display_name":"Robin Fr.04"
+  },{
+    "email":"suzanne.fr.04@example.com",
+    "password":"29200a",
+    "display_name":"Suzanne Fr.04"
+  },{
+    "email":"nathan.fr.04@example.com",
+    "password":"ca577d",
+    "display_name":"Nathan Fr.04"
+  },{
+    "email":"ellie.fr.04@example.com",
+    "password":"3a02dd",
+    "display_name":"Ellie Fr.04"
+
+
 
 Note: In order to access the proper simulated accounts, please ask a member of the Open Bank Project team for a login. You can use this [application](https://bnpparibas-sofi.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
