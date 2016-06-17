@@ -7,16 +7,16 @@ This is a special page for the **BNP Paribas** OBP API sandbox created for the [
 This document may be updated. The sandbox is in the process of being created and some data / endpoints may change.
 
 ####Overview
-Open Bank Project is an open source API for banks that provides a RESTful interface for developers to build customer facing applications without needing to code for each bank and/or account type differently. You can use it as a flexible toolbox of data and services to help realise (a.k.a. hack!) your ideas together. For the hackathons, developers have access to *simulated* transaction data for imaginary customers that match certain customer profiles.   
+Open Bank Project is an open source API for banks that provides a RESTful interface for developers to build customer facing applications without needing to code for each bank and/or account type differently. You can use it as a flexible toolbox of data and services to help realise (a.k.a. hack!) your ideas together. For these hackathons, developers have access to *simulated* transaction data for imaginary customers and anonymised data which requires explicit permision to access (see below).   
 
 ####What sort of applications can I build with the OBP API?
-Customer facing retail banking and fintech applications for consumers, SMEs, associations, charities, governments and NGOs; including (but not limited to!) Personal Finance Management (PFM) Solutions, online accounting integration, financial widgets, Savings Apps, Education Apps, Gamification, Peace of Mind Apps, Transparency Apps, Crowd funding, on boarding, CRM etc.. 
+Customer facing retail banking and fintech applications for consumers, SMEs, associations, charities, governments and NGOs; including (but not limited to!) Personal Finance Management (PFM) Solutions, online accounting integration, financial widgets, Savings Apps, Education Apps, Gamification, Peace of Mind Apps, Transparency Apps, Crowd funding, on boarding, CRM, Data Analytics etc.. 
 
 ####What data and services can I access?
 
 This OBP instance contains a mixture of dummy customer related data (see the list below) and anonymised BNP Paribas warehouse data. 
 
-####Dummy Customer related data / APIs include:
+####Dummy Customer related data / services include:
  
 * Account information, balance and transaction history of multiple bank accounts
 * Enrich bank transactions with metadata (tags, comments, urls and geolocation) for example to link a receipt or video to a transaction
@@ -47,6 +47,11 @@ To get access to the Anonymised Data Warehouse data please
 
 ####Application registration 
 You will need to register your application [here](https://bnpparibas.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** or **Direct Login** authentication.
+
+
+####Direct Login
+For hackathon situations, unless you are already familiar / connected to our OAuth server, we recommend Direct Login.
+See the [Direct Login instructions here](https://github.com/OpenBankProject/OBP-API/wiki/Direct-Login)
 
 
 ####OAuth
