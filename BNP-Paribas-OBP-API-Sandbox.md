@@ -4,7 +4,7 @@ This is a special page for the **BNP Paribas** OBP API sandbox created for the [
 
 
 ####Status
-This document may be updated. The sandbox is in the process of being created and some data / endpoints may change.
+This document may be updated. 
 
 ####Overview
 Open Bank Project is an open source API for banks that provides a RESTful interface for developers to build customer facing applications without needing to code for each bank and/or account type differently. You can use it as a flexible toolbox of data and services to help realise (a.k.a. hack!) your ideas together. For these hackathons, developers have access to *simulated* transaction data for imaginary customers and anonymised data which requires explicit permision to access (see below).   
@@ -44,6 +44,7 @@ To get access to the Anonymised Data Warehouse data please
 
 8) **If you have questions** please post to the BNPP-ih-2016 channel on Slack.
 
+For a list of fieldnames available to search [please use the private slack channel here](https://openbankproject.slack.com/messages/bnpp-ih-2016/)
 
 ####Application registration 
 You will need to register your application [here](https://bnpparibas.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** or **Direct Login** authentication.
