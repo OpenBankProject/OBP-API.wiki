@@ -21,7 +21,7 @@ This OBP instance contains a mixture of dummy customer related data (see the lis
 * Account information, balance and transaction history of multiple bank accounts
 * Enrich bank transactions with metadata (tags, comments, urls and geolocation) for example to link a receipt or video to a transaction
 * Create/Access different views on accounts. Each view grants a subset of the data to a restricted group of users. For example, a customer could offer special views on his account to his accountants, auditors or regulators. A charity might open their accounts to the public
-* Initiate payments
+* Initiate payments (Transaction Requests)
 * Onboard Customers (KYC etc.)
 
 ####Anonymised Data Warehouse data:
@@ -36,13 +36,17 @@ To get access to the Anonymised Data Warehouse data please
 
 4) **Get the user_id of this user** using the API / API Explorer https://bnpparibas-apiexplorer.openbankproject.com/?version=2.0.0&ignoredefcat=true#2_0_0-getCurrentUser
 
-5) **Send us your Full Name, Project Name, email and the user_id(s) that should access this data** to contact@tesobe.com 
+5) **Send us your Full Name, Project Name, email and the user_id(s) that should access this data** to contact@tesobe.com or via Slack.
 
+6) **Once we have granted you access we will notifiy you on Slack** 
 
-For the API documentation, please see the link below. 
+7) **Now you can use the end point documented at [https://bnpparibas-apiexplorer.openbankproject.com/#2_0_0-elasticSearchWarehouse](Search Warehouse)
+
+8) **If you have questions** please post to the BNPP-ih-2016 channel on Slack.
+
 
 ####Application registration 
-You will need to register your application [here](https://bnpparibas.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** authentication.
+You will need to register your application [here](https://bnpparibas.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** or **Direct Login** authentication.
 
 
 ####OAuth
@@ -93,11 +97,11 @@ Technical details about the OAuth flow including getting a request token, redire
 ####API documentation
 * For the current **stable** API version [see 1.3.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.3.0). 
 
-* For the latest version [see 2.0.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V2.0.0)
+* For the latest version (recomended) [see 2.0.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V2.0.0)
 
 ####Customer logins
 
-During the OAuth login, the user of your app will be asked for a customer username/password.
+During the OAuth login or Direct Login, the user of your app will be asked for a customer username/password.
 
 Here are some example logins (email / password) to test your Direct Login or OAuth flow:
 
@@ -125,7 +129,7 @@ Note: In order to access the proper simulated accounts, please ask a member of t
 ####Questions / Contact?
 * For questions about the hackathon events please see:
  
- 		http://www.international-hackathon.com/
+ 		http://www.international-hackathon.bnpparibas
 
 * To contact Open Bank Project use:
 
