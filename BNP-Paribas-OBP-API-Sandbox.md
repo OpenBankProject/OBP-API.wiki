@@ -88,7 +88,7 @@ For more information about Elastic Search query syntax see [https://www.elastic.
 For a list of fieldnames available to search [please use the private slack channel here](https://openbankproject.slack.com/messages/bnpp-ih-2016/)
 
 ####Application registration 
-You will need to register your application [here](https://bnpparibas.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** or **Direct Login** authentication.
+You will need to register your application [here](https://bnpparibas-api.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** or **Direct Login** authentication.
 
 
 ####Direct Login
@@ -99,34 +99,34 @@ See the [Direct Login instructions here](https://github.com/OpenBankProject/OBP-
 ####OAuth
 To get started with OBP and OAuth we recommend you use (and fork) one of our [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
  
-**Note**: Many examples in the docs / SDKs use the general OBP sandbox domain. Make sure you use the correct domain in all calls i.e. ***bnpparibas.openbankproject.com*** !
+**Note**: Many examples in the docs / SDKs use the general OBP sandbox domain. Make sure you use the correct domain in all calls i.e. ***bnpparibas-api.openbankproject.com*** !
 
 ####FAQ:
 
 *   Q: I'm getting a 401 even if I enter the right consumer key and secret. Is the endpoint: apisandbox... correct ?
 
-    A: No, its bnpparibas.openbankproject.com
+    A: No, its bnpparibas-api.openbankproject.com
 
 *   Q: I'm getting 404's / errors
 
     A: Avoid trailing slashes:
 
-    https://bnpparibas.openbankproject.com/obp/v1.4.0
+    https://bnpparibas-api.openbankproject.com/obp/v1.4.0
     200 OK
 
-    https://bnpparibas.openbankproject.com/obp/v1.4.0/
+    https://bnpparibas-api.openbankproject.com/obp/v1.4.0/
     404 Not Found
 
-    https://bnpparibas.openbankproject.com/obp/v1.4.0/banks
+    https://bnpparibas-api.openbankproject.com/obp/v1.4.0/banks
     200 OK
 
-    https://bnpparibas.openbankproject.com/obp/v1.4.0/banks/
+    https://bnpparibas-api.openbankproject.com/obp/v1.4.0/banks/
     200 OK {"error":"error"}
 
-    https://bnpparibas.openbankproject.com/obp/v1.4.0/banks/bnpparibas-xx-a1
+    https://bnpparibas-api.openbankproject.com/obp/v1.4.0/banks/bnpparibas-xx-a1
     200 OK
 
-    https://bnpparibas.openbankproject.com/obp/v1.4.0/banks/bnpparibas-xx-a1/
+    https://bnpparibas-api.openbankproject.com/obp/v1.4.0/banks/bnpparibas-xx-a1/
     404 Not Found
 
 
