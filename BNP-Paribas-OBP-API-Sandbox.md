@@ -80,6 +80,8 @@ CUSTOMER, TRANSACTION, YEARLY_CUSTOMER_CHARGE, CONTRACT, CUSTOMER_DECLARED_PRODU
 	/search/warehouse/source=%7B%0D%0A++++%22from%22+%3A+2%2C+%22size%22+%3A+2%2C%0D%0A++++%22query%22+%3A+%7B%0D%0A++++++++%22term%22+%3A+%7B+%22customer_id%22+%3A+%22000000000000262237%22+%7D%0D%0A++++%7D%0D%0A%7D
 
 
+For more information about Elastic Search query syntax see [https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax](here)
+
 
 8) **If you have questions** please post to the BNPP-ih-2016 channel on Slack.
 
