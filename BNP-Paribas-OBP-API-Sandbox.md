@@ -56,6 +56,8 @@ CUSTOMER, TRANSACTION, YEARLY_CUSTOMER_CHARGE, CONTRACT, CUSTOMER_DECLARED_PRODU
 
     To get all ASSET records for specified customer /search/warehouse/esType=ASSET&df=customer_id&q=000000000000262237
 
+    To get CUSTOMERs from the production002 use /search/warehouse/esType=CUSTOMER&q=_index:production002
+
     If you want to "page" through many records, change the "from": 
 
 
