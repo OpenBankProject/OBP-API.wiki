@@ -44,7 +44,9 @@ To get access to the Anonymised Data Warehouse data please
 
 Examples:
 
-   Get all TRANSACTIONs /search/warehouse/df=_type&q=TRANSACTION
+
+    Get all TRANSACTIONs /search/warehouse/df=_type&q=TRANSACTION
+
 
 8) **If you have questions** please post to the BNPP-ih-2016 channel on Slack.
 
