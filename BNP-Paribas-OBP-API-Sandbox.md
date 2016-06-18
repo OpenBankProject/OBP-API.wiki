@@ -24,10 +24,6 @@ This OBP instance contains a mixture of dummy customer related data (see the lis
 * Initiate payments (Transaction Requests)
 * Onboard Customers (KYC etc.)
 
-####Available types in the warehouse:
-
-* Types at index production001:
-CUSTOMER, TRANSACTION, YEARLY_CUSTOMER_CHARGE, CONTRACT, CUSTOMER_DECLARED_PRODUCT, CUSTOMER_TAX, ASSET, INCOME, SME, MARKET
 
 ####Anonymised Data Warehouse data:
 
@@ -46,6 +42,12 @@ To get access to the Anonymised Data Warehouse data please
 6) **Once we have granted you access we will notifiy you on Slack** 
 
 7) **Now you can use the end point documented at [https://bnpparibas-apiexplorer.openbankproject.com/#2_0_0-elasticSearchWarehouse](Search Warehouse) 
+
+
+####Available types in the warehouse:
+
+* Types at index production001:
+CUSTOMER, TRANSACTION, YEARLY_CUSTOMER_CHARGE, CONTRACT, CUSTOMER_DECLARED_PRODUCT, CUSTOMER_TAX, ASSET, INCOME, SME, MARKET
 
 ####Search Warehouse examples:
 
