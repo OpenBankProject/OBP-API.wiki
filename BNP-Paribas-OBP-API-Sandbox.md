@@ -45,11 +45,11 @@ To get access to the Anonymised Data Warehouse data please
 Examples:
 
 
-    Get all TRANSACTIONs /search/warehouse/df=_type&q=TRANSACTION
+    To get all TRANSACTIONs /search/warehouse/df=_type&q=TRANSACTION
 
-    Get all ASSET records for specified customer /search/warehouse/esType=ASSET&df=customer_id&q=000000000000262237
+    To get all ASSET records for specified customer /search/warehouse/esType=ASSET&df=customer_id&q=000000000000262237
 
-    To "page" change the "from" 
+    If you want to "page" through many records, change the "from": 
 
 
 	{
