@@ -49,6 +49,30 @@ Examples:
 
     Get all ASSET records for specified customer /search/warehouse/esType=ASSET&df=customer_id&q=000000000000262237
 
+    To "page" change the "from" 
+
+
+	{
+	    "from" : 0, "size" : 2,
+	    "query" : {
+	        "term" : { "customer_id" : "000000000000262237" }
+	    }
+	}
+
+        Which must be urlencoded:
+
+	/search/warehouse/source=%7B%0D%0A++++%22from%22+%3A+0%2C+%22size%22+%3A+2%2C%0D%0A++++%22query%22+%3A+%7B%0D%0A++++++++%22term%22+%3A+%7B+%22customer_id%22+%3A+%22000000000000262237%22+%7D%0D%0A++++%7D%0D%0A%7D
+
+	{
+	    "from" : 2, "size" : 2,
+	    "query" : {
+	        "term" : { "customer_id" : "000000000000262237" }
+	    }
+	}
+
+	/search/warehouse/source=%7B%0D%0A++++%22from%22+%3A+2%2C+%22size%22+%3A+2%2C%0D%0A++++%22query%22+%3A+%7B%0D%0A++++++++%22term%22+%3A+%7B+%22customer_id%22+%3A+%22000000000000262237%22+%7D%0D%0A++++%7D%0D%0A%7D
+
+
 
 8) **If you have questions** please post to the BNPP-ih-2016 channel on Slack.
 
