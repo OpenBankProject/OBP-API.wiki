@@ -42,7 +42,7 @@ To get access to the Anonymised Data Warehouse data please
 
 7) **Now you can use the end point documented at [https://bnpparibas-apiexplorer.openbankproject.com/#2_0_0-elasticSearchWarehouse](Search Warehouse) 
 
-Examples:
+####Warehouse Search examples:
 
 
     To get all TRANSACTIONs /search/warehouse/df=_type&q=TRANSACTION
