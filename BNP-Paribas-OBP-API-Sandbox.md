@@ -47,6 +47,8 @@ Examples:
 
     Get all TRANSACTIONs /search/warehouse/df=_type&q=TRANSACTION
 
+    Get all ASSET records for specified customer /search/warehouse/esType=ASSET&df=customer_id&q=000000000000262237
+
 
 8) **If you have questions** please post to the BNPP-ih-2016 channel on Slack.
 
