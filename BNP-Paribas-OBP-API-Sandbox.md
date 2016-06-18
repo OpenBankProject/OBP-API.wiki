@@ -24,6 +24,11 @@ This OBP instance contains a mixture of dummy customer related data (see the lis
 * Initiate payments (Transaction Requests)
 * Onboard Customers (KYC etc.)
 
+####Available types in the warehouse:
+
+* Types at index production001:
+CUSTOMER, TRANSACTION, YEARLY_CUSTOMER_CHARGE, CONTRACT, CUSTOMER_DECLARED_PRODUCT, CUSTOMER_TAX, ASSET, INCOME, SME, MARKET
+
 ####Anonymised Data Warehouse data:
 
 To get access to the Anonymised Data Warehouse data please
