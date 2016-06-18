@@ -40,7 +40,11 @@ To get access to the Anonymised Data Warehouse data please
 
 6) **Once we have granted you access we will notifiy you on Slack** 
 
-7) **Now you can use the end point documented at [https://bnpparibas-apiexplorer.openbankproject.com/#2_0_0-elasticSearchWarehouse](Search Warehouse)
+7) **Now you can use the end point documented at [https://bnpparibas-apiexplorer.openbankproject.com/#2_0_0-elasticSearchWarehouse](Search Warehouse) 
+
+Examples:
+
+   Get all TRANSACTIONs /search/warehouse/df=_type&q=TRANSACTION
 
 8) **If you have questions** please post to the BNPP-ih-2016 channel on Slack.
 
