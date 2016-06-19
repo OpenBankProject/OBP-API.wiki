@@ -64,28 +64,11 @@ CUSTOMER, TRANSACTION, YEARLY_CUSTOMER_CHARGE, CONTRACT, CUSTOMER_DECLARED_PRODU
 
      /search/warehouse/esType=CUSTOMER&q=_index:production002
 
-    If you want to "page" through many records, change the "from": 
+    If you want to "page" through many records, use "from":
 
+     /search/warehouse/df=_type&q=TRANSACTION&size=1&from=0
 
-	{
-	    "from" : 0, "size" : 2,
-	    "query" : {
-	        "term" : { "customer_id" : "000000000000262237" }
-	    }
-	}
-
-        Which must be urlencoded:
-
-	/search/warehouse/source=%7B%0D%0A++++%22from%22+%3A+0%2C+%22size%22+%3A+2%2C%0D%0A++++%22query%22+%3A+%7B%0D%0A++++++++%22term%22+%3A+%7B+%22customer_id%22+%3A+%22000000000000262237%22+%7D%0D%0A++++%7D%0D%0A%7D
-
-	{
-	    "from" : 2, "size" : 2,
-	    "query" : {
-	        "term" : { "customer_id" : "000000000000262237" }
-	    }
-	}
-
-	/search/warehouse/source=%7B%0D%0A++++%22from%22+%3A+2%2C+%22size%22+%3A+2%2C%0D%0A++++%22query%22+%3A+%7B%0D%0A++++++++%22term%22+%3A+%7B+%22customer_id%22+%3A+%22000000000000262237%22+%7D%0D%0A++++%7D%0D%0A%7D
+    Note: You need to have a query "q" in your request for "from" to work.
 
 
 For more information about Elastic Search query syntax see [https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax](here)
