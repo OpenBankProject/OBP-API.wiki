@@ -55,22 +55,18 @@ CUSTOMER, TRANSACTION, YEARLY_CUSTOMER_CHARGE, CONTRACT, CUSTOMER_DECLARED_PRODU
     To get all TRANSACTIONs:
      /search/warehouse/df=_type&q=TRANSACTION
 
-    To scroll through TRANSACTION (use size=1 and from=n). 
+    To "scroll" through TRANSACTION (use size=1 and from=n). 
     Note: q is required. The default field (df) is set to _type. Thus we search for records of type TRANSACTION:
     https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/df=_type&q=TRANSACTION&size=1&from=34
 
+    To get transactions of one particular customer:
+    https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/esType=TRANSACTION&q=customer_id:000000000000000502&size=500&from=1
 
     To get all ASSET records for specified customer: 
      /search/warehouse/esType=ASSET&df=customer_id&q=000000000000262237
 
     To get CUSTOMERs from the production002 use:
      /search/warehouse/esType=CUSTOMER&q=_index:production002
-
-    If you want to "page" through many records, use "from":
-
-     /search/warehouse/df=_type&q=TRANSACTION&size=1&from=0
-
-    Note: You need to have a query "q" in your request for "from" to work.
 
 
 For more information about Elastic Search query syntax see [https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax](here)
