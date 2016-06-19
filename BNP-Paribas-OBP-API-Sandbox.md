@@ -53,20 +53,17 @@ CUSTOMER, TRANSACTION, YEARLY_CUSTOMER_CHARGE, CONTRACT, CUSTOMER_DECLARED_PRODU
 
 
     To get all TRANSACTIONs:
-
      /search/warehouse/df=_type&q=TRANSACTION
 
-    To scroll through TRANSACTION (use size=1 and from=n). Note q is required. 
-
+    To scroll through TRANSACTION (use size=1 and from=n). 
+    Note: q is required. The default field (df) is set to _type. Thus we search for records of type TRANSACTION:
     https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/df=_type&q=TRANSACTION&size=1&from=34
 
 
     To get all ASSET records for specified customer: 
-
      /search/warehouse/esType=ASSET&df=customer_id&q=000000000000262237
 
     To get CUSTOMERs from the production002 use:
-
      /search/warehouse/esType=CUSTOMER&q=_index:production002
 
     If you want to "page" through many records, use "from":
