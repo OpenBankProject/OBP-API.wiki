@@ -56,6 +56,11 @@ CUSTOMER, TRANSACTION, YEARLY_CUSTOMER_CHARGE, CONTRACT, CUSTOMER_DECLARED_PRODU
 
      /search/warehouse/df=_type&q=TRANSACTION
 
+    To scroll through TRANSACTION (use size=1 and from=n). Note q is required. 
+
+    https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/df=_type&q=TRANSACTION&size=1&from=34
+
+
     To get all ASSET records for specified customer: 
 
      /search/warehouse/esType=ASSET&df=customer_id&q=000000000000262237
