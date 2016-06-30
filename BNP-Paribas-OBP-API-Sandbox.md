@@ -27,7 +27,7 @@ This OBP instance contains a mixture of dummy customer related data (see the lis
 
 ####Anonymised Data Warehouse data:
 
-To get access to the Anonymised Data Warehouse data please
+**Please note: Access to the Anonymised Data Warehouse is restricted to the participants of the Internatational Hackathon**
 
 1) **Logout** here https://bnpparibas-api.openbankproject.com/
 
