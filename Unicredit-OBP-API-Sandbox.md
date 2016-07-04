@@ -24,21 +24,6 @@ This OBP instance contains a mixture of dummy customer related data (see the lis
 * Initiate payments
 * Onboard Customers (KYC etc.)
 
-####Anonymised Data Warehouse data:
-
-To get access to the Anonymised Data Warehouse data please
-
-1) **Logout** here https://unicredit-api.openbankproject.com/
-
-2) **Register** a username / password that will be used in your App to get access to the anonymised datawarehouse data. 
-
-3) **Login** here as that user https://unicredit-apiexplorer.openbankproject.com/
-
-4) **Get the user_id of this user** using the API / API Explorer https://unicredit-apiexplorer.openbankproject.com/?version=2.0.0&ignoredefcat=true#2_0_0-getCurrentUser
-
-5) **Send us your Full Name, Project Name, email and the user_id(s) that should access this data** to contact@tesobe.com 
-
-
 For the API documentation, please see the link below. 
 
 ####Application registration 
