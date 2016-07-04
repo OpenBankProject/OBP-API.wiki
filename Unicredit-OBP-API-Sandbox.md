@@ -42,40 +42,40 @@ To get access to the Anonymised Data Warehouse data please
 For the API documentation, please see the link below. 
 
 ####Application registration 
-You will need to register your application [here](https://unicredit.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** authentication.
+You will need to register your application [here](https://unicredit-api.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** authentication.
 
 
 ####OAuth
 To get started with OBP and OAuth we recommend you use (and fork) one of our [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
  
-**Note**: Many examples in the docs / SDKs use the general OBP sandbox domain. Make sure you use the correct domain in all calls i.e. ***unicredit.openbankproject.com*** !
+**Note**: Many examples in the docs / SDKs use the general OBP sandbox domain. Make sure you use the correct domain in all calls i.e. ***unicredit-api.openbankproject.com*** !
 
 ####FAQ:
 
 *   Q: I'm getting a 401 even if I enter the right consumer key and secret. Is the endpoint: apisandbox... correct ?
 
-    A: No, its unicredit.openbankproject.com
+    A: No, its unicredit-api.openbankproject.com
 
 *   Q: I'm getting 404's / errors
 
     A: Avoid trailing slashes:
 
-    https://unicredit.openbankproject.com/obp/v1.4.0
+    https://unicredit-api.openbankproject.com/obp/v1.4.0
     200 OK
 
-    https://unicredit.openbankproject.com/obp/v1.4.0/
+    https://unicredit-api.openbankproject.com/obp/v1.4.0/
     404 Not Found
 
-    https://unicredit.openbankproject.com/obp/v1.4.0/banks
+    https://unicredit-api.openbankproject.com/obp/v1.4.0/banks
     200 OK
 
-    https://unicredit.openbankproject.com/obp/v1.4.0/banks/
+    https://unicredit-api.openbankproject.com/obp/v1.4.0/banks/
     200 OK {"error":"error"}
 
-    https://unicredit.openbankproject.com/obp/v1.4.0/banks/unicredit-xx-a1
+    https://unicredit-api.openbankproject.com/obp/v1.4.0/banks/unicredit-xx-a1
     200 OK
 
-    https://unicredit.openbankproject.com/obp/v1.4.0/banks/unicredit-xx-a1/
+    https://unicredit-api.openbankproject.com/obp/v1.4.0/banks/unicredit-xx-a1/
     404 Not Found
 
 
@@ -91,7 +91,7 @@ Technical details about the OAuth flow including getting a request token, redire
 
 
 ####API documentation
-* For the current **stable** API version [see 1.3.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.3.0). 
+* For the current **stable** API version [see 1.4.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.4.0). 
 
 * For the latest version [see 2.0.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V2.0.0)
 
@@ -103,7 +103,11 @@ Here is an example login to test your Direct Login or OAuth flow:
 
     username / password : roberto.x5@example.com / e6408d
 
-Note: In order to access the proper simulated accounts, please ask a member of the Open Bank Project team for a login. You can use this [application](https://unicredit-sofi.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
+
+    username / password : susanna.it.04@example.com / da56d3
+
+
+Please ask a member of the Open Bank Project team for more logins if you require. You can use this [application](https://unicredit-sofi.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
 ####Questions / Contact?
 
