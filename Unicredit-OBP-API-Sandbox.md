@@ -78,7 +78,7 @@ Technical details about the OAuth flow including getting a request token, redire
 ####API documentation
 * For the current **stable** API version [see 1.4.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.4.0). 
 
-* For the latest version **(recomended)** [see 2.0.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V2.0.0)
+* For the latest version **(recomended)** [see 2.0.0](https://unicredit-apiexplorer.openbankproject.com/?version=2.0.0&list-all-banks=false&core=&psd2=&obwg=&ignoredefcat=true)
 
 ####Customer logins
 
