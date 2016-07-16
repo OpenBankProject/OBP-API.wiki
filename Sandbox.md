@@ -31,7 +31,9 @@ https://apisandbox.openbankproject.com/obp/v1.4.0
 
 https://apisandbox.openbankproject.com/obp/v2.0.0
 
+5) Questions:
 
+Join our slack channel via this link: http://bit.ly/obpslack1
 
 
 Now,
