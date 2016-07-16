@@ -2,6 +2,7 @@
 
 Welcome. This page is about the **General** OBP API sandbox.
 
+Short link to this page: http://bit.ly/obpsb
 
 ####TL;DR
 
