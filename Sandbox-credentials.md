@@ -1,13 +1,3 @@
-# unicredit.openbankproject.com
-# op.openbankproject.com
-# psd2.openbankproject.com
-# uk.openbankproject.com
-# rbs.openbankproject.com
-# bnpparibas-api.openbankproject.com
-# api.openbankproject.com
-
-
-
 # apisandbox.openbankproject.com
 
 Here are some simulated customer logins to test your App / OAuth flow:
@@ -37,3 +27,27 @@ Here are some simulated customer logins to test your App / OAuth flow:
     anil.y.f.n@example.com / f7de9f2b
 
     ellie.y.f.n@example.com / a2354110
+
+
+
+# bnpparibas-api.openbankproject.com
+
+
+
+# op.openbankproject.com
+
+
+
+# psd2.openbankproject.com
+
+
+
+# rbs.openbankproject.com
+
+
+
+# uk.openbankproject.com
+
+
+
+# unicredit.openbankproject.com
