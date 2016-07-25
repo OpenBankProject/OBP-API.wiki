@@ -31,6 +31,7 @@ If you have your own instance of the API, you can post this json to the followin
 POST /obp/vsandbox/v1.0/data-import?secret_token=CHANGE_ME HTTP/1.1
 
 The secret token you can find in the API's props file, e.g. `src/main/resources/props/default.props` . The property is named `sandbox_data_import_secret` .
+You also need to make sure that the request header `Content-Type` is set to `application/json` .
 As stated above, afterwards you can check on the data via your custom instance of SoFi or the API Explorer.
 
 # Docker instance
