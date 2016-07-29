@@ -116,8 +116,8 @@ Please ask a member of the Open Bank Project team for more logins if you require
 
     Email: contact@openbankproject.com 
  		
-    Twitter: **[@OpenBankProject](https://twitter.com/openbankproject)**
+    Twitter: [@OpenBankProject](https://twitter.com/openbankproject)
 
-    Slack: https://openbankproject.slack.com 
+    Slack: [Slack](https://openbankproject.slack.com) [Get Invited](https://slack.openbankproject.com/) 
 
  
