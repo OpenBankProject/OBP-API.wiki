@@ -27,7 +27,7 @@ This OBP instance contains simulated customer related data.
 For the API documentation, please see the link below. 
 
 ####Application registration 
-You will need to register your application [here](https://op.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** or **Direct Login** authentication.
+You will need to register your application [here](https://op.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring OAuth or Direct Login authentication.
 
 
 ####Direct Login and OAuth
