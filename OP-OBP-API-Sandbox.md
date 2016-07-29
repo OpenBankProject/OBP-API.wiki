@@ -118,6 +118,6 @@ Please ask a member of the Open Bank Project team for more logins if you require
  		
     Twitter: [@OpenBankProject](https://twitter.com/openbankproject)
 
-    Slack: [Slack](https://openbankproject.slack.com) [Get Invited](https://slack.openbankproject.com/) 
+    Slack: [Open Bank Project Slack channel](https://openbankproject.slack.com) | [Get Invited](https://slack.openbankproject.com/) 
 
  
