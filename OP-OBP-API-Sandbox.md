@@ -7,7 +7,7 @@ This is a special page for the **OP Bank** OBP API sandbox.
 This document may be updated.
 
 ####Overview
-Open Bank Project is an open source API for banks that provides a RESTful interface for developers to build customer facing applications without needing to code for each bank and/or account type differently. You can use it as a flexible toolbox of data and services to help realise (a.k.a. hack!) your ideas together. For the hackathons, developers have access to *simulated* transaction data for imaginary customers that match certain customer profiles.   
+Open Bank Project is an open source API for banks that provides a RESTful interface for developers to build customer facing applications without needing to code for each bank or account type differently. You can use it as a flexible toolbox of data and services to help realise (a.k.a. hack!) your ideas together. For the hackathons, developers have access to *simulated* transaction data for imaginary customers that match certain customer profiles.   
 
 ####What sort of applications can I build with the OBP API?
 Customer facing retail banking and fintech applications for consumers, SMEs, associations, charities, governments and NGOs; including (but not limited to!) Personal Finance Management (PFM) Solutions, online accounting integration, financial widgets, Savings Apps, Education Apps, Gamification, Peace of Mind Apps, Transparency Apps, Crowd funding, on boarding, CRM etc.. 
@@ -27,12 +27,12 @@ This OBP instance contains simulated customer related data.
 For the API documentation, please see the link below. 
 
 ####Application registration 
-You will need to register your application [here](https://op.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** or Direct Login authentication.
+You will need to register your application [here](https://op.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** or **Direct Login** authentication.
 
 
 ####Direct Login and OAuth
 
-The easiest way to authenticate in the hackathon context is to use Direct Login.
+The recomended way to authenticate in the hackathon context is to use [**Direct Login**](https://github.com/OpenBankProject/OBP-API/wiki/Direct-Login).
 
 To get started with OBP and OAuth we recommend you use (and fork) one of our [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
  
