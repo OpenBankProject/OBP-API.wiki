@@ -34,7 +34,7 @@ You will need to register your application [here](https://op.openbankproject.com
 
 The recomended way to authenticate in the hackathon context is to use [**Direct Login**](https://github.com/OpenBankProject/OBP-API/wiki/Direct-Login).
 
-To get started with OBP and OAuth we recommend you use (and fork) one of our [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
+To get started with OBP and OAuth we recommend you use (and fork) one of our [**OAuth Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
  
 **Note**: Many examples in the docs / SDKs use the general OBP sandbox domain. Make sure you use the correct domain in all calls i.e. ***op.openbankproject.com*** !
 
@@ -73,9 +73,8 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 
     A: Check your encoding (use UTF8)
 
- 
 
-Technical details about the OAuth flow including getting a request token, redirecting the user, getting an access token and accessing protected resources are available [here](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-1.0-Server). Please ask us (see below) if you are stuck with this.
+Please contact us (see below) if you are stuck with authentication or any API call.
 
 
 ####API documentation
