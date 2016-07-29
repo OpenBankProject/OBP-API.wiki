@@ -24,8 +24,6 @@ This OBP instance contains simulated customer related data.
 * Initiate payments
 * Onboard Customers (KYC etc.)
 
-For the API documentation, please see the link below. 
-
 ####Application registration 
 You will need to register your application [here](https://op.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring OAuth or Direct Login authentication.
 
@@ -37,6 +35,40 @@ The recomended way to authenticate in the hackathon context is to use [**Direct 
 To get started with OBP and OAuth we recommend you use (and fork) one of our [**OAuth Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
  
 **Note**: Many examples in the docs / SDKs use the general OBP sandbox domain. Make sure you use the correct domain in all calls i.e. ***op.openbankproject.com*** !
+
+
+####API documentation
+* For the current **stable** API version [see 1.4.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.4.0). 
+
+* For the latest version **(recomended)** [see 2.0.0](https://op-apiexplorer.openbankproject.com/?version=2.0.0&list-all-banks=false&core=&psd2=&obwg=&ignoredefcat=true)
+
+####Customer logins
+
+During the OAuth login, the user of your app will be asked for a customer username/password.
+
+Here are some example logins to test your Direct Login or OAuth flow:
+
+      {
+        "email":"jaakkima.fi.02@example.com",
+        "password":"374435",
+        "display_name":"Jaakkima Fi.02"
+      },{
+        "email":"helmi.fi.02@example.com",
+        "password":"9ff1ac",
+        "display_name":"Helmi Fi.02"
+      },{
+        "email":"daavid.fi.02@example.com",
+        "password":"872490",
+        "display_name":"Daavid Fi.02"
+      },{
+        "email":"katja.fi.02@example.com",
+        "password":"97e572",
+        "display_name":"Katja Fi.02"
+      }
+
+
+Please ask a member of the Open Bank Project team for more logins if you require. You can use this [application](https://op-sofi.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
+
 
 ####FAQ:
 
@@ -73,41 +105,6 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 
     A: Check your encoding (use UTF8)
 
-
-Please contact us (see below) if you are stuck with authentication or any API call.
-
-
-####API documentation
-* For the current **stable** API version [see 1.4.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.4.0). 
-
-* For the latest version **(recomended)** [see 2.0.0](https://op-apiexplorer.openbankproject.com/?version=2.0.0&list-all-banks=false&core=&psd2=&obwg=&ignoredefcat=true)
-
-####Customer logins
-
-During the OAuth login, the user of your app will be asked for a customer username/password.
-
-Here are some example logins to test your Direct Login or OAuth flow:
-
-      {
-        "email":"jaakkima.fi.02@example.com",
-        "password":"374435",
-        "display_name":"Jaakkima Fi.02"
-      },{
-        "email":"helmi.fi.02@example.com",
-        "password":"9ff1ac",
-        "display_name":"Helmi Fi.02"
-      },{
-        "email":"daavid.fi.02@example.com",
-        "password":"872490",
-        "display_name":"Daavid Fi.02"
-      },{
-        "email":"katja.fi.02@example.com",
-        "password":"97e572",
-        "display_name":"Katja Fi.02"
-      }
-
-
-Please ask a member of the Open Bank Project team for more logins if you require. You can use this [application](https://op-sofi.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
 ####Questions / Contact?
 
