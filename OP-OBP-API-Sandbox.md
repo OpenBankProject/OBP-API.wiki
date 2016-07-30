@@ -47,24 +47,23 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 During the OAuth login, the user of your app will be asked for a customer username/password.
 
 Here are some example logins to test your Direct Login or OAuth flow:
-
-      {
-        "email":"jaakkima.fi.02@example.com",
-        "password":"374435",
-        "display_name":"Jaakkima Fi.02"
       },{
-        "email":"helmi.fi.02@example.com",
-        "password":"9ff1ac",
-        "display_name":"Helmi Fi.02"
+        "email":"jaakkima.fi.10@example.com",
+        "password":"b5f300",
+        "display_name":"Jaakkima Fi.10"
       },{
-        "email":"daavid.fi.02@example.com",
-        "password":"872490",
-        "display_name":"Daavid Fi.02"
+        "email":"helmi.fi.10@example.com",
+        "password":"397bd1",
+        "display_name":"Helmi Fi.10"
       },{
-        "email":"katja.fi.02@example.com",
-        "password":"97e572",
-        "display_name":"Katja Fi.02"
-      }
+        "email":"daavid.fi.10@example.com",
+        "password":"e3d1e4",
+        "display_name":"Daavid Fi.10"
+      },{
+        "email":"katja.fi.10@example.com",
+        "password":"943823",
+        "display_name":"Katja Fi.10"
+      }],
 
 
 Please ask a member of the Open Bank Project team for more logins if you require. You can use this [application](https://op-sofi.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
