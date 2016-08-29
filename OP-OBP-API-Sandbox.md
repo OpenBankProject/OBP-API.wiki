@@ -40,7 +40,7 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 ####API documentation
 * For the current **stable** API version [see 1.4.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.4.0). 
 
-* For the latest version **(recomended)** [see 2.0.0](https://op-apiexplorer.openbankproject.com/?version=2.0.0&list-all-banks=false&core=&psd2=&obwg=&ignoredefcat=true)
+* For the latest version **(recomended)** [see 2.1.0](https://op-apiexplorer.openbankproject.com/?version=2.1.0&list-all-banks=false&core=&psd2=&obwg=&ignoredefcat=true)
 
 ####Customer logins
 
