@@ -1,6 +1,10 @@
 ####Hello!
 
-This is a special page for the **OP Bank** OBP API sandbox.  
+This is a special page for the **OP Bank** OBP API sandbox.
+
+####TL;DR 
+
+Go here: [OP Bank OBP API Sandbox](https://op.openbankproject.com/)   
 
 
 ####Status
