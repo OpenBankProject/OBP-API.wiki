@@ -22,9 +22,8 @@ https://sofisandbox.openbankproject.com/
 
 See [here](https://sofisandbox.openbankproject.com/banks/obp-bankx-n/accounts/37749aba-59f1-4641-9af2-076c5c3a1056/owner) (login first with the credentials below) for an example account.
 
-     username: robert.x.d.n@example.com, password 8596d7de
-
-     (this user has accounts with bank_id obp-bankx-n)
+    
+    username / password : robert.uk.29@example.com / d9c663
 
 4) The stable and draft APIs endpoints:
 
