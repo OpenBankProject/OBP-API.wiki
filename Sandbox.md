@@ -149,7 +149,7 @@ Technical details about the OAuth flow including getting a request token, redire
 * Try the [OBP API Explorer](https://sofisandbox.openbankproject.com/api-explorer) to browse and test the API.
 
 
-####Example Customer logins
+####Customer logins
 
 During the OAuth login, the user of your app will be asked for a customer username/password.
 
