@@ -1,3 +1,1 @@
-Possible Deployment Infrastructure
-
-WIP
+![](https://cloud.githubusercontent.com/assets/485218/19123930/2f096b1c-8b31-11e6-9441-c6d4d8addc3e.png)
