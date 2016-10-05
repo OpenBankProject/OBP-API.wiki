@@ -8,6 +8,8 @@ Welcome to the OBP-API wiki!
 
 * [Overview diagram of OBP Architecture](https://github.com/OpenBankProject/OBP-API/wiki/Open-Bank-Project-Architecture)
 
+* [Possible-Deployment-Infrastructure] (https://github.com/OpenBankProject/OBP-API/wiki/Possible-Deployment-Infrastructure)
+
 * [OAuth 1.0a Server](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-1.0-Server)
 
 ####Application registration
