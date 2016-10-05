@@ -1,1 +1,1 @@
-We are hiring ;-) Scala Developer in Berlin
+We are hiring ;-) Scala Developers in Berlin
