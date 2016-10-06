@@ -22,7 +22,7 @@ Customer facing retail banking and fintech applications for consumers, SMEs, ass
 
 
 ####API Endpoint:
-[https://psd2-api.openbankproject.com/obp/v2.0.0](https://psd2.openbankproject.com/obp/v2.0.0)
+[https://psd2-api.openbankproject.com/obp/v2.0.0](https://psd2-api.openbankproject.com/obp/v2.0.0)
 
 ####API Explorer:
 Use the [OBP API Explorer](https://psd2-apiexplorer.openbankproject.com/) to browse and test the API.
