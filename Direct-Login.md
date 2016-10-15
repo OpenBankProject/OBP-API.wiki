@@ -54,12 +54,11 @@ e.g.
 
 Action:
 
-	PUT /obp/v2.0.0/banks/obp-bankx-n/accounts/my-new-account-id
+	PUT /obp/v2.1.0/banks/{obp-bank-x-gh}/accounts/{my-new-account_id}
 
 Body:
 	
-	{  "type":"CURRENT",  "balance":{    "currency":"USD",    "amount":"0"  }}
-
+{  "user_id":"",  "label":"CURRENT",  "type":"Label",  "balance":{    "currency":"EUR",    "amount":"0"  }}
 Headers:
 
 	Content-Type:  application/json
