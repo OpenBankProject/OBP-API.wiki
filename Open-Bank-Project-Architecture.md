@@ -10,3 +10,5 @@
 ### OBP-API with OBP-JVM + Kafka/ActiveMQ etc.
 
 ![](https://cloud.githubusercontent.com/assets/485218/19436851/6ecf9568-946a-11e6-89b9-6f7977dca4f5.png)
+
+The OBP-JVM project is [here](https://github.com/OpenBankProject/OBP-JVM/blob/master/README.md)
