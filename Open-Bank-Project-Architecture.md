@@ -11,7 +11,7 @@ Shows a high level overview of the OBP API:
 
 ### Possible Deployment Scenario
 
-Shows separation of Core Banking system and OBP storage from the OBP API layer:
+Shows separation of core banking system and OBP storage from the OBP API layer:
 
 ![](https://cloud.githubusercontent.com/assets/485218/19124315/fa6a75fc-8b32-11e6-8ec9-8c091a0fc17a.png)
 
