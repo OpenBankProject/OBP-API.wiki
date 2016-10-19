@@ -1,1 +1,1 @@
-We are hiring :-) Scala Developers and Linux DevOps in Berlin
+We are [hiring](http://www.tesobe.com/jobs) :-) Scala Developers and Linux DevOps in Berlin
