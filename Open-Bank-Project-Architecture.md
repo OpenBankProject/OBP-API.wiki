@@ -11,11 +11,11 @@ Shows a high level overview of the OBP API:
 
 ### Possible Deployment Scenario
 
-Shows separation of Core Banking system and OBP storate from the API layer:
+Shows separation of Core Banking system and OBP storage from the OBP API layer:
 
 ![](https://cloud.githubusercontent.com/assets/485218/19124315/fa6a75fc-8b32-11e6-8ec9-8c091a0fc17a.png)
 
-### OBP-API with OBP-JVM + Kafka/ActiveMQ etc.
+### OBP-API using OBP-JVM with Kafka/ActiveMQ etc.
 
 Shows how [OBP-JVM](https://github.com/OpenBankProject/OBP-JVM/blob/master/README.md) is used by OBP-API for connecting to Kafka and other transports:
 
