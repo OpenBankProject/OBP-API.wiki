@@ -4,7 +4,7 @@ This is a special page for the **JBFG** OBP API sandbox.
 
 ####TL;DR 
 
-Go here: [JBFG Bank OBP API Sandbox](https://jbfg.openbankproject.com/)   
+Go here: [JBFG OBP API Sandbox](https://jbfg.openbankproject.com/)   
 
 
 ####Status
