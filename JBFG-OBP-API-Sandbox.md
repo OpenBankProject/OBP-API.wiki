@@ -164,10 +164,10 @@ Please ask a member of the Open Bank Project team for more logins if you require
     https://jbfg.openbankproject.com/obp/v1.4.0/banks/
     200 OK {"error":"error"}
 
-    https://jbfg.openbankproject.com/obp/v1.4.0/banks/OP-xx-a1
+    https://jbfg.openbankproject.com/obp/v1.4.0/banks/jbfg.02.kr
     200 OK
 
-    https://jbfg.openbankproject.com/obp/v1.4.0/banks/OP-xx-a1/
+    https://jbfg.openbankproject.com/obp/v1.4.0/banks/jbfg.02.kr/
     404 Not Found
 
 
