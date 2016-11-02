@@ -1,6 +1,6 @@
 ####Hello!
 
-This is a special page for the **JBFG Bank** OBP API sandbox.
+This is a special page for the **JBFG** OBP API sandbox.
 
 ####TL;DR 
 
