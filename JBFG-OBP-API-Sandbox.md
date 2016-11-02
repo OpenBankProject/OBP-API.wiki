@@ -29,7 +29,7 @@ This OBP instance contains simulated customer related data.
 * Onboard Customers (KYC etc.)
 
 ####Application registration 
-You will need to register your application [here](https://op.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring OAuth or Direct Login authentication.
+You will need to register your application [here](https://jbfg.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring OAuth or Direct Login authentication.
 
 
 ####Direct Login and OAuth
@@ -38,15 +38,15 @@ The recomended way to authenticate in the hackathon context is to use [**Direct 
 
 To get started with OBP and OAuth we recommend you use (and fork) one of our [**OAuth Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
  
-**Note**: Many examples in the docs / SDKs use the general OBP sandbox domain. Make sure you use the correct domain in all calls i.e. ***op.openbankproject.com*** !
+**Note**: Many examples in the docs / SDKs use the general OBP sandbox domain. Make sure you use the correct domain in all calls i.e. ***jbfg.openbankproject.com*** !
 
 
 ####API documentation
 * For the current **stable** API version [see 1.4.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.4.0). 
 
-* For the **next stable** API version [see 2.0.0](https://op-apiexplorer.openbankproject.com/?version=2.0.0&list-all-banks=false&core=&psd2=&obwg=&ignoredefcat=true)
+* For the **next stable** API version [see 2.0.0](https://jbfg-explorer.openbankproject.com/?version=2.0.0&list-all-banks=false&core=&psd2=&obwg=&ignoredefcat=true)
 
-* For the latest version **(recomended)** [see 2.1.0](https://op-apiexplorer.openbankproject.com/?version=2.1.0&list-all-banks=false&core=&psd2=&obwg=&ignoredefcat=true)
+* For the latest version **(recomended)** [see 2.1.0](https://jbfg-explorer.openbankproject.com/?version=2.1.0&list-all-banks=false&core=&psd2=&obwg=&ignoredefcat=true)
 
 ####Customer logins
 
@@ -146,28 +146,28 @@ Please ask a member of the Open Bank Project team for more logins if you require
 
 *   Q: I'm getting a 401 even if I enter the right consumer key and secret. Is the endpoint: apisandbox... correct ?
 
-    A: No, its op.openbankproject.com
+    A: No, its jbfg.openbankproject.com
 
 *   Q: I'm getting 404's / errors
 
     A: Avoid trailing slashes:
 
-    https://op.openbankproject.com/obp/v1.4.0
+    https://jbfg.openbankproject.com/obp/v1.4.0
     200 OK
 
-    https://op.openbankproject.com/obp/v1.4.0/
+    https://jbfg.openbankproject.com/obp/v1.4.0/
     404 Not Found
 
-    https://op.openbankproject.com/obp/v1.4.0/banks
+    https://jbfg.openbankproject.com/obp/v1.4.0/banks
     200 OK
 
-    https://op.openbankproject.com/obp/v1.4.0/banks/
+    https://jbfg.openbankproject.com/obp/v1.4.0/banks/
     200 OK {"error":"error"}
 
-    https://op.openbankproject.com/obp/v1.4.0/banks/OP-xx-a1
+    https://jbfg.openbankproject.com/obp/v1.4.0/banks/OP-xx-a1
     200 OK
 
-    https://op.openbankproject.com/obp/v1.4.0/banks/OP-xx-a1/
+    https://jbfg.openbankproject.com/obp/v1.4.0/banks/OP-xx-a1/
     404 Not Found
 
 
