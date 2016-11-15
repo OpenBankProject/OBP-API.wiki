@@ -4,7 +4,7 @@
 ###1) Get your App key
 
 On the OBP API portal click the **Get App Key** button. You may need to register/login first.
-Copy and paste the conumser key for step two below. 
+Copy and paste the consumer key for step two below. 
 
 ###2) Authenticate
 
@@ -41,7 +41,7 @@ Here is it all together:
 
 
 
-You should recieve a token:
+You should receive a token:
 
 	{"token":"a-long-token-string"}
 
