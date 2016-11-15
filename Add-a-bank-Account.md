@@ -48,9 +48,9 @@ In details:
 
 1. #### Authenticate: 
 The OAuth client should redirect the user to:  
-** BASE_URL**/oauth/authorize?oauth_token=REQUEST_TOKEN  
+**BASE_URL**/oauth/authorize?oauth_token=REQUEST_TOKEN  
 OR  
-** BASE_URL**/oauth/authorize?oauth_token=REQUEST_TOKEN&delegate-authentication=true  
+**BASE_URL**/oauth/authorize?oauth_token=REQUEST_TOKEN&delegate-authentication=true  
 where REQUEST_TOKEN is the request token that the OAuth client received in [step 1](#request-token).  
 **The difference** between the two URLs is the optional query parameter "delegate-authentication".  
 If the query parameter is present and set to true (like in the second URL) then the user will not see the default Open Bank Project login page but instead he will be redirect to the a third party authentication service (this service could the OAuth client itself). The URL of this authentication service was already set previously during the OAuth client registration (see [Application registration](#application-registration)).
