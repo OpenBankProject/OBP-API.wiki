@@ -27,3 +27,10 @@ Another view of the same:
 ![](https://cloud.githubusercontent.com/assets/485218/19436851/6ecf9568-946a-11e6-89b9-6f7977dca4f5.png)
 
 The OBP-JVM project is [here](https://github.com/OpenBankProject/OBP-JVM/blob/master/README.md)
+
+
+### Transaction Request sequence diagram
+
+![create transaction request v2 1 0](https://cloud.githubusercontent.com/assets/485218/20332003/5bdef6e6-aba9-11e6-9857-343079fc123c.png)
+
+
