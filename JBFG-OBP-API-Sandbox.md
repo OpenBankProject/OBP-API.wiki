@@ -54,89 +54,25 @@ During the OAuth login, the user of your app will be asked for a customer userna
 
 Here are some example logins to test your Direct Login or OAuth flow:
 
+      [{
+          "email":"robert.rhee.bok.07@x.y",
+          "password":"a0b802",
+          "user_name":"Robert.Rhee.BOK.07"
+        },{
+          "email":"younghee.yoon.bok.07@x.y",
+          "password":"113b60",
+          "user_name":"Younghee.Yoon.BOK.07"
+        },{
+          "email":"steve.you.bok.07@x.y",
+          "password":"b3f4e3",
+          "user_name":"Steve.You.BOK.07"
+        },{
+          "email":"daron.kim.bok.07@x.y",
+          "password":"8bb4ed",
+          "user_name":"Daron.Kim.BOK.07"
+        }]
 
-     [{
-        "email":"robert.rhee.kr.03@example.com",
-        "password":"6e41ca",
-        "user_name":"robert.rhee.kr.03@example.com"
-      },{
-        "email":"younghee.yoon.kr.03@example.com",
-        "password":"30bf90",
-        "user_name":"younghee.yoon.kr.03@example.com"
-      },{
-        "email":"steve.you.kr.03@example.com",
-        "password":"37a964",
-        "user_name":"steve.you.kr.03@example.com"
-      },{
-        "email":"daron.kim.kr.03@example.com",
-        "password":"60ab9c",
-        "user_name":"daron.kim.kr.03@example.com"
-      },{
-        "email":"jinho.min.kr.03@example.com",
-        "password":"225274",
-        "user_name":"jinho.min.kr.03@example.com"
-      },{
-        "email":"yongwon.choi.kr.03@example.com",
-        "password":"a84a90",
-        "user_name":"yongwon.choi.kr.03@example.com"
-      },{
-        "email":"bunjin.park.kr.03@example.com",
-        "password":"7f5476",
-        "user_name":"bunjin.park.kr.03@example.com"
-      },{
-        "email":"junhyeon.kim.kr.03@example.com",
-        "password":"b5bc26",
-        "user_name":"junhyeon.kim.kr.03@example.com"
-      },{
-        "email":"cheuk.jeon.kr.03@example.com",
-        "password":"7d8289",
-        "user_name":"cheuk.jeon.kr.03@example.com"
-      },{
-        "email":"ohjoon.song.kr.03@example.com",
-        "password":"e2add3",
-        "user_name":"ohjoon.song.kr.03@example.com"
-      },{
-        "email":"hanul.kim.kr.03@example.com",
-        "password":"b7acaf",
-        "user_name":"hanul.kim.kr.03@example.com"
-      },{
-        "email":"heyin.lee.kr.03@example.com",
-        "password":"8f374a",
-        "user_name":"heyin.lee.kr.03@example.com"
-      },{
-        "email":"martin.park.kr.03@example.com",
-        "password":"58039a",
-        "user_name":"martin.park.kr.03@example.com"
-      },{
-        "email":"jonggoo.song.kr.03@example.com",
-        "password":"de5b19",
-        "user_name":"jonggoo.song.kr.03@example.com"
-      },{
-        "email":"peter.han.kr.03@example.com",
-        "password":"2015af",
-        "user_name":"peter.han.kr.03@example.com"
-      },{
-        "email":"minji.park.kr.03@example.com",
-        "password":"56ce65",
-        "user_name":"minji.park.kr.03@example.com"
-      },{
-        "email":"sulhyun.joo.kr.03@example.com",
-        "password":"381bc8",
-        "user_name":"sulhyun.joo.kr.03@example.com"
-      },{
-        "email":"hokyu.lee.kr.03@example.com",
-        "password":"db9980",
-        "user_name":"hokyu.lee.kr.03@example.com"
-      },{
-        "email":"gilsang.park.kr.03@example.com",
-        "password":"1ca739",
-        "user_name":"gilsang.park.kr.03@example.com"
-      },{
-        "email":"soohyun.kim.kr.03@example.com",
-        "password":"16dcc0",
-        "user_name":"soohyun.kim.kr.03@example.com"
-      }],
-     
+[More Users are here](https://github.com/OpenBankProject/OBP-API/wiki/JBFG-More-Users)    
 
 Please ask a member of the Open Bank Project team for more logins if you require. You can use this [application](https://op-sofi.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
