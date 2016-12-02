@@ -2,11 +2,7 @@
 
 Shows a high level overview of the OBP API:
 
-![Open Bank Project Architecture](http://www.eviscape.com/static/uploads/2015/09/27/obp-system-apidays-new-logo-sept-2015-d593666bc6853f6e915c96169603a44a1dc3039c.png)
-
-
-
-
+![Open Bank Project Architecture]!(https://cloud.githubusercontent.com/assets/485218/20831452/6fdbeccc-b8c8-11e6-9098-274e1fbec352.png)
 
 
 ### Possible Deployment Scenario
