@@ -1,5 +1,3 @@
-This page contains some links about security related topics
-
 We use Liftweb, a highly secure web framework written in Scala: [liftweb security](http://seventhings.liftweb.net/security)
 
 OBP has a built in [OAuth 1.0a Server](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-1.0-Server). Use of external OAuth servers should also be possible with some modifications. We have experimental support for OpenId Connect.
