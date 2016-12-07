@@ -4,7 +4,7 @@ OBP has a built in [OAuth 1.0a Server](https://github.com/OpenBankProject/OBP-AP
 
 TESOBE and the community provide Apache / MIT style [OAuth ready client SDKs](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
 
-Direct login can be used in innovation contexts or for server side, trusted Apps: [Direct Login](https://github.com/OpenBankProject/OBP-API/wiki/Direct-Login)
+[Direct login](https://github.com/OpenBankProject/OBP-API/wiki/Direct-Login) can be used in innovation contexts or for server side, trusted Apps. 
 
 In production, OBP storage can be separated from the API layer using AKKA. A message queue (e.g. Kafka) typically sits between OBP and the Core Banking system: [Deployment scenario, security separation](https://github.com/OpenBankProject/OBP-API/wiki/Open-Bank-Project-Architecture#possible-deployment-scenario)
 
