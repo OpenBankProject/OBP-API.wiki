@@ -14,7 +14,7 @@ Users gain access to other API Endpoints via Roles which are granted via Entitle
 
 Consumers (Apps) are managed by a set of API calls e.g. [Enable Disable Consumers](https://apiexplorersandbox.openbankproject.com/?ignoredefcat=true&tags=Role#2_1_0-enableDisableConsumers) 
 
-There is an API Management project which bank IT staff can use: [OBP Manager][https://github.com/OpenBankProject/API-Manager]
+The [OBP API Manager project](https://github.com/OpenBankProject/API-Manager) is used by bank staff to manage the API and uses OBP API calls under the hood.
 
 
 
