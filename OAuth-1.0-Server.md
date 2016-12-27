@@ -133,6 +133,9 @@ If you want to use a OAuth library to handle the OAuth process for your applicat
 * Scala: 
   * [Dispatch](http://dispatch.databinder.net/Dispatch.html)
 
+* OBP SDKs / examples of client code with OAuth:
+  * [OBP SDKs](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
+
 
 # Examples :
 To show the OAuth integration in concrete examples, please check out these projects listed here:  
