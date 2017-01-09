@@ -4,9 +4,7 @@ The latest version on develop branch should be considered BLEEDING-EDGE.
 
 We try to introduce a limited number of end-points per version so that each version can stabalise in a reasonable time.
 
-Once an API version (say 1.4.0) is marked as STABLE, we won't introduce any breaking changes to it.
-
-What, then, do we consider to be "non breaking"? i.e. Which changes are allowed for a STABLE version? 
+Once an API version (say 1.4.0) is marked as STABLE, we won't introduce any breaking changes to it. What, then, do we consider to be "non breaking" changes? i.e. Which changes are allowed for a STABLE version? 
 
     Adding new API resources.
     Adding new optional request parameters to existing API methods.
