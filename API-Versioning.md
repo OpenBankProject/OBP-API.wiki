@@ -1,4 +1,4 @@
-Open Bank Project APIs are marked as either STABLE, DRAFT or BLEEDING-EDGE.
+Open Bank Project APIs are marked as either STABLE, DRAFT, DEPRECIATED or BLEEDING-EDGE.
 
 The latest version on develop branch should be considered BLEEDING-EDGE.
 
