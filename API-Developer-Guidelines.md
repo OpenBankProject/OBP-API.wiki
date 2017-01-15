@@ -1,4 +1,4 @@
-API Developers should follow these guidelines:
+Developers working on OBP API source code should follow these guidelines:
 
 1. Don't introduce inconsistencies in names
 
