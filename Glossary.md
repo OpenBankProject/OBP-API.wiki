@@ -2,6 +2,8 @@ Open Bank Project glossary.
 
 An aphabetical list of commonly used OBP terms. (Work in Progress). 
 
+For more information see the source code or API Explorer.
+
 `Account` The thing that tokens of value (money) come in and out of. An account has one or more `owners` which are `Users`. In the future, `Customers` may also be `owners`. An account has a balance in a specified currency and zero or more `transactions` which are records of successful movements of money. 
 
 `ACCOUNT_ID` An identifier for the account that MUST NOT leak the account number or other identifier nomrally used by the customer or bank staff. It SHOULD be a UUID. It MUST be unique in combination with the BANK_ID. ACCOUNT_ID is used in many URLS so it should be considered public. (We do NOT use account number in URLs since URLs are cached and logged all over the internet.) In local / sandbox mode, ACCOUNT_ID is generated as a UUID and stored in the database. In non sandbox modes (Kafka etc.), ACCOUNT_ID is mapped to core banking account numbers / identifiers at the South Side Adapter level. ACCOUNT_ID is used to link Metadata and Views so it must be persistant and known to the North Side (OBP-API).
