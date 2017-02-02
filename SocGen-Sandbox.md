@@ -54,55 +54,54 @@ During the OAuth login, the user of your app will be asked for a customer userna
 
 Here are some example logins to test your Direct Login or OAuth flow:
 
-      {
-    "email":"robin.x5.x5@example.com",
-    "password":"4a6dd0",
-    "display_name":"Robin X5 X5"
-  },{
-    "email":"suzanne.x5.x5@example.com",
-    "password":"6e1c54",
-    "display_name":"Suzanne X5 X5"
-  },{
-    "email":"nathan.x5.x5@example.com",
-    "password":"30e93f",
-    "display_name":"Nathan X5 X5"
-  },{
-    "email":"ellie.x5.x5@example.com",
-    "password":"709b17",
-    "display_name":"Ellie X5 X5"
-  },{
-    "email":"robin.y5.y5@example.com",
-    "password":"407e71",
-    "display_name":"Robin Y5 Y5"
-  },{
-    "email":"suzanne.y5.y5@example.com",
-    "password":"976ddd",
-    "display_name":"Suzanne Y5 Y5"
-  },{
-    "email":"nathan.y5.y5@example.com",
-    "password":"fac95f",
-    "display_name":"Nathan Y5 Y5"
-  },{
-    "email":"ellie.y5.y5@example.com",
-    "password":"572fe2",
-    "display_name":"Ellie Y5 Y5"
-  },{
-    "email":"robert.h5.h5@example.com",
-    "password":"34e474",
-    "display_name":"Robert H5 H5"
-  },{
-    "email":"susan.h5.h5@example.com",
-    "password":"d3378d",
-    "display_name":"Susan H5 H5"
-  },{
-    "email":"anil.h5.h5@example.com",
-    "password":"fc677d",
-    "display_name":"Anil H5 H5"
-  },{
-    "email":"ellie.h5.h5@example.com",
-    "password":"8e654d",
-    "display_name":"Ellie H5 H5"
-  }
+            {"email":"robin.x5.x5@example.com",
+            "password":"4a6dd0",
+            "display_name":"Robin X5 X5"
+          },{
+            "email":"suzanne.x5.x5@example.com",
+            "password":"6e1c54",
+            "display_name":"Suzanne X5 X5"
+          },{
+            "email":"nathan.x5.x5@example.com",
+            "password":"30e93f",
+            "display_name":"Nathan X5 X5"
+          },{
+            "email":"ellie.x5.x5@example.com",
+            "password":"709b17",
+            "display_name":"Ellie X5 X5"
+          },{
+            "email":"robin.y5.y5@example.com",
+            "password":"407e71",
+            "display_name":"Robin Y5 Y5"
+          },{
+            "email":"suzanne.y5.y5@example.com",
+            "password":"976ddd",
+            "display_name":"Suzanne Y5 Y5"
+          },{
+            "email":"nathan.y5.y5@example.com",
+            "password":"fac95f",
+            "display_name":"Nathan Y5 Y5"
+          },{
+            "email":"ellie.y5.y5@example.com",
+            "password":"572fe2",
+            "display_name":"Ellie Y5 Y5"
+          },{
+            "email":"robert.h5.h5@example.com",
+            "password":"34e474",
+            "display_name":"Robert H5 H5"
+          },{
+            "email":"susan.h5.h5@example.com",
+            "password":"d3378d",
+            "display_name":"Susan H5 H5"
+          },{
+            "email":"anil.h5.h5@example.com",
+            "password":"fc677d",
+            "display_name":"Anil H5 H5"
+          },{
+            "email":"ellie.h5.h5@example.com",
+            "password":"8e654d",
+            "display_name":"Ellie H5 H5"
+          }
 
 
 Please ask a member of the Open Bank Project team for more logins if you require. You can use this [application](https://op-sofi.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
