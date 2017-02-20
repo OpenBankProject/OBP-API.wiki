@@ -15,6 +15,6 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our Sta
 * [Scala](https://github.com/OpenBankProject/Social-Finance) (liftweb)
 * [PHP](https://github.com/solonas/OBP-PHP-HelloWorld)
 * [C#](http://obp.sckhoo.com/) (this has a nice OAuth walk through with C# snippets)
-* [C# NuGet](https://www.nuget.org/packages)
+* [C# NuGet](https://www.nuget.org/packages/Connectors.OBP/)
  
 **Note**: Make sure you use the correct domain in all calls i.e. if using the general sandbox use **apisandbox.openbankproject.com**, if using another sandbox or production instance, use that!
