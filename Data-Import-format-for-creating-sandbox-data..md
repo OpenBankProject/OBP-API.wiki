@@ -24,15 +24,25 @@ Notes:
 
 Once the data has been imported you can view it / manage it using: https://sofisandbox.openbankproject.com
 
-# Custom instance
+# Custom data
 
-If you have your own instance of the API, you can post this json to the following url: 
+To populate your OBP database with sandbox data:
 
-POST /obp/vsandbox/v1.0/data-import?secret_token=CHANGE_ME HTTP/1.1
+1) In the API's props file, set `allow_sandbox_data_import=true`
 
-The secret token you can find in the API's props file, e.g. `src/main/resources/props/default.props` . The property is named `sandbox_data_import_secret` .
-You also need to make sure that the request header `Content-Type` is set to `application/json` .
-As stated above, afterwards you can check on the data via your custom instance of SoFi or the API Explorer.
+Probably best then, is to use the API Explorer (https://github.com/OpenBankProject/API-Explorer):
+
+2) Get your `user_id` from the API Explorer at `/#2_0_0-getCurrentUser`
+
+3) Add this id to `super_admin_user_ids` in the API's props file and restart the API
+
+4) Go back to API Explorer, log in again and grant your user the role `CanCreateSandbox` at `/#2_0_0-addEntitlement` (make `bank_id` empty)
+
+5) Now post the JSON data using the payload field at `/#2_1_0-sandboxDataImport`
+
+6) If successful you should see an empty result `{}` and no error message
+
+
 
 # Docker instance
 
