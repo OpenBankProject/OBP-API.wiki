@@ -30,6 +30,8 @@ Transaction Requests are records of transaction / payment requests coming to the
 
 A successful Transaction Request results in a Transaction.
 
+For more information (see)[https://github.com/OpenBankProject/OBP-API/wiki/Transaction-Requests]
+
    
 ### User  
 The entity that accesses the API with a login / authorisation token and has access to zero or more resources on the OBP API. The User is linked to the core banking user / customer at the South Side Adapter layer.
