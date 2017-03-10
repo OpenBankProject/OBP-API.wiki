@@ -39,12 +39,15 @@ An App could hide these separate steps from the User.
 
 With a FREE_FORM Transaction Request, the application developer / bank is free to specify any details in the "body" of the Transaction Request which could include multiple payments and additional metadata. This puts more responsibility on the backend Adapter to validate the request. 
 
-#### The following terms may apply to any Transaction Request Type:
+#### The following terms / functions may apply to any Transaction Request Type:
 
 #### Charge Policy
-Who pays the charges SENDER, RECIEVER or SHARED
+An attribute of the Transaction Request that specifies who should pay the charges: SENDER, RECIEVER or SHARED
 
-#### Challenge Level
+#### getChargeLevel
+A call to the Connector / Adapter that determins the charge for this transaction request type, account etc.
+
+#### getChallengeThreshold
 A call to the Connector / Adapter that determins the current level of a transaction request that triggers a security challenge.
 
 #### createChallenge
