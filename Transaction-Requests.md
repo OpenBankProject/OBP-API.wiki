@@ -56,3 +56,4 @@ A call to the Connector / Adapter to create a security challenge and send it out
 #### validateChallengeAnswer
 A call to the Connector/Adapter to validate the answer given to a security challenge specified by challenge_id. This is called during the answerTransactionRequestChallenge call.
 
+![create transaction request v2 1 0 march 10th 2017](https://cloud.githubusercontent.com/assets/485218/23803102/c3eeb512-05b5-11e7-9280-8b8b5ec8b8e8.png)
