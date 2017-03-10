@@ -30,7 +30,7 @@ Transaction Requests are records of transaction / payment requests coming to the
 
 A successful Transaction Request results in a Transaction.
 
-For more information see [https://github.com/OpenBankProject/OBP-API/wiki/Transaction-Requests]
+For more information [see here](https://github.com/OpenBankProject/OBP-API/wiki/Transaction-Requests)
 
    
 ### User  
