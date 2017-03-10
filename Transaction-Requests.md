@@ -54,5 +54,5 @@ A call to the Connector / Adapter that determins the minimum value that will tri
 A call to the Connector / Adapter to create a security challenge and send it out of bounds. Returns a challenge_id
 
 #### validateChallengeAnswer
-A call to the Connector/Adapter to validate the answer given to a security challenge specified by challenge_id
+A call to the Connector/Adapter to validate the answer given to a security challenge specified by challenge_id. This is called during the answerTransactionRequestChallenge call.
 
