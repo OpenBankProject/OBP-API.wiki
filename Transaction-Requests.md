@@ -1,5 +1,5 @@
 ### Transaction Requests 
-Transaction Requests are records of transaction / payment requests coming to the API. They may or may not result in Transactions (following authorisation, security challenges and sufficient funds etc.)
+Transaction Requests are records of transaction / payment requests coming to the API. They may or may not result in Transactions (following authentication, authorisation, security challenges and sufficient funds etc.)
 
 A successful Transaction Request results in a Transaction.
 
