@@ -41,7 +41,7 @@ With a FREE_FORM Transaction Request, the application developer / bank is free t
 
 #### The following are common to most Transaction Request Types:
 
-#### Charge Policy
+#### charge_policy
 An attribute of the Transaction Request that allows the User to specify who should pay the charges: SENDER, RECIEVER or SHARED
 
 #### getChargeLevel
