@@ -1,6 +1,6 @@
 Open Bank Project glossary. 
 
-An aphabetical list of commonly used OBP terms. (WIP). For 
+An aphabetical list of commonly used OBP terms.
 
 
 ###`Account` 
