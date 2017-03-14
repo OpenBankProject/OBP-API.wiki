@@ -54,99 +54,122 @@ During the OAuth login, the user of your app will be asked for a customer userna
 
 Here are some example logins to test your Direct Login or OAuth flow:
 
-    {
+          {
             "email":"rob.us.04@x.y",
             "password":"X!fa1272",
             "user_name":"Rob.Us.04"
-          },{
+          },
+          {
             "email":"sue.us.04@x.y",
             "password":"X!5b6b00",
             "user_name":"Sue.Us.04"
-          },{
+          },
+          {
             "email":"alf.us.04@x.y",
             "password":"X!ab2285",
             "user_name":"Alf.Us.04"
-          },{
+          },
+          {
             "email":"emily.us.04@x.y",
             "password":"X!e4d005",
             "user_name":"Emily.Us.04"
-          },{
+          },
+          {
             "email":"roby.tr.04@x.y",
             "password":"X!0d2345",
             "user_name":"Roby.Tr.04"
-          },{
+          },
+          {
             "email":"suzan.tr.04@x.y",
             "password":"X!0f40b0",
             "user_name":"Suzan.Tr.04"
-          },{
+          },
+          {
             "email":"asil.tr.04@x.y",
             "password":"X!11abd9",
             "user_name":"Asil.Tr.04"
-          },{
+          },
+          {
             "email":"ela.tr.04@x.y",
             "password":"X!7dc97e",
             "user_name":"Ela.Tr.04"
-          },{
+          },
+          {
             "email":"robert.pl.04@x.y",
             "password":"X!7b5309",
             "user_name":"Robert.Pl.04"
-          },{
+          },
+          {
             "email":"susan.pl.04@x.y",
             "password":"X!0d4504",
             "user_name":"Susan.Pl.04"
-          },{
+          },
+          {
             "email":"anil.pl.04@x.y",
             "password":"X!4eb65d",
             "user_name":"Anil.Pl.04"
-          },{
+          },
+          {
             "email":"ellie.pl.04@x.y",
             "password":"X!dcb6b6",
             "user_name":"Ellie.Pl.04"
-          },{
+          },
+          {
             "email":"robert.ua.04@x.y",
             "password":"X!31c5c8",
             "user_name":"Robert.Ua.04"
-          },{
+          },
+          {
             "email":"susan.ua.04@x.y",
             "password":"X!318aa9",
             "user_name":"Susan.Ua.04"
-          },{
+          },
+          {
             "email":"anil.ua.04@x.y",
             "password":"X!071a28",
             "user_name":"Anil.Ua.04"
-          },{
+          },
+          {
             "email":"ellie.ua.04@x.y",
             "password":"X!58e88d",
             "user_name":"Ellie.Ua.04"
-          },{
+          },
+          {
             "email":"robert.ma.04@x.y",
             "password":"X!c92004",
             "user_name":"Robert.Ma.04"
-          },{
+          },
+          {
             "email":"susan.ma.04@x.y",
             "password":"X!71d039",
             "user_name":"Susan.Ma.04"
-          },{
+          },
+          {
             "email":"anil.ma.04@x.y",
             "password":"X!5a9c70",
             "user_name":"Anil.Ma.04"
-          },{
+          },
+          {
             "email":"ellie.ma.04@x.y",
             "password":"X!a6a01a",
             "user_name":"Ellie.Ma.04"
-          },{
+          },
+          {
             "email":"robert.uk.04@x.y",
             "password":"X!416317",
             "user_name":"Robert.Uk.04"
-          },{
+          },
+          {
             "email":"susan.uk.04@x.y",
             "password":"X!122716",
             "user_name":"Susan.Uk.04"
-          },{
+          },
+          {
             "email":"anil.uk.04@x.y",
             "password":"X!827b2e",
             "user_name":"Anil.Uk.04"
-          },{
+          },
+          {
             "email":"ellie.uk.04@x.y",
             "password":"X!9abea1",
             "user_name":"Ellie.Uk.04"
