@@ -1,22 +1,22 @@
-####Hello!
+#### Hello!
 
 This is a special page for the **BNP Paribas** OBP API sandbox created for the [BNP Paribas International Hackathon](https://international-hackathon.bnpparibas/) on June 17-19 2016 in Brussels, Istanbul, Paris, Rome, Berlin, London and San Fransisco.  
 
 
-####Status
+#### Status
 This document may be updated. 
 
-####Overview
+#### Overview
 Open Bank Project is an open source API for banks that provides a RESTful interface for developers to build customer facing applications without needing to code for each bank and/or account type differently. You can use it as a flexible toolbox of data and services to help realise (a.k.a. hack!) your ideas together. For these hackathons, developers have access to *simulated* transaction data for imaginary customers and anonymised data which requires explicit permision to access (see below).   
 
-####What sort of applications can I build with the OBP API?
+#### What sort of applications can I build with the OBP API?
 Customer facing retail banking and fintech applications for consumers, SMEs, associations, charities, governments and NGOs; including (but not limited to!) Personal Finance Management (PFM) Solutions, online accounting integration, financial widgets, Savings Apps, Education Apps, Gamification, Peace of Mind Apps, Transparency Apps, Crowd funding, on boarding, CRM, Data Analytics etc.. 
 
-####What data and services can I access?
+#### What data and services can I access?
 
 This OBP instance contains a mixture of dummy customer related data (see the list below) and anonymised BNP Paribas warehouse data. 
 
-####Dummy Customer related data / services include:
+#### Dummy Customer related data / services include:
  
 * Account information, balance and transaction history of multiple bank accounts
 * Enrich bank transactions with metadata (tags, comments, urls and geolocation) for example to link a receipt or video to a transaction
@@ -25,7 +25,7 @@ This OBP instance contains a mixture of dummy customer related data (see the lis
 * Onboard Customers (KYC etc.)
 
 
-####Anonymised Data Warehouse data:
+#### Anonymised Data Warehouse data:
 
 **Please note: Access to the Anonymised Data Warehouse is restricted to the participants of the Internatational Hackathon**
 
@@ -44,12 +44,12 @@ This OBP instance contains a mixture of dummy customer related data (see the lis
 7) **Now you can use the end point documented at [https://bnpparibas-apiexplorer.openbankproject.com/#2_0_0-elasticSearchWarehouse](Search Warehouse) 
 
 
-####Available types in the warehouse:
+#### Available types in the warehouse:
 
 * Types at index production001:
 CUSTOMER, TRANSACTION, YEARLY_CUSTOMER_CHARGE, CONTRACT, CUSTOMER_DECLARED_PRODUCT, CUSTOMER_TAX, ASSET, INCOME, SME, MARKET
 
-####Search Warehouse examples:
+#### Search Warehouse examples:
 
 
     To get all TRANSACTIONs:
@@ -76,21 +76,21 @@ For more information about Elastic Search query syntax see [https://www.elastic.
 
 For a list of fieldnames available to search [please use the private slack channel here](https://openbankproject.slack.com/messages/bnpp-ih-2016/)
 
-####Application registration 
+#### Application registration 
 You will need to register your application [here](https://bnpparibas-api.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** or **Direct Login** authentication.
 
 
-####Direct Login
+#### Direct Login
 For hackathon situations, unless you are already familiar / connected to our OAuth server, we recommend Direct Login.
 See the [Direct Login instructions here](https://github.com/OpenBankProject/OBP-API/wiki/Direct-Login)
 
 
-####OAuth
+#### OAuth
 To get started with OBP and OAuth we recommend you use (and fork) one of our [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
  
 **Note**: Many examples in the docs / SDKs use the general OBP sandbox domain. Make sure you use the correct domain in all calls i.e. ***bnpparibas-api.openbankproject.com*** !
 
-####FAQ:
+#### FAQ:
 
 *   Q: I'm getting a 401 even if I enter the right consumer key and secret. Is the endpoint: apisandbox... correct ?
 
@@ -130,12 +130,12 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 Technical details about the OAuth flow including getting a request token, redirecting the user, getting an access token and accessing protected resources are available [here](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-1.0-Server). Please ask us (see below) if you are stuck with this.
 
 
-####API documentation
+#### API documentation
 * For the current **stable** API version [see 1.3.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.3.0). 
 
 * For the latest version (recomended) [see 2.0.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V2.0.0)
 
-####Customer logins
+#### Customer logins
 
 During the OAuth login or Direct Login, the user of your app will be asked for a customer username/password.
 
@@ -162,7 +162,7 @@ Here are some example logins (email / password) to test your Direct Login or OAu
 
 Note: In order to access the proper simulated accounts, please ask a member of the Open Bank Project team for a login. You can use this [application](https://bnpparibas-sofi.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
-####Questions / Contact?
+#### Questions / Contact?
 * For questions about the hackathon events please see:
  
  		http://www.international-hackathon.bnpparibas
