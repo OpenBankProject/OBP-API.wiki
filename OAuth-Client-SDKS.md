@@ -1,9 +1,9 @@
-####Direct Login (uses JWT)
+#### Direct Login (uses JWT)
 For trusted apps / sandbox mode:
 * [Python](https://github.com/OpenBankProject/Hello-OBP-DirectLogin-Python/blob/master/hello_obp.py)
 
 
-####OAuth
+#### OAuth
 To get started with OBP and OAuth we recommend you use (and fork) one of our Starter SDKs:
 
 * [Python](https://github.com/OpenBankProject/Hello-OBP-OAuth1.0a-Python)
