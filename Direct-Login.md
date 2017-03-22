@@ -1,12 +1,12 @@
 ## TL;DR
 
 
-###1) Get your App key
+### 1) Get your App key
 
 On the OBP API portal click the **Get App Key** button. You may need to register/login first.
 Copy and paste the consumer key for step two below. 
 
-###2) Authenticate
+### 2) Authenticate
 
 
 Using your favorite http client:
@@ -45,7 +45,7 @@ You should receive a token:
 
 	{"token":"a-long-token-string"}
 
-###3) Make authenticated API calls
+### 3) Make authenticated API calls
 
 In subsequent calls you can use the token received in step 2 
 
@@ -80,7 +80,7 @@ Here is another example:
 	{"type":"CURRENT","balance":{"currency":"USD","amount":"0"}}	
 
 
-###More information
+### More information
 
    Parameter names and values are case sensitive.  
    The following parameters must be sent by the client to the server:
