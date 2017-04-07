@@ -11,6 +11,9 @@ Shows separation of core banking system and OBP storage from the OBP API layer:
 
 ![](https://cloud.githubusercontent.com/assets/485218/19124315/fa6a75fc-8b32-11e6-8ec9-8c091a0fc17a.png)
 
+See here for [OBP-API-Setup-for-Fault-Tolerance](https://github.com/OpenBankProject/OBP-API/wiki/OBP-API-Setup-for-Fault-Tolerance)
+
+
 ### OBP-API using OBP-JVM with Kafka/ActiveMQ etc.
 
 Shows how [OBP-JVM](https://github.com/OpenBankProject/OBP-JVM/blob/master/README.md) is used by OBP-API for connecting to Kafka and other transports:
