@@ -17,8 +17,6 @@ The server requirements will depend on the amount of workload (eg. requests per 
   * TCP port 5432 for Postgres
   * TCP port 5448 for Akka (Remote data)
 
-In the case of our SG sandbox deployment, OBP talks to a SOAP service listening on port 46051 via HTTP on a machine which is made available via a VPN (port 1194 to an outside machine)
-
 * OBP -> Internet
   * Protocol: HTTPS. NGINX uses TCP port 443 to expose the web service to public
   * Jetty uses TCP ports 8080,8081, and 8082 for api, sofi, andapi-explorer respectively
