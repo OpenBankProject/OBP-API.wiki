@@ -100,22 +100,22 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 
     A: Avoid trailing slashes:
 
-    https://bnpparibas-api.openbankproject.com/obp/v1.4.0
+    https://bnpparibas-api.openbankproject.com/obp/v2.2.0
     200 OK
 
-    https://bnpparibas-api.openbankproject.com/obp/v1.4.0/
+    https://bnpparibas-api.openbankproject.com/obp/v2.2.0/
     404 Not Found
 
-    https://bnpparibas-api.openbankproject.com/obp/v1.4.0/banks
+    https://bnpparibas-api.openbankproject.com/obp/v2.2.0/banks
     200 OK
 
-    https://bnpparibas-api.openbankproject.com/obp/v1.4.0/banks/
+    https://bnpparibas-api.openbankproject.com/obp/v2.2.0/banks/
     200 OK {"error":"error"}
 
-    https://bnpparibas-api.openbankproject.com/obp/v1.4.0/banks/bnpparibas-xx-a1
+    https://bnpparibas-api.openbankproject.com/obp/v2.2.0/banks/bnpparibas.07.fr
     200 OK
 
-    https://bnpparibas-api.openbankproject.com/obp/v1.4.0/banks/bnpparibas-xx-a1/
+    https://bnpparibas-api.openbankproject.com/obp/v2.2.0/banks/bnpparibas.07.fr/
     404 Not Found
 
 
@@ -131,9 +131,9 @@ Technical details about the OAuth flow including getting a request token, redire
 
 
 #### API documentation
-* For the current **stable** API version [see 1.3.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.3.0). 
+* For the current **stable** API version [see 1.4.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.4.0). 
 
-* For the latest version (recomended) [see 2.0.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V2.0.0)
+* For the latest version (recomended) [see 2.2.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V2.2.0)
 
 #### Customer logins
 
