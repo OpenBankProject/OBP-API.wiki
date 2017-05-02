@@ -41,13 +41,12 @@ This OBP instance contains a mixture of dummy customer related data (see the lis
 
 6) **Once we have granted you access we will notifiy you on Slack** 
 
-7) **Now you can use the end point documented at [https://bnpparibas-apiexplorer.openbankproject.com/#2_0_0-elasticSearchWarehouse](Search Warehouse) 
+7) **Now you can use the end point** documented at [Search Warehouse](https://bnpparibas-apiexplorer.openbankproject.com/#2_0_0-elasticSearchWarehouse) 
 
 
-#### Available types in the warehouse:
+#### Available indices in the warehouse:
 
-* Types at index production001:
-CUSTOMER, TRANSACTION, YEARLY_CUSTOMER_CHARGE, CONTRACT, CUSTOMER_DECLARED_PRODUCT, CUSTOMER_TAX, ASSET, INCOME, SME, MARKET
+* 20170421-declared-products, 20170421-sme-transactions, 20170421-transactions, 20170421-contracts, 20170421-taxes, 20170421-charges, 20170421-revenues, 20170421-individual-clients, 20170421-markets, 20170421-sme-client, 20170421-assets, 20170421-sme-contracts
 
 #### Search Warehouse examples:
 
