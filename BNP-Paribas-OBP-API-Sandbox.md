@@ -64,9 +64,9 @@ This OBP instance contains a mixture of dummy customer related data (see the lis
 For more information about Elastic Search query syntax see [https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax](here)
 
 
-8) **If you have questions** please post to the BNPP-ih-2016 channel on Slack.
+8) **If you have questions** please post to the `api_sandbox_support` channel on `bnpp-intnl-hacktn2017`'s Slack.
 
-For a list of fieldnames available to search [please use the private slack channel here](https://openbankproject.slack.com/messages/bnpp-ih-2016/)
+For a list of field names available to search [please use the private slack channel here](https://bnpp-intnl-hacktn2017.slack.com/messages/C520B9LNP/details)
 
 #### Application registration 
 You will need to register your application [here](https://bnpparibas-api.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** or **Direct Login** authentication.
