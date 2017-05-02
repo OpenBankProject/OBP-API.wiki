@@ -1,6 +1,6 @@
 #### Hello!
 
-This is a special page for the **BNP Paribas** OBP API sandbox created for the [BNP Paribas International Hackathon](https://international-hackathon.bnpparibas/) on June 17-19 2016 in Brussels, Istanbul, Paris, Rome, Berlin, London and San Fransisco.  
+This is a special page for the **BNP Paribas** OBP API sandbox created for the [BNP Paribas International Hackathon](https://international-hackathon.bnpparibas/) on June 09-11 2017 in Berlin, Brussels, Istanbul, Luxemburg, Nanjing, Paris, Rome, San Francisco, Singapore and Warsaw.  
 
 
 #### Status
