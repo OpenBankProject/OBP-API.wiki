@@ -48,24 +48,17 @@ This OBP instance contains a mixture of dummy customer related data (see the lis
 
 * 20170421-declared-products, 20170421-sme-transactions, 20170421-transactions, 20170421-contracts, 20170421-taxes, 20170421-charges, 20170421-revenues, 20170421-individual-clients, 20170421-markets, 20170421-sme-client, 20170421-assets, 20170421-sme-contracts
 
-#### Search Warehouse examples:
+#### Search Warehouse examples
 
+* To get all clients' transactions: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/df=_index&q=20170421-transactions`
 
-    To get all TRANSACTIONs:
-     /search/warehouse/df=_type&q=TRANSACTION
+* To page through all transactions (use size=1 and from=n). Note: q is required. The default field (`df`) is set to `_index`. Thus we search for records in index `20170421-transactions`: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/df=_index&q=20170421-transactions&size=1&from=34`
 
-    To page through all transactions (use size=1 and from=n). 
-    Note: q is required. The default field (df) is set to _type. Thus we search for records of type TRANSACTION:
-    https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/df=_type&q=TRANSACTION&size=1&from=34
+* To page through transactions of one particular customer: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:20170421-transactions%20AND%20customer_id:469345&size=10&from=0`
 
-    To page through transactions of one particular customer, sorted by date:
-    https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/esType=TRANSACTION&q=customer_id:000000000000000502&size=2000&from=1&sort=transaction_date
+* To get all asset records for a specified customer: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:20170421-assets%20AND%20customer_id:449188`
 
-    To get all ASSET records for a specified customer: 
-     /search/warehouse/esType=ASSET&df=customer_id&q=000000000000262237
-
-    To get CUSTOMERs from the production002 index use:
-     /search/warehouse/esType=CUSTOMER&q=_index:production002
+* To get individual clients use: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:20170421-individual-clients`
 
 
 For more information about Elastic Search query syntax see [https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax](here)
