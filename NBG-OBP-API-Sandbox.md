@@ -58,19 +58,7 @@ Here are some example logins to test your Direct Login or OAuth flow:
         "user_name":"Robert.Uk.02",
         "password":"X!ad2d3f14",
         "email":"robert.uk.02@x.y"
-      },{
-        "user_name":"Susan.Uk.02",
-        "password":"X!26a429b2",
-        "email":"susan.uk.02@x.y"
-      },{
-        "user_name":"Anil.Uk.02",
-        "password":"X!23875c63",
-        "email":"anil.uk.02@x.y"
-      },{
-        "user_name":"Ellie.Uk.02",
-        "password":"X!9afea57d",
-        "email":"ellie.uk.02@x.y"
-      },{
+        {
         "user_name":"George.Gr.02",
         "password":"X!9d29a077",
         "email":"george.gr.02@x.y"
