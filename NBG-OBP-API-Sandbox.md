@@ -1,26 +1,26 @@
-####Hello!
+#### Hello!
 
 This is a special page for the **National Bank of Greece** OBP API sandbox.
 
-####TL;DR 
+#### TL;DR 
 
 Go here: [National Bank of Greece OBP API Sandbox](https://nbg-api.openbankproject.com/)   
 
 
-####Status
+#### Status
 This document may be updated.
 
-####Overview
+#### Overview
 Open Bank Project is an open source API for banks that provides a RESTful interface for developers to build customer facing applications without needing to code for each bank or account type differently. You can use it as a flexible toolbox of data and services to help realise (a.k.a. hack!) your ideas together. For the hackathons, developers have access to *simulated* transaction data for imaginary customers that match certain customer profiles.   
 
-####What sort of applications can I build with the OBP API?
+#### What sort of applications can I build with the OBP API?
 Customer facing retail banking and fintech applications for consumers, SMEs, associations, charities, governments and NGOs; including (but not limited to!) Personal Finance Management (PFM) Solutions, online accounting integration, financial widgets, Savings Apps, Education Apps, Gamification, Peace of Mind Apps, Transparency Apps, Crowd funding, on boarding, CRM etc.. 
 
-####What data and services can I access?
+#### What data and services can I access?
 
 This OBP instance contains simulated customer related data. 
 
-####Simulated Customer related data / APIs include:
+#### Simulated Customer related data / APIs include:
  
 * Account information, balance and transaction history of multiple bank accounts
 * Enrich bank transactions with metadata (tags, comments, urls and geolocation) for example to link a receipt or video to a transaction
@@ -28,11 +28,11 @@ This OBP instance contains simulated customer related data.
 * Initiate payments
 * Onboard Customers (KYC etc.)
 
-####Application registration 
+#### Application registration 
 You will need to register your application [here](https://nbg-api.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring OAuth or Direct Login authentication.
 
 
-####Direct Login and OAuth
+#### Direct Login and OAuth
 
 The recommended way to authenticate in the hackathon context is to use [**Direct Login**](https://github.com/OpenBankProject/OBP-API/wiki/Direct-Login).
 
@@ -41,14 +41,14 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 **Note**: Many examples in the docs / SDKs use the general OBP sandbox domain. Make sure you use the correct domain in all calls i.e. ***socgen-p-api.openbankproject.com*** !
 
 
-####API documentation
+#### API documentation
 * For the current **stable** API version [see 1.4.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-v2.1.0). 
 
 * For the **next stable** API version [see 2.0.0](https://nbg-apiexplorer.openbankproject.com/?version=2.0.0&list-all-banks=false&core=&psd2=&obwg=&ignoredefcat=true)
 
 * For the latest version **(recomended)** [see 2.1.0](https://nbg-apiexplorer.openbankproject.com/?version=2.1.0&list-all-banks=false&core=&psd2=&obwg=&ignoredefcat=true)
 
-####Customer logins
+#### Customer logins
 
 During the OAuth login, the user of your app will be asked for a customer username/password.
 
@@ -89,8 +89,7 @@ Here are some example logins to test your Direct Login or OAuth flow:
       }
 Please ask a member of the Open Bank Project team for more logins if you require. You can use this [application](https://nbg-sofi.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
-
-####FAQ:
+#### FAQ:
 
 *   Q: I'm getting a 401 even if I enter the right consumer key and secret. Is the endpoint: apisandbox... correct ?
 
@@ -124,7 +123,7 @@ Please ask a member of the Open Bank Project team for more logins if you require
 
     A: Check your encoding (use UTF8)
 
-####Questions / Contact?
+#### Questions / Contact?
 
 * To contact Open Bank Project use:
 
