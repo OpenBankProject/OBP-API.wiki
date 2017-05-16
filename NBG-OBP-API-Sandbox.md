@@ -38,7 +38,7 @@ The recommended way to authenticate in the hackathon context is to use [**Direct
 
 To get started with OBP and OAuth we recommend you use (and fork) one of our [**OAuth Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
  
-**Note**: Many examples in the docs / SDKs use the general OBP sandbox domain. Make sure you use the correct domain in all calls i.e. ***socgen-p-api.openbankproject.com*** !
+**Note**: Many examples in the docs / SDKs use the general OBP sandbox domain. Make sure you use the correct domain in all calls i.e. ***nbg-api.openbankproject.com*** !
 
 
 #### API documentation
@@ -99,7 +99,7 @@ Please ask a member of the Open Bank Project team for more logins if you require
     https://nbg-api.openbankproject.com/obp/v2.1.0/banks/nbg.02.gr.gr
     200 OK
 
-    https://socgen-p-api.openbankproject.com/obp/v2.1.0/banks/nbg.02.gr.gr/
+    https://nbg-api.openbankproject.com/obp/v2.1.0/banks/nbg.02.gr.gr/
     404 Not Found
 
 *   Q: Why doesn't it work?
