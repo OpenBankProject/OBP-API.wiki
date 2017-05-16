@@ -90,7 +90,7 @@ Please ask a member of the Open Bank Project team for more logins if you require
     200 OK
 
     https://ahlisandbox.com/obp/v2.1.0/banks/
-    200 OK {"error":"error"}
+    400 Not Found {"error":"OBP-30001: Bank not found. Please specify a valid value for BANK_ID."}
 
     https://ahlisandbox.com/obp/v2.1.0/banks/ahli.01.jo.jo
     200 OK
