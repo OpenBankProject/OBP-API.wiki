@@ -1,1 +1,1 @@
-TESOBE is [hiring](http://www.tesobe.com/jobs) :-) Scala developers and Linux system administrators in Berlin
+hg
