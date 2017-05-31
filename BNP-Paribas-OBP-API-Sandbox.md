@@ -46,19 +46,19 @@ This OBP instance contains a mixture of dummy customer related data (see the lis
 
 #### Available indices in the warehouse:
 
-* 20170421-declared-products, 20170421-sme-transactions, 20170421-transactions, 20170421-contracts, 20170421-taxes, 20170421-charges, 20170421-revenues, 20170421-individual-clients, 20170421-markets, 20170421-sme-client, 20170421-assets, 20170421-sme-contracts
+* 20170531-declared-products, 20170531-sme-transactions, 20170531-transactions, 20170531-contracts, 20170531-taxes, 20170531-charges, 20170531-revenues, 20170531-individual-clients, 20170531-markets, 20170531-sme-client, 20170531-assets, 20170531-sme-contracts
 
 #### Search Warehouse examples
 
-* To get all clients' transactions: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/df=_index&q=20170421-transactions`
+* To get all clients' transactions: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/df=_index&q=20170531-transactions`
 
-* To page through all transactions (use size=1 and from=n). Note: q is required. The default field (`df`) is set to `_index`. Thus we search for records in index `20170421-transactions`: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/df=_index&q=20170421-transactions&size=1&from=34`
+* To page through all transactions (use size=1 and from=n). Note: q is required. The default field (`df`) is set to `_index`. Thus we search for records in index `20170421-transactions`: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/df=_index&q=20170531-transactions&size=1&from=34`
 
-* To page through transactions of one particular customer: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:20170421-transactions%20AND%20customer_id:469345&size=10&from=0`
+* To page through transactions of one particular customer: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-transactions%20AND%20customer_id:469345&size=10&from=0`
 
-* To get all asset records for a specified customer: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:20170421-assets%20AND%20customer_id:449188`
+* To get all asset records for a specified customer: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-assets%20AND%20customer_id:449188`
 
-* To get individual clients use: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:20170421-individual-clients`
+* To get individual clients use: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-individual-clients`
 
 
 For more information about Elastic Search query syntax see [https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax](here)
