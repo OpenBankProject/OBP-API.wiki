@@ -50,11 +50,11 @@ This OBP instance contains a mixture of dummy customer related data (see the lis
 
 #### Search Warehouse examples
 
-* To get all clients' transactions: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/df=_index&q=20170531-transactions`
+* To get all customers' transactions: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-transactions`
 
-* To page through all transactions (use size=1 and from=n). Note: q is required. The default field (`df`) is set to `_index`. Thus we search for records in index `20170421-transactions`: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/df=_index&q=20170531-transactions&size=1&from=34`
+* To page through all transactions use `size=x` and `from=y` (Hint: `hits.total` tells you the limit). We search for records in index `20170531-transactions`: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-transactions&size=10&from=34`
 
-* To page through transactions of one particular customer: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-transactions%20AND%20customer_id:139468&size=10&from=0`
+* To page through transactions of one particular customer you have to urlencode the query: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-transactions%20AND%20customer_id:139468&size=10&from=0`
 
 * To get all asset records for a specified customer: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-assets%20AND%20customer_id:139468`
 
