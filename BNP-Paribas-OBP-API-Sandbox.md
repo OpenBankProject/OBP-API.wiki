@@ -176,10 +176,10 @@ Note: In order to access the proper simulated accounts, please ask a member of t
 
 * To contact Open Bank Project use:
 
-    Email: contact@openbankproject.com 
+    Email: bnpp@tesobe.com
  		
     Twitter: **[@OpenBankProject](https://twitter.com/openbankproject)**
 
-    Slack: https://openbankproject.slack.com 
+    Slack: https://bnpp-intnl-hacktn2017.slack.com
 
  
