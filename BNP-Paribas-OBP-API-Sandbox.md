@@ -52,25 +52,25 @@ This OBP instance contains a mixture of dummy customer related data (see the lis
 
 ### Individuals
 
-* Get all customers' transactions: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-transactions`
+* Get all customers' transactions: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:20170531-transactions`
 
-* To page through all transactions use `size=x` and `from=y` (Hint: `hits.total` in the response tells you the limit for subsequent calls): `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-transactions&size=10&from=34`
+* To page through all transactions use `size=x` and `from=y` (Hint: `hits.total` in the response tells you the limit for subsequent calls): `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:20170531-transactions&size=10&from=34`
 
-* Get transactions for one particular customer: Urlencode the query: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-transactions+AND+customer_id:139468`
+* Get transactions for one particular customer: Urlencode the query: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:20170531-transactions+AND+customer_id:139468`
 
 * Get all last year transactions of one customer: See above, then filter `transaction_date` for regex `/^16\//` in your application.
 
-* Get Saving Capacity of one customer: Check field `mtt_epar` in the output of: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-individual-clients+AND+customer_id:76` 
+* Get Saving Capacity of one customer: Check field `mtt_epar` in the output of: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:20170531-individual-clients+AND+customer_id:76` 
 
-* Get total income in the last year (2016) for one customer: Check field `mtt_rvn_annuel` in the output of: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-revenues+AND+customer_id:63477+AND+annee_rvn:2016`
+* Get total income in the last year (2016) for one customer: Check field `mtt_rvn_annuel` in the output of: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:20170531-revenues+AND+customer_id:63477+AND+annee_rvn:2016`
 
-* Get all private asset records for a specified customer: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-assets+AND+customer_id:139468+AND+categ_ptmn:1`
+* Get all private asset records for a specified customer: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:20170531-assets+AND+customer_id:139468+AND+categ_ptmn:1`
 
 ### SMEs
 
-* Get total number of transactions in the a given month for counterparty JAITOKEI.X: Check `hits.total` in the output of: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-sme-transactions+AND+counterparty_name:JAITOKEI.X+AND+transaction_date:%5b2013-11-01+TO+2013-11-30%5d`
+* Get total number of transactions in the a given month for counterparty JAITOKEI.X: Check `hits.total` in the output of: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:20170531-sme-transactions+AND+counterparty_name:JAITOKEI.X+AND+transaction_date:%5b2013-11-01+TO+2013-11-30%5d`
 
-* Get names of all SMEs which have a 'very low' default risk: Check field `name` in the output of: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-sme-client+AND+risk_default1:D0`
+* Get names of all SMEs which have a 'very low' default risk: Check field `name` in the output of: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:20170531-sme-client+AND+risk_default1:D0`
 
 
 
