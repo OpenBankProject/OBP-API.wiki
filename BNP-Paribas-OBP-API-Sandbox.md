@@ -62,8 +62,7 @@ This OBP instance contains a mixture of dummy customer related data (see the lis
 
 * Get Saving Capacity of one customer: Check field `mtt_epar` in the output of: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-individual-clients+AND+customer_id:76` 
 
-* Get total income in the last year (2016) for one customer: Check field `mtt_rvn_annuel` in the output of: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-
-revenues+AND+customer_id:63477+AND+annee_rvn:2016`
+* Get total income in the last year (2016) for one customer: Check field `mtt_rvn_annuel` in the output of: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-revenues+AND+customer_id:63477+AND+annee_rvn:2016`
 
 * Get all private asset records for a specified customer: `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-assets+AND+customer_id:139468+AND+categ_ptmn:1`
 
