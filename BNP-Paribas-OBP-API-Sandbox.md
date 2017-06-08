@@ -37,7 +37,7 @@ This OBP instance contains a mixture of dummy customer related data (see the lis
 
 4) **Get the user_id of this user** using the API / API Explorer https://bnpparibas-apiexplorer.openbankproject.com/?version=2.0.0&ignoredefcat=true#2_0_0-getCurrentUser
 
-5) **Send us your Full Name, Project Name, email and the user_id(s) that should access this data** to contact@tesobe.com or via Slack.
+5) **Send us your Full Name, Project Name, email and the user_id(s) that should access this data** to bnpp@tesobe.com or via Slack.
 
 6) **Once we have granted you access we will notifiy you on Slack** 
 
