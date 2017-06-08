@@ -1,26 +1,26 @@
-#### Hello!
+# Hello!
 
 This is a special page for the **BNP Paribas IRB** OBP API sandbox.
 
-#### TL;DR 
+# TL;DR 
 
 Go here: [bnpparibas-irb OBP API Sandbox](https://bnpparibas-irb.openbankproject.com/)   
 
 
-#### Status
+# Status
 This document may be updated.
 
-#### Overview
+# Overview
 Open Bank Project is an open source API for banks that provides a RESTful interface for developers to build customer facing applications without needing to code for each bank or account type differently. You can use it as a flexible toolbox of data and services to help realise (a.k.a. hack!) your ideas together. For the hackathons, developers have access to *simulated* transaction data for imaginary customers that match certain customer profiles.   
 
-#### What sort of applications can I build with the OBP API?
+# What sort of applications can I build with the OBP API?
 Customer facing retail banking and fintech applications for consumers, SMEs, associations, charities, governments and NGOs; including (but not limited to!) Personal Finance Management (PFM) Solutions, online accounting integration, financial widgets, Savings Apps, Education Apps, Gamification, Peace of Mind Apps, Transparency Apps, Crowd funding, on boarding, CRM etc.. 
 
-#### What data and services can I access?
+# What data and services can I access?
 
 This OBP instance contains simulated customer related data. 
 
-#### Simulated Customer related data / APIs include:
+# Simulated Customer related data / APIs include:
  
 * Account information, balance and transaction history of multiple bank accounts
 * Enrich bank transactions with metadata (tags, comments, urls and geolocation) for example to link a receipt or video to a transaction
@@ -28,8 +28,67 @@ This OBP instance contains simulated customer related data.
 * Initiate payments
 * Onboard Customers (KYC etc.)
 
-#### Application registration 
+# Application registration 
 You will need to register your application [here](https://bnpparibas-irb.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring OAuth or Direct Login authentication.
+
+# Anonymised Data Warehouse data:
+
+**Please note: Access to the Anonymised Data Warehouse is restricted to the participants of the Internatational Hackathon**
+
+1) **Logout** here https://bnpparibas-irb.openbankproject.com/
+
+2) **Register** a username / password that will be used in your App to get access to the anonymised datawarehouse data. 
+
+3) **Login** here as that user https://bnpparibas-irb-explorer.openbankproject.com/
+
+4) **Get the user_id of this user** using the API / API Explorer https://bnpparibas-irb-explorer.openbankproject.com/?version=2.0.0&ignoredefcat=true#2_0_0-getCurrentUser
+
+5) **Send us your Full Name, Project Name, email and the user_id(s) that should access this data** to bnpp@tesobe.com or via Slack.
+
+6) **Once we have granted you access we will notifiy you on Slack** 
+
+7) **Now you can use the end point** documented at [Search Warehouse](https://bnpparibas-irb-explorer.openbankproject.com/#2_0_0-elasticSearchWarehouse) 
+
+
+## Available indices in the warehouse:
+
+* irb-declared-products, irb-sme-transactions, irb-transactions, irb-contracts, irb-taxes, irb-charges, irb-revenues, irb-individual-clients, irb-markets, irb-sme-client, irb-assets, irb-sme-contracts
+* pow-declared-products, pow-sme-transactions, pow-transactions, pow-contracts, pow-taxes, pow-charges, pow-revenues, pow-individual-clients, pow-markets, pow-sme-client, pow-assets, pow-sme-contracts
+
+## Search Warehouse examples
+
+### Individuals
+
+* Get all customers' transactions: `https://bnpparibas-irb.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:irb-transactions`
+
+* To page through all transactions use `size=x` and `from=y` (Hint: `hits.total` in the response tells you the limit for subsequent calls): `https://bnpparibas-irb.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:irb-transactions&size=10&from=34`
+
+* Get transactions for one particular customer: Urlencode the query: `https://bnpparibas-irb.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:irb-transactions+AND+customer_id:139468`
+
+* Get all last year transactions of one customer: See above, then filter `transaction_date` for regex `/^16\//` in your application.
+
+* Get Saving Capacity of one customer: Check field `mtt_epar` in the output of: `https://bnpparibas-irb.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:irb-individual-clients+AND+customer_id:76` 
+
+* Get total income in the last year (2016) for one customer: Check field `mtt_rvn_annuel` in the output of: `https://bnpparibas-irb.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:irb-revenues+AND+customer_id:63477+AND+annee_rvn:2016`
+
+* Get all private asset records for a specified customer: `https://bnpparibas-irb.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:irb-assets+AND+customer_id:139468+AND+categ_ptmn:1`
+
+### SMEs
+
+* Get total number of transactions in the a given month for counterparty JAITOKEI.X: Check `hits.total` in the output of: `https://bnpparibas-irb.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:irb-sme-transactions+AND+counterparty_name:JAITOKEI.X+AND+transaction_date:%5b2013-11-01+TO+2013-11-30%5d`
+
+* Get names of all SMEs which have a 'very low' default risk: Check field `name` in the output of: `https://bnpparibas-irb.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:irb-sme-client+AND+risk_default1:D0`
+
+
+
+
+For more information about Elastic Search query syntax see https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax
+
+
+
+8) **If you have questions** please post to the `api_sandbox_support` channel on `bnpp-intnl-hacktn2017`'s Slack.
+
+For a list of field names available to search [please use the private slack channel here](https://bnpp-irb-hackathon.slack.com/messages/C5R8E6QMU/)
 
 
 #### Direct Login and OAuth
@@ -222,6 +281,4 @@ Please ask a member of the Open Bank Project team for more logins if you require
  		
     Twitter: [@OpenBankProject](https://twitter.com/openbankproject)
 
-    Slack: [Open Bank Project Slack channel](https://openbankproject.slack.com) | [Get Invited](https://slack.openbankproject.com/) 
-
- 
+    Slack: [Open Bank Project Slack channel](https://openbankproject.slack.com) | [Get Invited](https://slack.openbankproject.com/)
