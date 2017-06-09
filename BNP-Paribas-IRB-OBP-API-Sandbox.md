@@ -54,7 +54,7 @@ This OBP instance contains simulated customer related data.
 
 ## Search Warehouse examples
 
-### Individuals
+### Individuals (using OBP v2.0.0)
 
 * Get all customers' transactions: `https://bnpparibas-irb.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:irb-transactions`
 
@@ -70,7 +70,7 @@ This OBP instance contains simulated customer related data.
 
 * Get all private asset records for a specified customer: `https://bnpparibas-irb.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:irb-assets+AND+customer_id:139468+AND+categ_ptmn:1`
 
-### SMEs
+### SMEs (using OBP v2.0.0)
 
 * Get total number of transactions in the a given month for counterparty JAITOKEI.X: Check `hits.total` in the output of: `https://bnpparibas-irb.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:irb-sme-transactions+AND+counterparty_name:JAITOKEI.X+AND+transaction_date:%5b2013-11-01+TO+2013-11-30%5d`
 
