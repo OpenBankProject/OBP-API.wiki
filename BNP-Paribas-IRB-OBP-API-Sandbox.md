@@ -87,7 +87,7 @@ For more information about Elastic Search query syntax see https://www.elastic.c
 Coming soon...
 
 
-### SMEs (using OBP v2.0.0)
+### SMEs (using OBP v3.0.0)
 
 Coming soon...
 
