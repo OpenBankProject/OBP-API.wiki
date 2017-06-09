@@ -72,7 +72,24 @@ This OBP instance contains a mixture of dummy customer related data (see the lis
 
 * Get names of all SMEs which have a 'very low' default risk: Check field `name` in the output of: `https://bnpparibas-api.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:20170531-sme-client+AND+risk_default1:D0`
 
+### Individuals (using OBP v3.0.0)
 
+*Get all private asset records for a specified customer: 
+
+`https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-assets+AND+customer_id:139468+AND+categ_ptmn:1`
+
+or
+
+`https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse
+{
+  "es_uri_part": "/_search?q=_index:20170531-assets+AND+customer_id:139468+AND+categ_ptmn:1",
+  "es_body_part": {}
+}`
+
+
+### SMEs (using OBP v3.0.0)
+
+Coming soon...
 
 
 For more information about Elastic Search query syntax see https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax
