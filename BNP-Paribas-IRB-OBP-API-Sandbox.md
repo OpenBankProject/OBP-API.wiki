@@ -50,7 +50,7 @@ This OBP instance contains simulated customer related data.
 ## Available indices in the warehouse:
 
 * irb-declared-products, irb-sme-transactions, irb-transactions, irb-contracts, irb-taxes, irb-charges, irb-revenues, irb-individual-clients, irb-markets, irb-sme-client, irb-assets, irb-sme-contracts
-* pow-declared-products, pow-sme-transactions, pow-transactions, pow-contracts, pow-taxes, pow-charges, pow-revenues, pow-individual-clients, pow-markets, pow-sme-client, pow-assets, pow-sme-contracts
+* bow-declared-products, bow-sme-transactions, bow-transactions, bow-contracts, bow-taxes, bow-charges, bow-revenues, bow-individual-clients, bow-markets, bow-sme-client, bow-assets, bow-sme-contracts
 
 ## Search Warehouse examples
 
