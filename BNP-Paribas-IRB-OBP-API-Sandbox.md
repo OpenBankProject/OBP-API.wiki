@@ -82,6 +82,16 @@ This OBP instance contains simulated customer related data.
 For more information about Elastic Search query syntax see https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax
 
 
+### Individuals (using OBP v3.0.0)
+
+Coming soon...
+
+
+### SMEs (using OBP v2.0.0)
+
+Coming soon...
+
+
 
 8) **If you have questions** please post to the `api_sandbox_support` channel on `bnpp-intnl-hacktn2017`'s Slack.
 
