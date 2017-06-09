@@ -148,22 +148,123 @@ During the OAuth login or Direct Login, the user of your app will be asked for a
 
 Here are some example logins (user_name / password) to test your Direct Login or OAuth flow:
 
+    "users":[{
+      "user_name":"Robin.Fr.12",
+      "password":"X!d11d59c6",
+      "email":"robin.fr.12@x.y"
+    },{
+      "user_name":"Suzanne.Fr.12",
+      "password":"X!b0c0d6cf",
+      "email":"suzanne.fr.12@x.y"
+    },{
+      "user_name":"Nathan.Fr.12",
+      "password":"X!499d84e5",
+      "email":"nathan.fr.12@x.y"
+    },{
+      "user_name":"Elise.Fr.12",
+      "password":"X!a6fd5046",
+      "email":"elise.fr.12@x.y"
+    },{
+      "user_name":"Roberto.It.12",
+      "password":"X!1ed98d9e",
+      "email":"roberto.it.12@x.y"
+    },{
+      "user_name":"Susanna.It.12",
+      "password":"X!b64b7940",
+      "email":"susanna.it.12@x.y"
+    },{
+      "user_name":"Alfio.It.12",
+      "password":"X!c7c2e872",
+      "email":"alfio.it.12@x.y"
+    },{
+      "user_name":"Elisa.It.12",
+      "password":"X!8da3e981",
+      "email":"elisa.it.12@x.y"
+    },{
+      "user_name":"Robert.Be.12",
+      "password":"X!d7fc9f52",
+      "email":"robert.be.12@x.y"
+    },{
+      "user_name":"Susan.Be.12",
+      "password":"X!e998d32f",
+      "email":"susan.be.12@x.y"
+    },{
+      "user_name":"Anil.Be.12",
+      "password":"X!74089477",
+      "email":"anil.be.12@x.y"
+    },{
+      "user_name":"Ellie.Be.12",
+      "password":"X!178983c2",
+      "email":"ellie.be.12@x.y"
+    },{
+      "user_name":"Robert.De.12",
+      "password":"X!2b63b782",
+      "email":"robert.de.12@x.y"
+    },{
+      "user_name":"Susan.De.12",
+      "password":"X!76146a1f",
+      "email":"susan.de.12@x.y"
+    },{
+      "user_name":"Anil.De.12",
+      "password":"X!5691216b",
+      "email":"anil.de.12@x.y"
+    },{
+      "user_name":"Ellie.De.12",
+      "password":"X!eeb323af",
+      "email":"ellie.de.12@x.y"
+    },{
+      "user_name":"Robert.Uk.12",
+      "password":"X!5ecef64d",
+      "email":"robert.uk.12@x.y"
+    },{
+      "user_name":"Susan.Uk.12",
+      "password":"X!88db96fd",
+      "email":"susan.uk.12@x.y"
+    },{
+      "user_name":"Anil.Uk.12",
+      "password":"X!c27630da",
+      "email":"anil.uk.12@x.y"
+    },{
+      "user_name":"Ellie.Uk.12",
+      "password":"X!dd9c11a8",
+      "email":"ellie.uk.12@x.y"
+    },{
+      "user_name":"Robert.Sg.12",
+      "password":"X!5bb95507",
+      "email":"robert.sg.12@x.y"
+    },{
+      "user_name":"Susan.Sg.12",
+      "password":"X!02a816e4",
+      "email":"susan.sg.12@x.y"
+    },{
+      "user_name":"Anil.Sg.12",
+      "password":"X!6667cb40",
+      "email":"anil.sg.12@x.y"
+    },{
+      "user_name":"Ellie.Sg.12",
+      "password":"X!a41b22fb",
+      "email":"ellie.sg.12@x.y"
+    },{
+      "user_name":"Robin.Lu.12",
+      "password":"X!72eebc7b",
+      "email":"robin.lu.12@x.y"
+    },{
+      "user_name":"Suzanne.Lu.12",
+      "password":"X!0c61bab9",
+      "email":"suzanne.lu.12@x.y"
+    },{
+      "user_name":"Nathan.Lu.12",
+      "password":"X!7a4c7861",
+      "email":"nathan.lu.12@x.y"
+    },{
+      "user_name":"Elise.Lu.12",
+      "password":"X!dd064e96",
+      "email":"elise.lu.12@x.y"
+    }],
 
-    "user_name":"robin.fr.07@example.com",
-    "password":"5784df",
-    "display_name":"Robin Fr.07"
 
-    "user_name":"suzanne.fr.07@example.com",
-    "password":"b62128",
-    "display_name":"Suzanne Fr.07"
 
-    "user_name":"nathan.fr.07@example.com",
-    "password":"1d77d6",
-    "display_name":"Nathan Fr.07"
 
-    "user_name":"ellie.fr.07@example.com",
-    "password":"a3408b",
-    "display_name":"Ellie Fr.07"
 
 
 
