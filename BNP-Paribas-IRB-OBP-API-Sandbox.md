@@ -84,7 +84,17 @@ For more information about Elastic Search query syntax see https://www.elastic.c
 
 ### Individuals (using OBP v3.0.0)
 
-Coming soon...
+*Get all private asset records for a specified customer: 
+
+`https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-assets+AND+customer_id:139468+AND+categ_ptmn:1`
+
+or
+
+`https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse
+{
+  "es_uri_part": "/_search?q=_index:20170531-assets+AND+customer_id:139468+AND+categ_ptmn:1",
+  "es_body_part": {}
+}`
 
 
 ### SMEs (using OBP v3.0.0)
