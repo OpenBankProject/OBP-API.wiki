@@ -28,9 +28,6 @@ This OBP instance contains simulated customer related data.
 * Initiate payments
 * Onboard Customers (KYC etc.)
 
-# Application registration 
-You will need to register your application [here](https://bnpparibas-irb.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring OAuth or Direct Login authentication.
-
 # Anonymised Data Warehouse data:
 
 **Please note: Access to the Anonymised Data Warehouse is restricted to the participants of the Internatational Hackathon**
@@ -89,6 +86,9 @@ For more information about Elastic Search query syntax see https://www.elastic.c
 8) **If you have questions** please post to the `api_sandbox_support` channel on `bnpp-intnl-hacktn2017`'s Slack.
 
 For a list of field names available to search [please use the private slack channel here](https://bnpp-irb-hackathon.slack.com/messages/C5R8E6QMU/)
+
+# Application registration 
+You will need to register your application [here](https://bnpparibas-irb.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring OAuth or Direct Login authentication.
 
 
 #### Direct Login and OAuth
