@@ -86,13 +86,13 @@ For more information about Elastic Search query syntax see https://www.elastic.c
 
 *Get all private asset records for a specified customer: 
 
-`https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse/q=_index:20170531-assets+AND+customer_id:139468+AND+categ_ptmn:1`
+`https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse//search/warehouse/q=_index:irb-assets+AND+customer_id:104760+AND+categ_ptmn:1`
 
 or
 
 `https://bnpparibas-api.openbankproject.com/obp/v3.0.0/search/warehouse
 {
-  "es_uri_part": "/_search?q=_index:20170531-assets+AND+customer_id:139468+AND+categ_ptmn:1",
+  "es_uri_part": "/_search?q=_index:irb-assets+AND+customer_id:104760+AND+categ_ptmn:1",
   "es_body_part": {}
 }`
 
