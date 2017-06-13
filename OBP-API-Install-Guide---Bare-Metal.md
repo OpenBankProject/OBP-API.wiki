@@ -17,6 +17,12 @@
       db.driver=org.h2.Driver
       db.url=jdbc:h2:./lift_proto.db;DB_CLOSE_ON_EXIT=FALSE
       hostname=http://127.0.0.1:8080
+
+* Comment out the following lines in the configuration file
+
+      #db.driver=org.postgresql.Driver
+      #db.url=jdbc:postgresql://localhost:5432/dbname?user=dbusername&password=thepassword
+
 * Build the `WAR` package for the OBP-API
 
       mvn package
