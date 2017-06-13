@@ -25,7 +25,7 @@ Note that the packaging take a few minutes to finish.
 
 * When the packaging is completed, you will find the `OBP-API-1.0.war` file under the directory `OBP-API/target/`
 
-* To run the application on Jetty, copy the `OBP-API-1.0.war` file to the `/var/lib/jetty9/webapps` directory and rename it as 'ROOT.war'
+* To run the application on Jetty, copy the `OBP-API-1.0.war` file to the `/var/lib/jetty9/webapps` directory and rename it as `ROOT.war`
 
 * You can now point your browser to `http://localhost:8080`
       
