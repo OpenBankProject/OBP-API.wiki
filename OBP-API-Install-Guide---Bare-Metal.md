@@ -88,6 +88,8 @@ Note that the packaging take a few minutes to finish.
       db.driver=org.postgresql.Driver
       db.url=jdbc:postgresql://localhost:5432/dbname?user=dbusername&password=thepassword
 
+* Make sure to replace `dbname`, `dbusername`, and `thepassword`
+
 * Comment out the following lines
 
       #db.driver=org.h2.Driver
