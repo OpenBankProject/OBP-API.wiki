@@ -31,7 +31,7 @@ Note that the packaging take a few minutes to finish.
 
 * When the packaging is completed, you will find the `OBP-API-1.0.war` file under the directory `OBP-API/target/`
 
-* (Optional) If you have to change settings on the configuration file after packaging the application, you can update the configuration in the packaged `WAR` file like so
+* (Optional) If you have to change settings on the configuration file after the application has been packaged, you can update the configuration in the packaged `WAR` file like so
 
   * First, make a directory structure as follows
       
@@ -106,6 +106,48 @@ Note that the packaging take a few minutes to finish.
 * To run the application on Jetty, copy the `OBP-API-1.0.war` file to the `/var/lib/jetty9/webapps` directory and rename it as `ROOT.war`
 
 * You can now point your browser to `http://localhost:8080`
+
+# Run OBP API in mapped mode using local database (using Docker Containers)
+
+## Assumption
+
+* This assumes that Docker Community Edition or Docker Enterprise Edition is installed on the server
+
+## Run PostgresSQL and OBP API in Docker Containers
+
+* Edit the API configuration file `default.props` so that the API uses the PostgreSQL container. Update the following line in the file
+
+      db.url=jdbc:postgresql://obp-postgres:5432/obp-api-db?user=obp-api-db-user&password=thepassword
+
+* Replace `obp-postgres`, `obp-api-db`, `obp-api-db-user`, and `thepassword` as required (but make sure that they are the same as the respective values of the environment variables for the PostgreSQL container below)
+
+* Update the `default.props` file inside the package using the `jar` command
+
+      jar uf /path/to/package/OBP-API-1.0.war WEB-INF/classes/props/default.props
+
+* Run PostgreSQL using the `postgres:9.5` Docker image from dockerhub
+
+      docker run -d \
+      --name obp-postgres \
+      -v /path/to/data/directory/dbdata:/var/lib/postgresql/data \
+      -e POSTGRES_USER=obp-api-db-user \
+      -e POSTGRES_PASSWORD=thepassword \
+      -e POSTGRES_DB=obp-api-db \
+      postgres:9.5
+
+* Run the OBP API package inside the Jetty 9 Docker container (whose official image can be found on Docker Hub https://hub.docker.com/_/jetty/). You may want to change the container name or port forwarding as per your requirements.
+
+      docker run -d \
+      --name obp-api \
+      --link obp-postgres:obp-postgres \
+      -v /path/to/obp/OBP-API/target/OBP-API-1.0.war:/var/lib/jetty/webapps/ROOT.war \
+      -p 8080:8080 \
+      jetty9
+
+* You can now point your browser to `http://localhost:8080`
+
+
+
 
 
 
