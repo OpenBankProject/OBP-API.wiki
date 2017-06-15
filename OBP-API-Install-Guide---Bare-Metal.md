@@ -145,3 +145,101 @@ Note that the packaging take a few minutes to finish.
       jetty9
 
 * You can now point your browser to `http://localhost:8080`
+
+# Run OBP API in mapped mode and OBP storage connected to PostgreSQL (Oracle) database
+
+## Intro
+
+* Akka is a toolkit and runtime for building highly concurrent, distributed, and resilient message-driven applications on the JVM. See http://akka.io
+* To use Akka, you want to have two different machines:
+  * One considered `remote` which stores the data
+  * One considered `local` which is the public facing side of the API, where your users will connect
+
+* Both run current versions of the Open Bank Project API, but configured and run differently.
+
+## Remote models
+
+* Not all models have been ported yet to be retrieved via Akka. See `modelsRemotedata` in `src/main/scala/bootstrap/liftweb/Boot.scala` to get a current list.
+
+## Remote side
+
+* Configure `src/main/resources/default.props`: 
+
+```ini
+# Remote end gets data 'locally'
+remotedata.enable=false
+# Your remote's external IP address
+remotedata.hostname=10.0.0.19  
+# Arbitrary port of your choosing
+remotedata.port=5448
+
+# Optionally configure postgres, otherwise file-based H2 will be used 
+remotedata.db.driver=org.postgresql.Driver
+remotedata.db.url=jdbc:postgresql://localhost:5432/dbname?user=user&password=password
+```
+
+## Run
+
+### manual
+
+```bash
+#!/bin/sh
+
+cd ${HOME}/OBP-API/ && /usr/bin/nohup /usr/bin/mvn compile exec:java -Dexec.mainClass="code.remotedata.RemotedataActors" -Dexec.args="standalone" > ${HOME}/akka_remote_api.log &
+```
+
+### systemd
+
+* You can run with above using this unit: `obp-remotedata.service`
+
+```
+[Unit]
+Description=Open Bank Project Remotedata Standalone
+
+[Service]
+Type=simple
+User=deploy
+Group=deploy
+SyslogIdentifier=obp-remotedata
+Restart=on-failure
+WorkingDirectory=/home/deploy/OBP-API
+ExecStart=/usr/bin/mvn compile exec:java -Dexec.mainClass=code.remotedata.RemotedataActors -Dexec.args=standalone
+
+[Install]
+WantedBy=multi-user.target
+```
+
+## Local OBP API side
+
+* Configure `src/main/resources/default.props`:
+
+```ini
+# Local end gets data remotely
+remotedata.enable=true
+# Your remote's public IP address
+remotedata.hostname=xx.xx.xx.xx # Replace with external IP address of the host
+# Arbitrary port of your choosing, has to match remote above
+remotedata.port=5448
+# Timeout for connection attempts
+remotedata.timeout = 1
+```
+
+## Run
+
+```bash
+#!/bin/sh
+
+cd ${HOME}/OBP-API/ && /usr/bin/nohup /usr/bin/mvn jetty:run -Djetty.port=8080 -DskipTests  > ${HOME}/akka_local_api.log &
+```
+
+* Optionally, like the steps in the previous sections, copy the edited props file to the `props` directory
+
+      cp default.props WEB-INF/classes/props/
+
+* Update the `default.props` file inside the package using the `jar` command
+
+      jar uf /path/to/package/OBP-API-1.0.war WEB-INF/classes/props/default.props
+
+* To run the application on Jetty, copy the `OBP-API-1.0.war` file to the `/var/lib/jetty9/webapps` directory and rename it as `ROOT.war`
+
+
