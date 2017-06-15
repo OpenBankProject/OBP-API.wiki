@@ -169,7 +169,7 @@ Note that the packaging take a few minutes to finish.
 # Remote end gets data 'locally'
 remotedata.enable=false
 # Your remote's external IP address
-remotedata.hostname=10.0.0.19  
+remotedata.hostname=xx.xx.xx.xx # Replace with external IP address of the host  
 # Arbitrary port of your choosing
 remotedata.port=5448
 
@@ -217,7 +217,7 @@ WantedBy=multi-user.target
 # Local end gets data remotely
 remotedata.enable=true
 # Your remote's public IP address
-remotedata.hostname=xx.xx.xx.xx # Replace with external IP address of the host
+remotedata.hostname=xx.xx.xx.xx # Replace with external IP address of the remote host
 # Arbitrary port of your choosing, has to match remote above
 remotedata.port=5448
 # Timeout for connection attempts
