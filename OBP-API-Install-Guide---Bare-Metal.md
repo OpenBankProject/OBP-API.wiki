@@ -273,7 +273,7 @@ cd ${HOME}/OBP-API/ && /usr/bin/nohup /usr/bin/mvn jetty:run -Djetty.port=8080 -
       kafka.request_topic=Request
       kafka.response_topic=Response
 
-## Copy configuration file to OBP API package
+## Copy configuration file to OBP API package and run the API
 
 * Copy the edited props file to the `props` directory
 
