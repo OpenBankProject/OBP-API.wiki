@@ -241,3 +241,34 @@ cd ${HOME}/OBP-API/ && /usr/bin/nohup /usr/bin/mvn jetty:run -Djetty.port=8080 -
       jar uf /path/to/package/OBP-API-1.0.war WEB-INF/classes/props/default.props
 
 * To run the application on Jetty, copy the `OBP-API-1.0.war` file to the `/var/lib/jetty9/webapps` directory and rename it as `ROOT.war`
+
+# Run OBP API in Production mode connected to Kafka and Adapter
+
+## Assumptions
+
+* In this section we assume Debian Jessie server for hosting the OBP API, PostgreSQL host, Zookeeper cluster and Kafka cluster in place
+
+## Create Kafka Topics
+
+* Create two topics named `Request` and `Response` on the Kafka cluster (this assumes a 3-host cluster, please adjust as necessary)
+
+      bin/kafka-topics.sh --create --zookeeper host1:2181,host2:2181,host3:2181 \ 
+      --replication-factor 3 --partitions 3 --topic Request
+
+      bin/kafka-topics.sh --create --zookeeper host1:2181,host2:2181,host3:2181 \
+      --replication-factor 3 --partitions 3 --topic Response
+
+## Update configurations
+
+* Rename the `default.props` file as `production.default.props`
+
+* Change the `connector` and include settings for Kafka and Zookeeper clusters
+
+      connector=kafka_JVMcompatible
+
+      # Address to be used by consumer
+      kafka.zookeeper_host=localhost:2181
+      # Address to be used by producer
+      kafka.host=localhost:9092
+      kafka.request_topic=Request
+      kafka.response_topic=Response
