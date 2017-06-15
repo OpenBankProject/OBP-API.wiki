@@ -49,7 +49,7 @@ Note that the packaging take a few minutes to finish.
 
 * You can now point your browser to `http://localhost:8080`
       
-# Run OBP API in mapped mode using built in H2 database (Using Docker containers)
+# Run OBP API in mapped mode using built in H2 database (using Docker containers)
 
 ## Assumption
 
