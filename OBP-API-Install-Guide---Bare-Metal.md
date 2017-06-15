@@ -1,6 +1,6 @@
 # OBP API Install Guide - Bare Metal
 ## Assumption
-* Instructions assume Debian Jessie server
+* Instructions assume Debian Jessie server (but should work on other GNU/Linux distributions as well)
 
 # Run OBP API in mapped mode using built in H2 database
 * Install git, maven, java 8, Jetty 9
@@ -34,16 +34,16 @@ Note that the packaging take a few minutes to finish.
 * (Optional) If you have to change settings on the configuration file after packaging the application, you can update the configuration in the packaged `WAR` file like so
 
   * First, make a directory structure as follows
-
-      mkdir -p WEB-INF/classes/props/
-
+      
+        mkdir -p WEB-INF/classes/props/
+  
   * Copy the edited props file to the `props` directory
 
-      cp default.props WEB-INF/classes/props/
+        cp default.props WEB-INF/classes/props/
 
   * Update the `default.props` file inside the package using the `jar` command
 
-      jar uf /path/to/package/OBP-API-1.0.war WEB-INF/classes/props/default.props
+        jar uf /path/to/package/OBP-API-1.0.war WEB-INF/classes/props/default.props
 
 * To run the application on Jetty, copy the `OBP-API-1.0.war` file to the `/var/lib/jetty9/webapps` directory and rename it as `ROOT.war`
 
@@ -66,3 +66,47 @@ Note that the packaging take a few minutes to finish.
       -v /path/to/package/OBP-API-1.0.war:/var/lib/jetty/webapps/ROOT.war \ 
       -p 8080:8080 \
       jetty
+
+* You can now point your browser to `http://localhost:8080`
+
+# Run OBP API in mapped mode using local database
+## Assumptions
+* Instructions in this section assume that you have a PostgreSQL (or Oracle) database setup on the local server
+* Following instructions about database creation are for PostgreSQL only. Please use the equivalent commands if you have an Oracle DB
+
+## Run OBP API with local database
+* Create a database on PostgreSQL
+
+      root@sandbox ~ # sudo -i -u postgres
+      postgres@sandbox:~$ psql
+      postgres=# CREATE DATABASE <dbname>;
+      postgres=# CREATE USER <username> WITH PASSWORD 'xxx';
+      postgres=# GRANT ALL PRIVILEGES ON DATABASE <dbname> to <username>;
+
+* Edit the API configuration file `default.props` so that the API uses the local database. Uncomment the following lines in the file
+
+      db.driver=org.postgresql.Driver
+      db.url=jdbc:postgresql://localhost:5432/dbname?user=dbusername&password=thepassword
+
+* Comment out the following lines
+
+      #db.driver=org.h2.Driver
+      #db.url=jdbc:h2:./lift_proto.db;DB_CLOSE_ON_EXIT=FALSE
+
+* Copy the edited props file to the `props` directory
+
+      cp default.props WEB-INF/classes/props/
+
+* Update the `default.props` file inside the package using the `jar` command
+
+      jar uf /path/to/package/OBP-API-1.0.war WEB-INF/classes/props/default.props
+
+* To run the application on Jetty, copy the `OBP-API-1.0.war` file to the `/var/lib/jetty9/webapps` directory and rename it as `ROOT.war`
+
+* You can now point your browser to `http://localhost:8080`
+
+
+
+
+
+
