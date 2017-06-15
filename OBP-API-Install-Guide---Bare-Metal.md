@@ -267,8 +267,22 @@ cd ${HOME}/OBP-API/ && /usr/bin/nohup /usr/bin/mvn jetty:run -Djetty.port=8080 -
       connector=kafka_JVMcompatible
 
       # Address to be used by consumer
-      kafka.zookeeper_host=localhost:2181
+      kafka.zookeeper_host=zookeeper_cluster:2181 # Replace zookeeper_cluster as necessary
       # Address to be used by producer
-      kafka.host=localhost:9092
+      kafka.host=kafka_cluster:9092 # Replace kafka_cluster as necessary
       kafka.request_topic=Request
       kafka.response_topic=Response
+
+## Copy configuration file to OBP API package
+
+* Copy the edited props file to the `props` directory
+
+      cp production.default.props WEB-INF/classes/props/
+
+* Update the `default.props` file inside the package using the `jar` command
+
+      jar uf /path/to/package/OBP-API-1.0.war WEB-INF/classes/props/production.default.props
+
+* To run the application on Jetty, copy the `OBP-API-1.0.war` file to the `/var/lib/jetty9/webapps` directory and rename it as `ROOT.war`
+
+* You can now point your browser to `http://localhost:8080`
