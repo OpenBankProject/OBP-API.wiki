@@ -1,6 +1,6 @@
 # OBP API Install Guide - Bare Metal
 ## Assumption
-* Instructions assume Debian Jessie server (but should work on other GNU/Linux distributions as well)
+* Instructions assume Debian Jessie server (but should work on other GNU/Linux distributions or UNIX as well)
 
 # Run OBP API in mapped mode using built in H2 database
 * Install git, maven, java 8, Jetty 9
