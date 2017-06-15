@@ -1,4 +1,3 @@
-# OBP API Install Guide - Bare Metal
 ## Assumption
 * Instructions assume Debian Jessie server (but should work on other GNU/Linux distributions or UNIX as well)
 
