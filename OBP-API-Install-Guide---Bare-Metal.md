@@ -157,11 +157,11 @@ Note that the packaging take a few minutes to finish.
 
 * Both run current versions of the Open Bank Project API, but configured and run differently.
 
-## Remote models
+## Remote Models
 
 * Not all models have been ported yet to be retrieved via Akka. See `modelsRemotedata` in `src/main/scala/bootstrap/liftweb/Boot.scala` to get a current list.
 
-## Remote side
+## Remote Side
 
 * Configure `src/main/resources/default.props`: 
 
@@ -180,7 +180,7 @@ remotedata.db.url=jdbc:postgresql://localhost:5432/dbname?user=user&password=pas
 
 ## Run
 
-### manual
+### Manual
 
 ```bash
 #!/bin/sh
@@ -209,7 +209,7 @@ ExecStart=/usr/bin/mvn compile exec:java -Dexec.mainClass=code.remotedata.Remote
 WantedBy=multi-user.target
 ```
 
-## Local OBP API side
+## Local OBP API Side
 
 * Configure `src/main/resources/default.props`:
 
@@ -241,5 +241,3 @@ cd ${HOME}/OBP-API/ && /usr/bin/nohup /usr/bin/mvn jetty:run -Djetty.port=8080 -
       jar uf /path/to/package/OBP-API-1.0.war WEB-INF/classes/props/default.props
 
 * To run the application on Jetty, copy the `OBP-API-1.0.war` file to the `/var/lib/jetty9/webapps` directory and rename it as `ROOT.war`
-
-
