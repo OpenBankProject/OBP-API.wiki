@@ -2,7 +2,7 @@
 ## Assumption
 * Instructions assume Debian Jessie server
 
-## Run OBP API in mapped mode using built in H2 database
+# Run OBP API in mapped mode using built in H2 database
 * Install git, maven, java 8, Jetty 9
 * Clone the OBP-API source code from the repositoty
       
@@ -31,8 +31,38 @@ Note that the packaging take a few minutes to finish.
 
 * When the packaging is completed, you will find the `OBP-API-1.0.war` file under the directory `OBP-API/target/`
 
+* (Optional) If you have to change settings on the configuration file after packaging the application, you can update the configuration in the packaged `WAR` file like so
+
+  * First, make a directory structure as follows
+
+      mkdir -p WEB-INF/classes/props/
+
+  * Copy the edited props file to the `props` directory
+
+      cp default.props WEB-INF/classes/props/
+
+  * Update the `default.props` file inside the package using the `jar` command
+
+      jar uf /path/to/package/OBP-API-1.0.war WEB-INF/classes/props/default.props
+
 * To run the application on Jetty, copy the `OBP-API-1.0.war` file to the `/var/lib/jetty9/webapps` directory and rename it as `ROOT.war`
 
 * You can now point your browser to `http://localhost:8080`
       
-## 
+# Run OBP API in mapped mode using built in H2 database (Using Docker containers)
+
+## Assumption
+
+* This assumes that Docker Community Edition or Docker Enterprise Edition is installed on the server
+
+## Run OBP API in Docker Container
+
+* Using the steps from above, make the packaged OBP API software ready
+
+* Run the OBP API package inside the Jetty 9 Docker container (whose official image can be found on Docker Hub https://hub.docker.com/_/jetty/). You may want to change the container name or port forwarding as per your requirements.
+
+      docker run -d \
+      --name obp-api \
+      -v /path/to/package/OBP-API-1.0.war:/var/lib/jetty/webapps/ROOT.war \ 
+      -p 8080:8080 \
+      jetty
