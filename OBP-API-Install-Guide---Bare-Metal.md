@@ -125,7 +125,7 @@ Note that the packaging take a few minutes to finish.
 
       jar uf /path/to/package/OBP-API-1.0.war WEB-INF/classes/props/default.props
 
-* Run PostgreSQL using the `postgres:9.5` Docker image from dockerhub
+* Run PostgreSQL using the `postgres:9.5` official Docker image from Docker Hub. Use a local directory and map it to the `/var/lib/postgresql/data` of the container to persist the data.
 
       docker run -d \
       --name obp-postgres \
@@ -145,12 +145,3 @@ Note that the packaging take a few minutes to finish.
       jetty9
 
 * You can now point your browser to `http://localhost:8080`
-
-
-
-
-
-
-
-
-
