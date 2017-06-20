@@ -3,7 +3,7 @@
 
 # 1. Run OBP API in mapped mode using built in H2 database
 * Install git, maven, java 8, Jetty 9
-## Option 1 (If you don't have the packaged OBP war file already)
+## Option 1 (Build packaged OBP war file from source)
 
 * Clone the OBP-API source code from the repositoty
       
@@ -36,7 +36,7 @@ Note that the packaging take a few minutes to finish.
 
 * You can now point your browser to `http://localhost:8080`
 
-## Option 2 (If you already have the packaged OBP war file)
+## Option 2 (Update configuration file to already packaged OBP war file)
 
 * If you have to change settings on the configuration file after the application has been packaged, you can update the configuration in the packaged `WAR` file like so
 
