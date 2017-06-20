@@ -247,6 +247,43 @@ cd ${HOME}/OBP-API/ && /usr/bin/nohup /usr/bin/mvn jetty:run -Djetty.port=8080 -
 
 * In this section we assume Debian Jessie server for hosting the OBP API, PostgreSQL host, Zookeeper cluster and Kafka cluster in place
 
+## Zookeeper/Kafka Cluster Setup
+
+* Kafka binary can be downloaded from https://kafka.apache.org/downloads
+
+* The Zookeeper/Kafka cluster is deployed on 3 nodes. The following configurations need to be done on each of the three nodes
+
+* Zookeeper configuration
+  * Inside the Kafka directory, edit the file conf/zookeeper.properties and include these lines
+```
+dataDir=/home/user/zookeeper
+server.1=host1:2888:3888 # The name of the servers shall be changed as appropriate
+server.2=host2:2888:3888
+server.3=host3:2888:3888
+initLimit=5
+syncLimit=2
+```
+* Create a `myid` file under dataDir which is /home/user/zookeeper in this example
+```
+echo “1” > /home/user/zookeeper/myid       #Insert unique id’s on each of the machines 
+```
+* Start the zookpeer daemons on each of the 3 machines
+```
+bin/zookeeper-server-start.sh config/zookeeper.properties &
+```
+* Kafka Configuration
+
+Inside the Kafka directory, edit the file conf/server.properties and include these lines
+```
+broker.id=1 # The broker.id should be unique for each host
+num.partitions=4
+zookeeper.connect=host1:2181,host2:2181,host3:2181
+```
+* Start the kafka broker daemons on all the machines
+```
+bin/kafka-server-start.sh config/server.properties &
+```
+
 ## Create Kafka Topics
 
 * Create two topics named `Request` and `Response` on the Kafka cluster (this assumes a 3-host cluster, please adjust as necessary)
