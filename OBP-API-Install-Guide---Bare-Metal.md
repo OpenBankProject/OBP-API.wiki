@@ -50,6 +50,8 @@ Note that the packaging take a few minutes to finish.
       
 # Run OBP API in mapped mode using built in H2 database (using Docker containers)
 
+* Please note that this is an alternative setup using Docker containers
+
 ## Assumption
 
 * This assumes that Docker Community Edition or Docker Enterprise Edition is installed on the server
@@ -107,6 +109,8 @@ Note that the packaging take a few minutes to finish.
 * You can now point your browser to `http://localhost:8080`
 
 # Run OBP API in mapped mode using local database (using Docker Containers)
+
+* Please note that this is an alternative setup using Docker containers
 
 ## Assumption
 
