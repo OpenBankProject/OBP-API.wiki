@@ -1,7 +1,7 @@
 ## Assumption
 * Instructions assume Debian Jessie server (but should work on other GNU/Linux distributions or UNIX as well)
 
-# Run OBP API in mapped mode using built in H2 database
+# 1. Run OBP API in mapped mode using built in H2 database
 * Install git, maven, java 8, Jetty 9
 * Clone the OBP-API source code from the repositoty
       
@@ -68,7 +68,7 @@ Note that the packaging take a few minutes to finish.
 
 * You can now point your browser to `http://localhost:8080`
 
-# Run OBP API in mapped mode using local database
+# 2. Run OBP API in mapped mode using local database
 ## Assumptions
 * Instructions in this section assume that you have a PostgreSQL (or Oracle) database setup on the local server
 * Following instructions about database creation are for PostgreSQL only. Please use the equivalent commands if you have an Oracle DB
@@ -145,7 +145,7 @@ Note that the packaging take a few minutes to finish.
 
 * You can now point your browser to `http://localhost:8080`
 
-# Run OBP API in mapped mode and OBP storage connected to PostgreSQL (Oracle) database
+# 3. Run OBP API in mapped mode and OBP storage connected to PostgreSQL (Oracle) database
 
 ## Intro
 
@@ -241,7 +241,7 @@ cd ${HOME}/OBP-API/ && /usr/bin/nohup /usr/bin/mvn jetty:run -Djetty.port=8080 -
 
 * To run the application on Jetty, copy the `OBP-API-1.0.war` file to the `/var/lib/jetty9/webapps` directory and rename it as `ROOT.war`
 
-# Run OBP API in Production mode connected to Kafka and Adapter
+# 4. Run OBP API in Production mode connected to Kafka and Adapter
 
 ## Assumptions
 
