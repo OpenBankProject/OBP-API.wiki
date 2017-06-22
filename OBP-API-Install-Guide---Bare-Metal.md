@@ -40,7 +40,7 @@ Note that the packaging take a few minutes to finish.
 
 * If you have to change settings on the configuration file after the application has been packaged, you can update the configuration in the packaged `WAR` file like so
 
-  * First, make a directory structure as follows (this exact directory is required by the `jar` command, as only files already in the archive having the same pathname as a file being added will be overwritten)
+  * First, make a directory structure as follows (this exact directory structure is required by the `jar` command, as only files already in the archive having the same pathname as a file being added will be overwritten)
       
         mkdir -p WEB-INF/classes/props/
   
