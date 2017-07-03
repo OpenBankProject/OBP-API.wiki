@@ -1,6 +1,6 @@
 Open Bank Project APIs are marked as either STABLE, DRAFT, DEPRECIATED or BLEEDING-EDGE.
 
-You can see the current status of each version by inspecting the root endpoint e.g.
+You can see the current status of each version by inspecting the version_status attribute of the root endpoint e.g.
 [https://apisandbox.openbankproject.com/obp/v2.0.0/root](https://apisandbox.openbankproject.com/obp/v2.0.0)
 [https://apisandbox.openbankproject.com/obp/v2.2.0/root](https://apisandbox.openbankproject.com/obp/v2.2.0)
 [https://apisandbox.openbankproject.com/obp/v3.0.0/root](https://apisandbox.openbankproject.com/obp/v3.0.0)
