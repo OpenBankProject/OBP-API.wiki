@@ -7,7 +7,7 @@ You can see the current status of each version by inspecting the `version_status
 [https://apisandbox.openbankproject.com/obp/v2.2.0/root](https://apisandbox.openbankproject.com/obp/v2.2.0)
 [https://apisandbox.openbankproject.com/obp/v3.0.0/root](https://apisandbox.openbankproject.com/obp/v3.0.0)
 
-The latest version on develop branch should be considered BLEEDING-EDGE.
+The latest version on develop branch is likely to be BLEEDING-EDGE.
 
 We try to introduce a limited number of end-points per version so that each version can stabalise in a reasonable time.
 
