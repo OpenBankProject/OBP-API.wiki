@@ -4,7 +4,7 @@ This is a special page for the **Société Générale** OBP API K sandbox.
 
 #### TL;DR 
 
-Go here: [Société Générale OBP API Sandbox](https://socgen-k-api.openbankproject.com/)   
+Go here: [Société Générale OBP API Sandbox K](https://socgen-k-api.openbankproject.com/)   
 
 
 #### Status
