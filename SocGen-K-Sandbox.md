@@ -74,16 +74,16 @@ Please ask a member of the Open Bank Project team for more logins if you require
     https://socgen-k-api.openbankproject.com/obp/v2.1.0/
     404 Not Found
 
-    https://socgen-k-api.openbankproject.com/obp/v2.1.0/banks
+    https://socgen-k-api.openbankproject.com/obp/v3.0.0/banks
     200 OK
 
-    https://socgen-k-api.openbankproject.com/obp/v2.1.0/banks/
+    https://socgen-k-api.openbankproject.com/obp/v3.0.0/banks/
     200 OK {"error":"error"}
 
-    https://socgen-k-api.openbankproject.com/obp/v2.1.0/banks/sgxx-bank-x
+    https://socgen-k-api.openbankproject.com/obp/v3.0.0/banks/00100
     200 OK
 
-    https://socgen-k-api.openbankproject.com/obp/v2.1.0/banks/sgxx-bank-x/
+    https://socgen-k-api.openbankproject.com/obp/v3.0.0/banks/00100/
     404 Not Found
 
 
