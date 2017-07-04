@@ -52,7 +52,40 @@ During the OAuth login, the user of your app will be asked for a customer userna
 Here are some example logins to test your Direct Login or OAuth flow:
 
 ```
-Coming soon.
+Username      Password
+
+1000203891    11111111111111111
+Accounts X 2   Transactions
+
+1000203892    123456                     
+Accounts X 2   Transactions
+
+1000203893    123456                             
+Accounts X 1   Transactions
+
+1000203894    123456                               
+Accounts X 1   Transactions
+
+1000203919    111111111111111111
+Accounts X 3   
+Only account 02010616997 has 6 transactions
+
+1000203918    111111111111111111
+Accounts X 4  
+Only account 02010616996 has transactions (Note one very high transaction value)
+
+
+1000203907    111111111111111111
+Accounts X 4  
+Only account 02010616976 has 5 transactions
+
+1000203908    111111111111111111
+Accounts X 2  
+Only account 02010616978 has 5 transactions
+
+1000203906    111111111111111111           
+Accounts X 6   Only 1st account has 5 transaction and
+5th account has 1 transaction
 
 ```
 
