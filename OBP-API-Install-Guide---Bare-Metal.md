@@ -263,33 +263,45 @@ cd ${HOME}/OBP-API/ && /usr/bin/nohup /usr/bin/mvn jetty:run -Djetty.port=8080 -
 
 * Kafka binary can be downloaded from https://kafka.apache.org/downloads
 
-* The Zookeeper/Kafka cluster is deployed on 3 nodes. The following configurations need to be done on each of the three nodes
+* The Zookeeper/Kafka cluster contains at least 3 nodes each (the number of nodes needs to be odd). 
 
-* Zookeeper configuration
+### Zookeeper cluster configuration
+
+  * In production, you should run ZooKeeper in replicated mode. A replicated group of servers in the same application is called a quorum, and in replicated mode, all servers in the quorum have copies of the same configuration file.
+
+  * The following configurations need to be done on each of the Zookeeper nodes.
+
+  * Create directory ```/var/zookeeper```
+
   * Inside the Kafka directory, edit the file conf/zookeeper.properties and include these lines
 ```
-dataDir=/home/user/zookeeper
+dataDir=/var/zookeeper
 server.1=host1:2888:3888 # The name of the servers shall be changed as appropriate
 server.2=host2:2888:3888
 server.3=host3:2888:3888
+tickTime=2000
+clientPort=2181
 initLimit=5
 syncLimit=2
 ```
-* Create a `myid` file under dataDir which is /home/user/zookeeper in this example
+* Create a `myid` file under dataDir which is ```/var/zookeeper``` in this example
 ```
-echo “1” > /home/user/zookeeper/myid       #Insert unique id’s on each of the machines 
+echo “1” > /var/zookeeper/myid       #Insert unique id’s on each of the machines 
 ```
-* Start the zookpeer daemons on each of the 3 machines
+* Start the zookeeper daemons on each of the 3 machines
 ```
 bin/zookeeper-server-start.sh config/zookeeper.properties &
 ```
-* Kafka Configuration
 
-Inside the Kafka directory, edit the file conf/server.properties and include these lines
+### Kafka Cluster Configuration
+
+The following configurations need to be done on each of the three nodes.
+
+Inside the Kafka directory, edit the file ```conf/server.properties``` and include these lines
 ```
 broker.id=1 # The broker.id should be unique for each host
-num.partitions=4
-zookeeper.connect=host1:2181,host2:2181,host3:2181
+num.partitions=10
+zookeeper.connect=host1:2181,host2:2181,host3:2181 # Replace the hostnames as applicable
 ```
 * Start the kafka broker daemons on all the machines
 ```
@@ -301,10 +313,10 @@ bin/kafka-server-start.sh config/server.properties &
 * Create two topics named `Request` and `Response` on the Kafka cluster (this assumes a 3-host cluster, please adjust as necessary)
 
       bin/kafka-topics.sh --create --zookeeper host1:2181,host2:2181,host3:2181 \ 
-      --replication-factor 3 --partitions 3 --topic Request
+      --replication-factor 3 --partitions 10 --topic Request
 
       bin/kafka-topics.sh --create --zookeeper host1:2181,host2:2181,host3:2181 \
-      --replication-factor 3 --partitions 3 --topic Response
+      --replication-factor 3 --partitions 10 --topic Response
 
 ## Update configurations
 
