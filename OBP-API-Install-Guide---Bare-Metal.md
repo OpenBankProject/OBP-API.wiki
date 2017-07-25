@@ -261,9 +261,9 @@ cd ${HOME}/OBP-API/ && /usr/bin/nohup /usr/bin/mvn jetty:run -Djetty.port=8080 -
 
 ## Zookeeper/Kafka Cluster Setup
 
-* Kafka binary can be downloaded from https://kafka.apache.org/downloads
+* The Zookeeper/Kafka cluster contains at least 3 nodes each (the number of nodes needs to be odd).
 
-* The Zookeeper/Kafka cluster contains at least 3 nodes each (the number of nodes needs to be odd). 
+* Kafka binary can be downloaded from https://kafka.apache.org/downloads. Version `kafka_2.12-0.10.2.1.tgz` can be used. Extract the compressed file and copy the extracted directory to all nodes.
 
 ### Zookeeper cluster configuration
 
@@ -293,7 +293,7 @@ echo “1” > /var/zookeeper/myid       #Insert unique id’s on each of the ma
 bin/zookeeper-server-start.sh config/zookeeper.properties &
 ```
 
-### Kafka Cluster Configuration
+### Kafka cluster configuration
 
 The following configurations need to be done on each of the three nodes.
 
