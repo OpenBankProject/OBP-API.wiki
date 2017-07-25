@@ -292,6 +292,7 @@ echo “1” > /var/zookeeper/myid       #Insert unique id’s on each of the ma
 ```
 bin/zookeeper-server-start.sh config/zookeeper.properties &
 ```
+* You may consider to automate starting/stopping the Zookeeper service using systemd
 
 ### Kafka cluster configuration
 
@@ -307,6 +308,8 @@ zookeeper.connect=host1:2181,host2:2181,host3:2181 # Replace the hostnames as ap
 ```
 bin/kafka-server-start.sh config/server.properties &
 ```
+
+* You may consider to automate starting/stopping the Kafka service using systemd
 
 ## Create Kafka Topics
 
@@ -324,14 +327,11 @@ bin/kafka-server-start.sh config/server.properties &
 
 * Change the `connector` and include settings for Kafka and Zookeeper clusters
 
-      connector=kafka_JVMcompatible
+      connector=kafka_vJun2017
 
-      # Address to be used by consumer
-      kafka.zookeeper_host=zookeeper_cluster:2181 # Replace zookeeper_cluster as necessary
-      # Address to be used by producer
-      kafka.host=kafka_cluster:9092 # Replace kafka_cluster as necessary
       kafka.request_topic=Request
       kafka.response_topic=Response
+      kafka.bootstrap_hosts=kafka_host_1_IP:9092,kafka_host_2_IP:9092,kafka_host_3_IP:9092 # Replace the IP addresses of the Kafka nodes
 
 ## Copy configuration file to OBP API package and run the API
 
