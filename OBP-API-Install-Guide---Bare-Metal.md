@@ -348,16 +348,11 @@ bin/kafka-server-start.sh config/server.properties &
 * You can now point your browser to `http://localhost:8080`
 
 ## Running the Adapter
-* Clone the `OBP-Adapter_Leumi` repository from https://github.com/OpenBankProject/OBP-Adapter_Leumi
-```
-git clone https://github.com/OpenBankProject/OBP-Adapter_Leumi.git
-```
-* Change to the `OBP-Adapter_Leumi` directory and edit the file `src/main/resources/application.conf`
-* Build the project with `sbt`
+* Get the OBP-Adapter_xxx.jar from OBP-API team. 
 ```
 sbt one-jar
 ```
 * Run the project's `jar` file with `java`
 ```
-java -jar target/scala-2.12/obp-scala-south_2.12-1.0-one-jar.jar
+java -jar OBP-Adapter_xxx.jar
 ```
