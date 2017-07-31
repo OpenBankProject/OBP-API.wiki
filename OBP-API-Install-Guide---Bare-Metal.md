@@ -349,8 +349,7 @@ bin/kafka-server-start.sh config/server.properties &
 
 ## Running the Adapter
 * Get the OBP-Adapter_xxx.jar from OBP-API team. 
-```
-sbt one-jar
+
 ```
 * Run the project's `jar` file with `java`
 ```
