@@ -352,7 +352,7 @@ bin/kafka-server-start.sh config/server.properties &
 
 * Get the application.conf and update_jar.sh from OBP-API team. 
 
-* modify the following field in application.conf file
+* modify the Kafka bootstrap.servers in application.conf file
 ```
 bootstrap {
   servers = "localhost:9092"
