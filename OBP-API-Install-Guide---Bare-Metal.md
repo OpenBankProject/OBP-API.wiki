@@ -350,6 +350,14 @@ bin/kafka-server-start.sh config/server.properties &
 ## Running the Adapter
 * Get the OBP-Adapter_xxx.jar from OBP-API team. 
 
+* Get the application.conf and update_jar.sh from OBP-API team. 
+
+* modify the following field in application.conf file
+```
+bootstrap {
+  servers = "localhost:9092"
+}
+```
 * Run the project's `jar` file with `java`
 
 ```
