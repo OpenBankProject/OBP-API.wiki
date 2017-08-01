@@ -352,7 +352,7 @@ bin/kafka-server-start.sh config/server.properties &
 
 * Get the `application.conf` and `update_jar.sh` from OBP-API team. 
 
-* Modify the Kafka bootstrap.servers in application.conf file (please replace the IP addresses with those of the nodes in the Kafka cluster)
+* Modify the Kafka bootstrap.servers in `application.conf` file (please replace the IP addresses with those of the nodes in the Kafka cluster)
 ```
 bootstrap {
   servers = "10.1.2.171:9092,10.1.2.95:9092,10.1.2.180:9092"
