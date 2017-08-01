@@ -2,7 +2,7 @@
 
 Shows a high level overview of the OBP API:
 
-![Open Bank Project Architecture](https://cloud.githubusercontent.com/assets/485218/20831452/6fdbeccc-b8c8-11e6-9098-274e1fbec352.png)
+![Open Bank Project Architecture](https://user-images.githubusercontent.com/485218/28830095-144d2cfa-76d6-11e7-8aa5-dfb637763876.png)
 
 
 ### Possible Deployment Scenario
