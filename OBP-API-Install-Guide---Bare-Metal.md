@@ -348,9 +348,9 @@ bin/kafka-server-start.sh config/server.properties &
 * You can now point your browser to `http://localhost:8080`
 
 ## Running the Adapter
-* Get the OBP-Adapter_xxx.jar from OBP-API team. 
+* Get the `OBP-Adapter_xxx.jar` from OBP-API team. 
 
-* Get the application.conf and update_jar.sh from OBP-API team. 
+* Get the `application.conf` and `update_jar.sh` from OBP-API team. 
 
 * Modify the Kafka bootstrap.servers in application.conf file (please replace the IP addresses with those of the nodes in the Kafka cluster)
 ```
