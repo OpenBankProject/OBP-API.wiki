@@ -355,7 +355,7 @@ bin/kafka-server-start.sh config/server.properties &
 * modify the Kafka bootstrap.servers in application.conf file
 ```
 bootstrap {
-  servers = "localhost:9092"
+  servers = "10.1.2.171:9092,10.1.2.95:9092,10.1.2.180:9092"
 }
 ```
 * Run the project's `jar` file with `java`
