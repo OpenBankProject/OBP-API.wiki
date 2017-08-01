@@ -358,6 +358,13 @@ bootstrap {
   servers = "10.1.2.171:9092,10.1.2.95:9092,10.1.2.180:9092"
 }
 ```
+
+* Save the file as `application.conf.new`
+
+* Run the `update_jar.sh` script to update this cofniguration file in the jar
+```
+./update_jar.sh
+```
 * Run the project's `jar` file with `java`
 
 ```
