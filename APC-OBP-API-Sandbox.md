@@ -51,23 +51,7 @@ During the OAuth login, the user of your app will be asked for a customer userna
 
 Here are some example logins to test your Direct Login or OAuth flow:
 
-        [{
-          "user_name":"Robert.Uk.01",
-          "password":"X!0cffd98f",
-          "email":"robert.uk.01@x.y"
-        },{
-          "user_name":"Susan.Uk.01",
-          "password":"X!311ce9dc",
-          "email":"susan.uk.01@x.y"
-        },{
-          "user_name":"Anil.Uk.01",
-          "password":"X!c0f7cdf7",
-          "email":"anil.uk.01@x.y"
-        },{
-          "user_name":"Ellie.Uk.01",
-          "password":"X!898c444f",
-          "email":"ellie.uk.01@x.y"
-        },{
+                [{
           "user_name":"Robert.Anz.01",
           "password":"X!f98b6237",
           "email":"robert.anz.01@x.y"
