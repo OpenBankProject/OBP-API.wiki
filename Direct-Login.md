@@ -23,14 +23,14 @@ Headers:
 	Content-Type:  application/json  
 
 
-    Authorization: DirectLogin username="jane@example.com",
+    Authorization: DirectLogin username="janeburel",
                     password="the-password-of-jane",
                     consumer_key="your-consumer-key-from-step-one"
 
 Here is it all together:
 
 	POST /my/logins/direct HTTP/1.1
-	Authorization: DirectLogin username="abdul@example.com",   password="686876",  consumer_key="GET-YOUR-OWN-API-KEY-FROM-THE-OBP"
+	Authorization: DirectLogin username="janeburel",   password="686876",  consumer_key="GET-YOUR-OWN-API-KEY-FROM-THE-OBP"
 	Content-Type: application/json
 	Cookie: JSESSIONID=7h1ssu6d7j151u08p37a6tsx1
 	Host: 127.0.0.1:8080
