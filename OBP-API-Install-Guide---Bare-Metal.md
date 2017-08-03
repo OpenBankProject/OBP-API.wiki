@@ -339,7 +339,7 @@ bin/kafka-server-start.sh config/server.properties &
 
       cp production.default.props WEB-INF/classes/props/
 
-* Update the `default.props` file inside the package using the `jar` command
+* Update the `production.default.props` file inside the package using the `jar` command
 
       jar uf /path/to/package/OBP-API-1.0.war WEB-INF/classes/props/production.default.props
 
