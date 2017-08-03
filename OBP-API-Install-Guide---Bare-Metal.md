@@ -294,6 +294,27 @@ bin/zookeeper-server-start.sh config/zookeeper.properties &
 ```
 * You may consider to automate starting/stopping the Zookeeper service using systemd
 
+* Sample systemd configuration for zookeeper /etc/systemd/system/zookeeper.service 
+```
+[Unit]
+Description=Zookeeper
+After=network.target
+
+[Service]
+User=deploy
+Group=deploy
+Type=simple
+SyslogIdentifier=zookeeper
+Restart=on-failure
+ExecStart=/home/deploy/kafka/bin/zookeeper-server-start.sh /home/deploy/kafka/config/zookeeper.properties
+
+[Install]
+WantedBy=multi-user.target
+```
+* Reload systemd `systemctl daemon-reload`
+
+* To start zookeeper with systemd `systemctl start kafka-zookeeper.service`
+
 ### Kafka cluster configuration
 
 The following configurations need to be done on each of the three nodes.
@@ -301,8 +322,10 @@ The following configurations need to be done on each of the three nodes.
 Inside the Kafka directory, edit the file ```conf/server.properties``` and include these lines
 ```
 broker.id=1 # The broker.id should be unique for each host
+listeners=PLAINTEXT://host_ip:9092
+advertised.listeners=PLAINTEXT://host_ip:9092
 num.partitions=10
-zookeeper.connect=host1:2181,host2:2181,host3:2181 # Replace the hostnames as applicable
+zookeeper.connect=host1_ip:2181,host2_ip:2181,host3_ip:2181 # Replace the hostnames as applicable
 ```
 * Start the kafka broker daemons on all the machines
 ```
@@ -310,6 +333,32 @@ bin/kafka-server-start.sh config/server.properties &
 ```
 
 * You may consider to automate starting/stopping the Kafka service using systemd
+
+* Example systemd configuration for kafka `/etc/systemd/system/kafka.service`
+```
+[Unit]
+Description=Apache Kafka server (broker)
+Documentation=http://kafka.apache.org/documentation.html
+Requires=network.target remote-fs.target
+After=network.target remote-fs.target
+
+[Service]
+Type=simple
+PIDFile=/var/run/kafka.pid
+User=kafka
+Group=kafka
+ExecStart=/opt/kafka/bin/kafka-server-start.sh /opt/kafka/config/server.properties
+ExecStop=/opt/kafka/bin/kafka-server-stop.sh
+Restart=on-failure
+SyslogIdentifier=kafka
+
+[Install]
+WantedBy=multi-user.target
+```
+
+* Reload systemd `systemctl daemon-reload`
+
+* To start kakfka with systemd `systemctl start kafka.service`
 
 ## Create Kafka Topics
 
