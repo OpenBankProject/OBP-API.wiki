@@ -301,12 +301,12 @@ Description=Zookeeper
 After=network.target
 
 [Service]
-User=deploy
-Group=deploy
+User=kafka
+Group=kafka
 Type=simple
 SyslogIdentifier=zookeeper
 Restart=on-failure
-ExecStart=/home/deploy/kafka/bin/zookeeper-server-start.sh /home/deploy/kafka/config/zookeeper.properties
+ExecStart=/opt/kafka/bin/zookeeper-server-start.sh /opt/kafka/config/zookeeper.properties
 
 [Install]
 WantedBy=multi-user.target
