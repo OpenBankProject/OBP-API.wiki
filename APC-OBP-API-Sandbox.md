@@ -2,7 +2,10 @@
 
 This is a special page for the **Australian Payments Council** OBP API sandbox.
 
-The sandbox contains **simulated** (AKA fake) transaction data but **real** bank related data such as Branches and ATMs 
+The sandbox contains **simulated** (AKA fake) transaction data but **real** bank related data such as Branches and ATMs.
+
+The account data you will be accessing (such as account numbers) is generated test data that does not necessarily match Australian Standards.
+ 
 
 #### TL;DR 
 
