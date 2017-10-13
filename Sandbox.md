@@ -281,7 +281,12 @@ Here are some simulated customer logins to test your App / OAuth flow (use the A
         "user_name":"katja.fi.29@example.com"
       }
 
+---
+**NOTE**
 
+It works with almost all markdown flavours (the below blank line matters).
+
+---
 To get different logins just for you / your team please ask a member of the Open Bank Project team. 
 
 You can use this [application](https://sofisandbox.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/passwords).
