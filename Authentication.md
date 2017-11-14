@@ -8,7 +8,7 @@ This is the default mode of authentication. OBP includes an implementation of OA
 
 OBP Apps such as API Explorer, API Manager, Sofit and API Tester are all OAuth1.0a Apps.
 
-For more information, see [OAuth client / SDKS](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS) and [Server](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-1.0-Server) and [OAuth illustration](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Integration-Illustration)
+For more information, see [OAuth client / SDKS](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS) and [OAuth 1.0a Server](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-1.0-Server) and [OAuth illustration](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Integration-Illustration)
 
 ### 2) OAuth 2 + Open ID connect using an external server 
 OAuth 2 is a *framework* which Open ID connect builds upon.
