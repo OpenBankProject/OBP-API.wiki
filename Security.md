@@ -1,6 +1,6 @@
 We use Liftweb, a highly secure web framework written in Scala: [liftweb security](http://seventhings.liftweb.net/security)
 
-For authentication options see [here[(https://github.com/OpenBankProject/OBP-API/wiki/Authentication)
+For authentication options see [here](https://github.com/OpenBankProject/OBP-API/wiki/Authentication)
 
 TESOBE and the community provide Apache / MIT style [OAuth ready client SDKs](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
 
