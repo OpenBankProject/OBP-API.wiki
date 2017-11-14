@@ -11,7 +11,7 @@ OBP Apps such as API Explorer, API Manager and Sofit are all OAuth1.0a Apps.
 ### 2) OAuth 2 + Open ID connect using an external server 
 OAuth 2 is a *framework* which Open ID connect builds upon.
 
-This mode is experimental and requires an external OAuth2 + Open ID Connect server such as [Mitreid](https://github.com/mitreid-connect/OpenID-Connect-Java-Spring-Server) [home page](https://mitreid.org/) 
+This mode is experimental and requires an external OAuth2 + Open ID Connect server such as [Mitreid](https://mitreid.org/) the source code of which is [here](https://github.com/mitreid-connect/OpenID-Connect-Java-Spring-Server). 
 
 ### 3) Direct Login.
 Direct Login is a protocol for use in innovation and trusted environments.
