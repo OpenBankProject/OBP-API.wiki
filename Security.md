@@ -1,12 +1,8 @@
 We use Liftweb, a highly secure web framework written in Scala: [liftweb security](http://seventhings.liftweb.net/security)
 
-OBP has a built in [OAuth 1.0a Server](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-1.0-Server). We have experimental support for OpenId Connect.
+For authentication options see [here[(https://github.com/OpenBankProject/OBP-API/wiki/Authentication)
 
 TESOBE and the community provide Apache / MIT style [OAuth ready client SDKs](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
-
-[Direct Login](https://github.com/OpenBankProject/OBP-API/wiki/Direct-Login) can be used in innovation contexts or for server side, trusted Apps.
-
-[Gateway Login](https://github.com/OpenBankProject/OBP-API/wiki/Gateway-Login) can be used when an API Gateway authenticates the user and passes a trusted token to OBP API. 
 
 In production, OBP storage can be separated from the API layer using AKKA. A message queue (e.g. Kafka) typically sits between OBP and the Core Banking system: [Deployment scenario, security separation](https://github.com/OpenBankProject/OBP-API/wiki/Open-Bank-Project-Architecture#possible-deployment-scenario)
 
