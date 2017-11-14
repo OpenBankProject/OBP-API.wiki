@@ -8,6 +8,8 @@ The **Gateway is responsible** for creating a token which is trusted by OBP **ab
 
 When OBP recieves a token via Gateway Login, OBP creates or gets a user based on the username supplied.
 
+![obp login via gateway and jwt](https://user-images.githubusercontent.com/485218/32783397-e39620ee-c94b-11e7-92e3-b244b8e841dd.png)
+
 
 To use Gateway Login:
 
