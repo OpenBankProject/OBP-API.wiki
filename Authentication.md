@@ -6,7 +6,9 @@ OAuth 1.0a is a *protocol* which OBP implements in its server.
 
 This is the default mode of authentication. OBP includes an implementation of OAuth1.0a in Scala.
 
-OBP Apps such as API Explorer, API Manager and Sofit are all OAuth1.0a Apps. 
+OBP Apps such as API Explorer, API Manager, Sofit and API Tester are all OAuth1.0a Apps.
+
+For more information see https://github.com/OpenBankProject/OBP-API/wiki/OAuth-1.0-Server
 
 ### 2) OAuth 2 + Open ID connect using an external server 
 OAuth 2 is a *framework* which Open ID connect builds upon.
