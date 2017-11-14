@@ -28,7 +28,7 @@ Set up properties in a props file
 # gateway.token_secret=secret
 # -------------------------------------- Gateway login --
 ```
-Please keep in mind that property gateway.token_secret is used to validate JWT token in way it is not changed or corrupted during transport.
+Please keep in mind that property gateway.token_secret is used to validate JWT token to check it is not changed or corrupted during transport.
 
 ### 2) Create / have access to a JWT
 
