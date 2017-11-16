@@ -27,7 +27,15 @@ Run the OBP Kafka Docker Image:
 https://hub.docker.com/r/openbankproject/obp-full-kafka/
 
 And run an example Python script on the south side to respond to requests on the queue
-https://github.com/OpenBankProject/OBP-Kafka-Python 
+https://github.com/OpenBankProject/OBP-Kafka-Python
+
+## Tools
+
+We found the following third-party tools be cool to manage a Kakfa cluster using a web interface.
+
+* TrifectaUI: Trifecta offers a single-page web application (via Angular.js) with a REST service layer and web-socket support, which offers a comprehensive and powerful set of features for inspecting Kafka topic partitions and messages. https://github.com/ldaniels528/trifecta/blob/master/TrifectaUI.md
+
+* Kafka Manager: A tool for managing Apache Kafka. https://github.com/yahoo/kafka-manager
 
 ## Message / Data requirements
 
