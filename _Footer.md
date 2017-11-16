@@ -1,1 +1,1 @@
-TESOBE is [hiring](http://www.tesobe.com/jobs) :-) Scala developers and Linux devops / sys admins in Berlin
+TESOBE is [hiring](http://www.tesobe.com/jobs) :-) Scala developers and Linux devops / sys admins in Berlin and beyond!
