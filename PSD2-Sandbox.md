@@ -1,4 +1,4 @@
-####Hello!
+#### Hello!
 
 This is a special page for the **PSD2** OBP API sandbox. See [www.PSD2.it](http://www.psd2.it/) for some background information.
 
@@ -6,13 +6,13 @@ If you have any questions, please ask us! Contact details are at the bottom of t
 
 TL;DR Go here: [PSD2 OBP API Sandbox](https://psd2-api.openbankproject.com/) 
  
-####Overview
+#### Overview
 Open Bank Project is an open source API for banks providing a common RESTful interface for developers to build customer facing applications. You can use it as a flexible toolbox of data and services to help build your ideas. This sandbox contains *simulated* transaction data for typical customers.   
 
-####What sort of applications can I build with the OBP API?
+#### What sort of applications can I build with the OBP API?
 Customer facing retail banking and fintech applications for consumers, SMEs, associations, charities, governments and NGOs; including (but not limited to!) Personal Finance Management (PFM) Solutions, online accounting integration, financial widgets, Savings Apps, Education Apps, Gamification, Peace of Mind Apps, Transparency Apps, Crowd funding, on boarding, CRM etc.. 
 
-####What data and services can I access?
+#### What data and services can I access?
 * Account information, balance and transaction history of multiple bank accounts
 * Enrich bank transactions with metadata (tags, comments, urls and geolocation) for example to link a receipt or video to a transaction
 * Create/Access different views on accounts. Each view grants a subset of the data to a restricted group of users. For example, a customer could offer special views on his account to his accountants, auditors or regulators. A charity might open their accounts to the public
@@ -21,20 +21,20 @@ Customer facing retail banking and fintech applications for consumers, SMEs, ass
 * Access data related to branches, ATMs and financial products
 
 
-####API Endpoint:
+#### API Endpoint:
 [https://psd2-api.openbankproject.com/obp/v2.0.0](https://psd2-api.openbankproject.com/obp/v2.0.0)
 
-####API Explorer:
+#### API Explorer:
 Use the [OBP API Explorer](https://psd2-apiexplorer.openbankproject.com/) to browse and test the API.
 
 
 
-####This OBP instance contains simulated test accounts for: 
+#### This OBP instance contains simulated test accounts for: 
 
 * Bank X
 * Bank Y
 
-####Important Note to Developers:
+#### Important Note to Developers:
 In order to build and test your Apps, you will use two different logins:
 
 * 1) Your developer login to get your API keys (see Application registration below)
@@ -42,16 +42,16 @@ In order to build and test your Apps, you will use two different logins:
 
 To logout [go here] (https://psd2-api.openbankproject.com)
 
-####Application registration 
+#### Application registration 
 Please register your application [here](https://psd2-api.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** authentication. You can also use the consumer key for "Direct Login"
 
 
-####OAuth
+#### OAuth
 To get started with OBP and OAuth we recommend you use (and fork) one of our [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
  
 **Note**: Many examples in the docs / SDKs use the general OBP sandbox domain. Make sure you use the correct domain in all calls i.e. ***psd2-api.openbankproject.com*** !
 
-####FAQ:
+#### FAQ:
 
 *   Q: I'm getting a 401 even if I enter the right consumer key and secret. Is the endpoint: apisandbox...  ?
 
@@ -98,7 +98,7 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 Technical details about the OAuth flow are available [here](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-1.0-Server). *However* we recomend using an OAuth SDK or Direct Login [to start with] (https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS). Please ask us (see below) if you are stuck with this.
 
 
-####API documentation
+#### API documentation
 * For the current **stable** API version [see 1.4.0](https://github.com/OpenBankProject/OBP-API/wiki/REST-API-V1.4.0). 
 
 * For the latest draft (recomended) [see 2.0.0 with the API Explorer](https://psd2-apiexplorer.openbankproject.com/)
@@ -107,7 +107,7 @@ Technical details about the OAuth flow are available [here](https://github.com/O
 * Try the [OBP API Explorer](https://psd2-apiexplorer.openbankproject.com/) to browse and test the API.
 
 
-####Customer logins
+#### Customer logins
 
 During the OAuth login, the user of your app will be asked for a customer username/password.
 
@@ -152,7 +152,7 @@ You can use the [Sofi application](https://psd2-sofi.openbankproject.com) to bro
 
 To get different logins just for your team please ask a member of the Open Bank Project team. 
 
-####Questions / Contact?
+#### Questions / Contact?
 
 * To contact Open Bank Project about the use of this sandbox use:
 
