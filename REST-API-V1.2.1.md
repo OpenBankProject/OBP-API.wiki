@@ -3312,4 +3312,4 @@ Body:
 <a name="payments"></a>
 #Payments
 
-Please note that the previous experimental payment call has been been superceded by Transaction Requests. Please see the API Explorer documentation (here for Transaction Requests)[https://apiexplorersandbox.openbankproject.com/?ignoredefcat=true&tags=#v2_1_0-createTransactionRequestSandboxTan]
+Please note that the previous experimental payment call has been been superceded by Transaction Requests. Please see the API Explorer documentation [here for Transaction Requests](https://apiexplorersandbox.openbankproject.com/?ignoredefcat=true&tags=#v2_1_0-createTransactionRequestSandboxTan)
