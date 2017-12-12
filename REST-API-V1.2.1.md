@@ -3311,28 +3311,5 @@ Body:
 
 <a name="payments"></a>
 #Payments
-*Optional*
 
-This is an experimental call, currently only implemented in the OBP sandbox instance. It is currently very minimal, and will almost certainly change.
-
-This will only work if account to pay exists at the bank specified in the json, and if that account has the same currency as that of the payee.
-
-There are no checks for "sufficient funds" at the moment, so it is possible to go into unlimited overdraft.
-
-**Request:**
-Verb: POST
-URL: /banks/BANK_ID/accounts/ACCOUNT_ID/VIEW_ID/transactions
-Body:
-
-    {
-        "account_id" : "Id of the account to send the payment to (at bank_id)",
-        "bank_id": "Id of the bank of the account to send the payment to" ,
-        "amount": "The transaction amount as a string, e.g. 12.43"
-    }
-**Response:**
-HTTP code: 200  (This will be changed to 201 in the future. It will probably also return full transaction json in the future as well.)
-Body:
-
-    {
-        "transaction_id": "the id of the transaction created for the account that has sent the payment, i.e. accessible via an api call using BANK_ID (from the payment post url above), ACCOUNT_ID (from the payment post url above), and transaction_id"
-    }
+Please note that the previous experimental payment call has been been superceded by Transaction Requests. Please see the API Explorer documentation (here for Transaction Requests)[https://apiexplorersandbox.openbankproject.com/?ignoredefcat=true&tags=#v2_1_0-createTransactionRequestSandboxTan]
