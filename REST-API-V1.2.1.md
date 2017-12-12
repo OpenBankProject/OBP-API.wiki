@@ -120,7 +120,7 @@ Body:
     }
 
 <a name="banks"></a>
-#Banks
+# Banks
 *Baseline*
 
 Returns a list of banks supported on this server:
@@ -151,7 +151,7 @@ Body:
     }
 
 <a name="bank"></name>
-#Bank
+# Bank
 *Optional*
 
 Returns information about a single bank specified by BANK_ID including:
@@ -281,7 +281,7 @@ Body:
     }
 
 <a name="accounts-public-all"></a>
-#Public Accounts (for all banks)
+# Public Accounts (for all banks)
 *Optional*
 
 Returns a list of the public accounts at all banks. For each account the API returns the ID and the available views.
@@ -376,7 +376,7 @@ Body:
     }
 
 <a name="accounts-private-all"></a>
-#Private Accounts (for all banks)
+# Private Accounts (for all banks)
 *Optional*
 
 Returns the list of private (non-public) accounts the user has access to at all banks.
@@ -472,7 +472,7 @@ Body:
     }
 
 <a name="accounts"></a>
-#Accounts (for a single bank)
+# Accounts (for a single bank)
 *Baseline*
 
 IMPORTANT NOTE FOR THOSE UPGRADING FROM V1.2 OF THE API:
@@ -574,7 +574,7 @@ Body:
     }
 
 <a name="accounts-public"></a>
-#Public Accounts (for a single bank)
+# Public Accounts (for a single bank)
 *Optional*
 
 Returns a list of the public accounts at BANK_ID. For each account the API returns the ID and the available views.
@@ -669,7 +669,7 @@ Body:
     }
 
 <a name="accounts-private"></a>
-#Private Accounts (for a single bank)
+# Private Accounts (for a single bank)
 *Optional*
 
 Returns the list of private (non-public) accounts at BANK_ID that the user has access to.
@@ -765,7 +765,7 @@ Body:
     }
 
 <a name="account"></a>
-#Account
+# Account
 *Baseline*
 
 Information returned about an account specified by ACCOUNT_ID as moderated by the view (VIEW_ID):
@@ -880,7 +880,7 @@ Body:
     }
 
 <a name="views"></a>
-#Views
+# Views
 
 ### How views work
 
@@ -1257,7 +1257,7 @@ Body:
     }
 
 <a name="permissions"></a>
-#Permissions
+# Permissions
 
 *Optional*
 
@@ -1355,7 +1355,7 @@ Body:
     }
 
 <a name="permission"></a>
-#Permission
+# Permission
 *Optional*
 
 Returns the list of the views at BANK_ID for account ACCOUNT_ID that a USER_ID at their provider PROVIDER_ID has access to. All url parameters must be [%-encoded](http://en.wikipedia.org/wiki/Percent-encoding), which is often especially relevant for USER_ID and PROVIDER_ID.
@@ -1443,7 +1443,7 @@ Body:
     }
 
 <a name="grant-permission"></a>
-#Grant Permission
+# Grant Permission
 #### One
 *Optional*
 
@@ -1763,7 +1763,7 @@ Body:
     }
 
 <a name="revoke-permission"></a>
-#Revoke Permission
+# Revoke Permission
 #### one view
 *Optional*
 
@@ -1796,7 +1796,7 @@ URL: /banks/BANK_ID/accounts/ACCOUNT_ID/permissions/PROVIDER_ID/USER_ID/views
 HTTP code: 204
 
 <a name="account-other-accounts"></a>
-#Other Accounts
+# Other Accounts
 *Optional*
 
 Returns data about all the other bank accounts that have shared at least one transaction with the ACCOUNT_ID at BANK_ID.
@@ -1860,7 +1860,7 @@ Body:
     }
 
 <a name="account-other-account"></a>
-#Other Account
+# Other Account
 *Optional*
 
 Returns data about one other bank account (OTHER_ACCOUNT_ID) that had shared at least one transaction with ACCOUNT_ID at BANK_ID.
@@ -1921,7 +1921,7 @@ Body:
 
 
 <a name="other_account-metadata"></a>
-###Other account metadata
+### Other account metadata
 *Optional*
 
 Returns only the metadata about one other bank account (OTHER_ACCOUNT_ID) that had shared at least one transaction with ACCOUNT_ID at BANK_ID.
@@ -1966,7 +1966,7 @@ Body:
     }
 <a name="public-alias"></a>
 ### Public Alias
-####Get the Public Alias
+#### Get the Public Alias
 *Optional*
 
 Returns the public alias of the other account OTHER_ACCOUNT_ID.
@@ -1985,7 +1985,7 @@ Body:
         "alias" : "An alias to display instead of the real name"
     }
 
-####Create a Public Alias
+#### Create a Public Alias
 *Optional*
 
 Creates the public alias for the other account OTHER_ACCOUNT_ID.
@@ -2014,7 +2014,7 @@ Body:
         "success" : "public alias added"
     }
 
-####Update the Public Alias
+#### Update the Public Alias
 
 **PUT /banks/BANK_ID/accounts/ACCOUNT_ID/VIEW_ID/other_accounts/OTHER_ACCOUNT_ID/public_alias**
 
@@ -2041,7 +2041,7 @@ Body:
         "success" : "public alias updated"
     }
 
-####Delete the Public Alias
+#### Delete the Public Alias
 *Optional*
 
 Deletes the public alias of the other account OTHER_ACCOUNT_ID.
@@ -2058,7 +2058,7 @@ Body: No Content
 
 <a name="private-alias"></a>
 ### Private Alias
-####Get the Private Alias
+#### Get the Private Alias
 *Optional*
 
 Returns the private alias of the other account OTHER_ACCOUNT_ID.
@@ -2077,7 +2077,7 @@ Body:
         "alias" : "An alias to display instead of the real name"
     }
 
-####Create the Private Alias
+#### Create the Private Alias
 **POST /banks/BANK_ID/accounts/ACCOUNT_ID/VIEW_ID/other_accounts/OTHER_ACCOUNT_ID/private_alias**
 *Optional*
 
@@ -2102,7 +2102,7 @@ Body:
         "success" : "private alias added"
     }
 
-####Update the Private Alias
+#### Update the Private Alias
 *Optional*
 
 Updates the private alias of the other account OTHER_ACCOUNT_ID.
@@ -2127,7 +2127,7 @@ Body:
     }
 
 
-####Delete the Private Alias
+#### Delete the Private Alias
 *Optional*
 
 Deletes the private alias of the other account OTHER_ACCOUNT_ID.
@@ -2144,7 +2144,7 @@ Body: No Content
 
 <a name="more_info"></a>
 ### More info
-####Create
+#### Create
 *Optional*
 
 Saves data in the "more_info" field of the other account (OTHER_ACCOUNT_ID) metadata (the other party involved in the transaction [here](#transaction))
@@ -2167,7 +2167,7 @@ Body:
         "success": "more info added"
     }
 
-####Update
+#### Update
 *Optional*
 
 Updates the data in the "more_info" field of the other account (OTHER_ACCOUNT_ID) metadata (the other party involved in the transaction [here](#transaction))
@@ -2190,7 +2190,7 @@ Body:
         "success": "more info updated"
     }
 
-####Delete
+#### Delete
 *Optional*
 
 Deletes the data in the "more_info" field of the other account (OTHER_ACCOUNT_ID) meta data (the other party involved in the transaction [here](#transaction))
@@ -2207,7 +2207,7 @@ Body: No Content
 
 <a name="URL"></a>
 ### URL
-####Create
+#### Create
 *Optional*
 
 Authentication via OAuth is required.
@@ -2230,7 +2230,7 @@ Body:
         "success": "url added"
     }
 
-####Update
+#### Update
 *Optional*
 
 Update data in the "URL" field of the other account (OTHER_ACCOUNT_ID) meta data (the other party involved in the transaction [here](#transaction))
@@ -2253,7 +2253,7 @@ Body:
         "success": "url updated"
     }
 
-####Delete
+#### Delete
 *Optional*
 
 Deletes the data in the "URL" field of the other account (OTHER_ACCOUNT_ID) meta data (the other party involved in the transaction [here](#transaction))
@@ -2270,7 +2270,7 @@ Body: No Content
 
 <a name="image_url"></a>
 ### Image URL
-####Create
+#### Create
 *Optional*
 
 Authentication via OAuth is required.
@@ -2293,7 +2293,7 @@ Body:
         "success": "image url added"
     }
 
-####Update
+#### Update
 *Optional*
 
 Update data in the "image_url" field of the other account (OTHER_ACCOUNT_ID) meta data (the other party involved in the transaction [here](#transaction))
@@ -2316,7 +2316,7 @@ Body:
         "success": "image url updated"
     }
 
-####Delete
+#### Delete
 *Optional*
 
 Deletes the data in the "image_url" field of the other account (OTHER_ACCOUNT_ID) meta data (the other party involved in the transaction [here](#transaction))
@@ -2333,7 +2333,7 @@ Body: No Content
 
 <a name="opencorporates-URL"></a>
 ### Open corporates URL
-####Create
+#### Create
 *Optional*
 
 Authentication via OAuth is required.
@@ -2356,7 +2356,7 @@ Body:
         "success": "open corporate url added"
     }
 
-####Update
+#### Update
 *Optional*
 
 Update data in the "opencorporate-URL" field of the other account (OTHER_ACCOUNT_ID) meta data (the other party involved in the transaction [here](#transaction))
@@ -2379,7 +2379,7 @@ Body:
         "success": "open corporate url updated"
     }
 
-####Delete
+#### Delete
 *Optional*
 
 Deletes the data in the "opencorporate-URL" field of the other account (OTHER_ACCOUNT_ID) meta data (the other party involved in the transaction [here](#transaction))
@@ -2396,7 +2396,7 @@ Body: No Content
 
 <a name="corporate_location"></a>
 ### Corporate location
-####Create
+#### Create
 *Optional*
 
 Authentication via OAuth is required.
@@ -2422,7 +2422,7 @@ Body:
         "success": "corporate location added"
     }
 
-####Update
+#### Update
 *Optional*
 
 Update data in the "corporate_location" field of the other account (OTHER_ACCOUNT_ID) meta data (the other party involved in the transaction [here](#transaction))
@@ -2448,7 +2448,7 @@ Body:
         "success": "corporate location updated"
     }
 
-####Delete
+#### Delete
 *Optional*
 
 Deletes the data in the "corporate_location" field of the other account (OTHER_ACCOUNT_ID) meta data (the other party involved in the transaction [here](#transaction))
@@ -2465,7 +2465,7 @@ Body: No Content
 
 <a name="physical_location"></a>
 ### Physical location
-####Create
+#### Create
 *Optional*
 
 Authentication via OAuth is required.
@@ -2491,7 +2491,7 @@ Body:
         "success": "physical location added"
     }
 
-####Update
+#### Update
 *Optional*
 
 Update data in the "physical_location" field of the other account (OTHER_ACCOUNT_ID) meta data (the other party involved in the transaction [here](#transaction))
@@ -2517,7 +2517,7 @@ Body:
         "success": "physical location updated"
     }
 
-####Delete
+#### Delete
 *Optional*
 
 Deletes the data in the "physical_location" field of the other account (OTHER_ACCOUNT_ID) meta data (the other party involved in the transaction [here](#transaction))
@@ -2533,7 +2533,7 @@ HTTP code: 204
 Body: No Content
 
 <a name="transactions"></a>
-#Transactions
+# Transactions
 *Baseline*
 
 Returns transactions list of the account specified by ACCOUNT_ID and [moderated](#views) by the view (VIEW_ID).
@@ -2686,7 +2686,7 @@ Body:
     }
 
 <a name="transaction"></a>
-#Transaction
+# Transaction
 *Optional*
 
 Returns one transaction specified by TRANSACTION_ID of the account ACCOUNT_ID and [moderated](#views) by the view (VIEW_ID).
@@ -2823,7 +2823,7 @@ Body:
         }
     }
 
-#Transaction Metadata
+# Transaction Metadata
 <a name="narrative"></a>
 ### Narrative
 #### Get
@@ -2893,7 +2893,7 @@ Body:
         "success" : "narrative updated"
     }
 
-####Delete
+#### Delete
 *Optional*
 
 Deletes the description of the transaction TRANSACTION_ID.
@@ -2972,7 +2972,7 @@ Body:
         }
     }
 
-####Delete
+#### Delete
 *Optional*
 
 Delete the comment COMMENT_ID about the transaction TRANSACTION_ID made on [view](#views).
@@ -3134,7 +3134,7 @@ Body:
         }
     }
 
-####Delete
+#### Delete
 *Optional*
 
 Deletes the image IMAGE_ID about the transaction TRANSACTION_ID made on [view](#views).
@@ -3310,6 +3310,6 @@ Body:
     }
 
 <a name="payments"></a>
-#Payments
+# Payments
 
-Please note that the previous experimental payment call has been been superceded by Transaction Requests. Please see the API Explorer documentation [here for Transaction Requests](https://apiexplorersandbox.openbankproject.com/?ignoredefcat=true&tags=#v2_1_0-createTransactionRequestSandboxTan)
+**Please note that the previous experimental payment call has been been superceded by Transaction Requests.** Please see the API Explorer documentation [here for Transaction Requests](https://apiexplorersandbox.openbankproject.com/?ignoredefcat=true&tags=#v2_1_0-createTransactionRequestSandboxTan)
