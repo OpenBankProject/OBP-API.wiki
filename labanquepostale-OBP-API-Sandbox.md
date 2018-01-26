@@ -68,6 +68,66 @@ Here are some example logins to test your Direct Login or OAuth flow:
         "user_name":"Elise.Lbp.43",
         "password":"X!f654f044",
         "email":"elise.lbp.43@x.y"
+      }, {
+        "user_name":"Robin.Lbp.53",
+        "password":"X!3ea02826",
+        "email":"robin.lbp.53@x.y"
+      },{
+        "user_name":"Suzanne.Lbp.53",
+        "password":"X!99701fd4",
+        "email":"suzanne.lbp.53@x.y"
+      },{
+        "user_name":"Nathan.Lbp.53",
+        "password":"X!7f71f87f",
+        "email":"nathan.lbp.53@x.y"
+      },{
+        "user_name":"Chloe.Lbp.53",
+        "password":"X!5d08e800",
+        "email":"chloe.lbp.53@x.y"
+      },{
+        "user_name":"Rosalie.Lbp.53",
+        "password":"X!69d87880",
+        "email":"rosalie.lbp.53@x.y"
+      },{
+        "user_name":"Chris.Lbp.53",
+        "password":"X!af8cf289",
+        "email":"chris.lbp.53@x.y"
+      },{
+        "user_name":"Denis.Lbp.53",
+        "password":"X!c632d351",
+        "email":"denis.lbp.53@x.y"
+      },{
+        "user_name":"Sophie.Lbp.53",
+        "password":"X!8999e630",
+        "email":"sophie.lbp.53@x.y"
+      },{
+        "user_name":"Emma.Lbp.53",
+        "password":"X!0ee05140",
+        "email":"emma.lbp.53@x.y"
+      },{
+        "user_name":"Sebastien.Lbp.53",
+        "password":"X!d9cb2394",
+        "email":"sebastien.lbp.53@x.y"
+      },{
+        "user_name":"Wim.Lbp.53",
+        "password":"X!77b545b6",
+        "email":"wim.lbp.53@x.y"
+      },{
+        "user_name":"Simon.Lbp.53",
+        "password":"X!1593234f",
+        "email":"simon.lbp.53@x.y"
+      },{
+        "user_name":"Jean-paul.Lbp.53",
+        "password":"X!e2795bed",
+        "email":"jean-paul.lbp.53@x.y"
+      },{
+        "user_name":"Elise.Lbp.53",
+        "password":"X!a6925b5e",
+        "email":"elise.lbp.53@x.y"
+      },{
+        "user_name":"Eleanor.Lbp.53",
+        "password":"X!8d49fbdb",
+        "email":"eleanor.lbp.53@x.y"
       }
 
 
