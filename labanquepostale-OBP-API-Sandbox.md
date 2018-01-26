@@ -155,10 +155,10 @@ Please ask a member of the Open Bank Project team for more logins if you require
     https://labanquepostale.openbankproject.com/obp/v3.0.0/banks/
     400 Not Found {"error":"OBP-30001: Bank not found. Please specify a valid value for BANK_ID."}
 
-    https://labanquepostale.openbankproject.com/obp/v3.0.0/banks/bop.01.com.au
+    https://labanquepostale.openbankproject.com/obp/v3.0.0/banks/lbp.53.fr.lbp
     200 OK
 
-    https://labanquepostale.openbankproject.com/obp/v3.0.0/banks/bop.01.com.au/
+    https://labanquepostale.openbankproject.com/obp/v3.0.0/banks/lbp.53.fr.lbp/
     404 Not Found
 
 *   Q: Why doesn't it work?
