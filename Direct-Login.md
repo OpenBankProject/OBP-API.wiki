@@ -11,7 +11,7 @@ Copy and paste the consumer key for step two below.
 
 Using your favorite http client:
 
-	POST /my/logins/direct
+	POST OBP-HOST/my/logins/direct
 
 Body
 
