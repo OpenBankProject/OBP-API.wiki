@@ -73,40 +73,6 @@ Here are some example logins to test your Direct Login or OAuth flow:
 
 Please ask a member of the Open Bank Project team for more logins if you require. You can use this [application](https://citizensbank-sofit.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
-#### FAQ:
-
-*   Q: I'm getting a 401 even if I enter the right consumer key and secret. Is the endpoint: apisandbox... correct ?
-
-    A: No, its citizensbank.openbankproject.com
-
-*   Q: I'm getting 404's / errors
-
-    A: Avoid trailing slashes:
-
-    https://citizensbank.openbankproject.com/obp/v3.0.0
-    200 OK
-
-    https://citizensbank.openbankproject.com/obp/v3.0.0/
-    404 Not Found
-
-    https://citizensbank.openbankproject.com/obp/v3.0.0/banks
-    200 OK
-
-    https://citizensbank.openbankproject.com/obp/v3.0.0/banks/
-    400 Not Found {"error":"OBP-30001: Bank not found. Please specify a valid value for BANK_ID."}
-
-    https://citizensbank.openbankproject.com/obp/v3.0.0/banks/bop.01.com.au
-    200 OK
-
-    https://citizensbank.openbankproject.com/obp/v3.0.0/banks/bop.01.com.au/
-    404 Not Found
-
-*   Q: Why doesn't it work?
-
-    A: Double check parameters are spelt correctly (including http vs https etc.)
-
-    A: Check your encoding (use UTF8)
-
 
 #### REST client examples (Curl format)
 
@@ -149,6 +115,40 @@ curl "https://citizensbank.openbankproject.com/obp/v2.1.0/my/banks/cb.44.us.cb/a
 
 
 `
+
+#### FAQ:
+
+*   Q: I'm getting a 401 even if I enter the right consumer key and secret. Is the endpoint: apisandbox... correct ?
+
+    A: No, its citizensbank.openbankproject.com
+
+*   Q: I'm getting 404's / errors
+
+    A: Avoid trailing slashes:
+
+    https://citizensbank.openbankproject.com/obp/v3.0.0
+    200 OK
+
+    https://citizensbank.openbankproject.com/obp/v3.0.0/
+    404 Not Found
+
+    https://citizensbank.openbankproject.com/obp/v3.0.0/banks
+    200 OK
+
+    https://citizensbank.openbankproject.com/obp/v3.0.0/banks/
+    400 Not Found {"error":"OBP-30001: Bank not found. Please specify a valid value for BANK_ID."}
+
+    https://citizensbank.openbankproject.com/obp/v3.0.0/banks/bop.01.com.au
+    200 OK
+
+    https://citizensbank.openbankproject.com/obp/v3.0.0/banks/bop.01.com.au/
+    404 Not Found
+
+*   Q: Why doesn't it work?
+
+    A: Double check parameters are spelt correctly (including http vs https etc.)
+
+    A: Check your encoding (use UTF8)
 
 
 
