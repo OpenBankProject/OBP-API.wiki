@@ -13,6 +13,11 @@ Shows separation of core banking system and OBP storage from the OBP API layer:
 
 See here for [OBP-API-Setup-for-Fault-Tolerance](https://github.com/OpenBankProject/OBP-API/wiki/OBP-API-Setup-for-Fault-Tolerance)
 
+### Gateway Deployment
+
+![](https://user-images.githubusercontent.com/485218/36485042-721ab1dc-171b-11e8-8078-888279393f7f.png)
+
+
 
 ### Transaction Request sequence diagram
 
