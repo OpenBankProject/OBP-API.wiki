@@ -17,8 +17,6 @@ See here for [OBP-API-Setup-for-Fault-Tolerance](https://github.com/OpenBankProj
 
 ![](https://user-images.githubusercontent.com/485218/36485042-721ab1dc-171b-11e8-8078-888279393f7f.png)
 
-
-
 ### Transaction Request sequence diagram
 
 ![create transaction request v2 1 0](https://cloud.githubusercontent.com/assets/485218/20332003/5bdef6e6-aba9-11e6-9857-343079fc123c.png)
