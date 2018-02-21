@@ -9,7 +9,7 @@ Shows a high level overview of the OBP API:
 
 Shows separation of core banking system and OBP storage from the OBP API layer:
 
-![](https://user-images.githubusercontent.com/485218/28830695-d316e256-76d7-11e7-803d-a758ca3654d9.png)
+![](https://user-images.githubusercontent.com/485218/36485490-a578fab0-171c-11e8-8403-0aeb70b92e2a.png)
 
 See here for [OBP-API-Setup-for-Fault-Tolerance](https://github.com/OpenBankProject/OBP-API/wiki/OBP-API-Setup-for-Fault-Tolerance)
 
