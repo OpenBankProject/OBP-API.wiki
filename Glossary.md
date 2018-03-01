@@ -1,4 +1,4 @@
-Open Bank Project glossary has moved to (https://apiexplorersandbox.openbankproject.com/glossary)[here]
+Open Bank Project glossary has moved to [here](https://apiexplorersandbox.openbankproject.com/glossary)
  
 
 An aphabetical list of commonly used OBP terms.
