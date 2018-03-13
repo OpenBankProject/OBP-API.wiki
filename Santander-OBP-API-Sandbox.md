@@ -152,7 +152,7 @@ Please ask a member of the Open Bank Project team for more logins if you require
 #### Querying the warehouse
 Do a query using plain elasticsearch search DSL in the body:
 
-Example for searchWarehouse using all indices:
+Example for searchWarehouse using all indices (needs role "CanSearchWarehouse"):
 
 ```
 curl -X POST \
