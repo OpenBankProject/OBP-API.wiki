@@ -117,7 +117,7 @@ Here are some example logins to test your Direct Login or OAuth flow:
 Please ask a member of the Open Bank Project team for more logins if you require. You can use this [application](https://santander-sofit.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
 #### Creating a Card
-Example for creating a card
+Example for creating a card (requires CanCreateCardsForBank role)
 
 ```
 curl -X POST \
@@ -134,7 +134,7 @@ https://santander.openbankproject.com/obp/v3.0.0/banks/santander.01.uk.sanuk/car
 ```
 
 #### Creating an account
-Example to create an account for user Rosalie.Uk.01
+Example to create an account for user Rosalie.Uk.01 (requires CanCreateAccount role)
 
 ```
 curl -X PUT \
@@ -147,7 +147,7 @@ https://santander.openbankproject.com/obp/v3.0.0/banks/santander.01.uk.sanuk/acc
 ```
 
 #### Creating a customer
-Example for creating a customer for user Rosalie.Uk.01
+Example for creating a customer for user Rosalie.Uk.01 (requires CanCreateCustomer and CanCreateUserCustomerLink roles)
 
 ```
 curl -X POST \
