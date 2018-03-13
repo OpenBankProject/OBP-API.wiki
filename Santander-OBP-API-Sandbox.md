@@ -149,6 +149,47 @@ Please ask a member of the Open Bank Project team for more logins if you require
     A: Double check parameters are spelt correctly (including http vs https etc.)
 
     A: Check your encoding (use UTF8)
+#### Querying the warehouse
+Do a query using plain elasticsearch search DSL in the body:
+
+Example for searchWarehouse using all indices:
+
+curl -X POST \
+  https://santander.openbankproject.com/obp/v3.0.0/search/warehouse/ALL \
+  -H 'Authorization: DirectLogin token=$DirectLoginToken' \
+  -H 'Content-Type: application/json' \
+  -d '{ 
+    "query": {
+            "match_all": {}
+    }
+ }'
+
+Example for searchWarehouse using just one index:
+
+
+
+curl -X POST \
+  https://santander.openbankproject.com/obp/v3.0.0/search/warehouse/testone-customer_transactions \
+  -H 'Authorization: DirectLogin token=$DirectLoginToken' \
+  -H 'Content-Type: application/json' \
+  -d '{ 
+    "query": {
+            "match_all": {}
+    }
+ }'
+
+Do a stats aggregation over one specific numeric field:
+
+```curl -X POST \
+  https://santander.openbankproject.com/obp/v3.0.0/search/warehouse/statistics/testone-customer_transactions/amount \
+  -H 'Authorization: DirectLogin token=$DirectLoginToken' \
+  -H 'Content-Type: application/json' \
+  -d '{ 
+    "query": {
+            "match_all": {}
+    }
+ }'
+```
 
 #### Questions / Contact?
 
