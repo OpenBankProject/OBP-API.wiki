@@ -116,39 +116,6 @@ Here are some example logins to test your Direct Login or OAuth flow:
 
 Please ask a member of the Open Bank Project team for more logins if you require. You can use this [application](https://santander-sofit.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
-#### FAQ:
-
-*   Q: I'm getting a 401 even if I enter the right consumer key and secret. Is the endpoint: apisandbox... correct ?
-
-    A: No, its santander.openbankproject.com
-
-*   Q: I'm getting 404's / errors
-
-    A: Avoid trailing slashes:
-
-    https://santander.openbankproject.com/obp/v3.0.0
-    200 OK
-
-    https://santander.openbankproject.com/obp/v3.0.0/
-    404 Not Found
-
-    https://santander.openbankproject.com/obp/v3.0.0/banks
-    200 OK
-
-    https://santander.openbankproject.com/obp/v3.0.0/banks/
-    400 Not Found {"error":"OBP-30001: Bank not found. Please specify a valid value for BANK_ID."}
-
-    https://santander.openbankproject.com/obp/v3.0.0/banks/santander.01.uk.sanuk
-    200 OK
-
-    https://santander.openbankproject.com/obp/v3.0.0/banks/santander.01.uk.sanuk/
-    404 Not Found
-
-*   Q: Why doesn't it work?
-
-    A: Double check parameters are spelt correctly (including http vs https etc.)
-
-    A: Check your encoding (use UTF8)
 #### Querying the warehouse
 Do a query using plain elasticsearch search DSL in the body:
 
@@ -193,6 +160,41 @@ curl -X POST \
     }
  }'
 ```
+
+#### FAQ:
+
+*   Q: I'm getting a 401 even if I enter the right consumer key and secret. Is the endpoint: apisandbox... correct ?
+
+    A: No, its santander.openbankproject.com
+
+*   Q: I'm getting 404's / errors
+
+    A: Avoid trailing slashes:
+
+    https://santander.openbankproject.com/obp/v3.0.0
+    200 OK
+
+    https://santander.openbankproject.com/obp/v3.0.0/
+    404 Not Found
+
+    https://santander.openbankproject.com/obp/v3.0.0/banks
+    200 OK
+
+    https://santander.openbankproject.com/obp/v3.0.0/banks/
+    400 Not Found {"error":"OBP-30001: Bank not found. Please specify a valid value for BANK_ID."}
+
+    https://santander.openbankproject.com/obp/v3.0.0/banks/santander.01.uk.sanuk
+    200 OK
+
+    https://santander.openbankproject.com/obp/v3.0.0/banks/santander.01.uk.sanuk/
+    404 Not Found
+
+*   Q: Why doesn't it work?
+
+    A: Double check parameters are spelt correctly (including http vs https etc.)
+
+    A: Check your encoding (use UTF8)
+
 
 #### Questions / Contact?
 
