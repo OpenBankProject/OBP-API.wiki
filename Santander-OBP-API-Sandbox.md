@@ -116,6 +116,23 @@ Here are some example logins to test your Direct Login or OAuth flow:
 
 Please ask a member of the Open Bank Project team for more logins if you require. You can use this [application](https://santander-sofit.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
+#### Creating a Card
+Example for creating a card
+
+```
+curl -X POST \
+https://santander.openbankproject.com/obp/v3.0.0/banks/santander.01.uk.sanuk/cards \
+  -H 'Authorization: DirectLogin token=$DirectLoginToken' \
+  -H 'Content-Type: application/json' \
+  -d '{  "bank_card_number":"1234560",  "name_on_card":"Melat",  "issue_number":"1",
+ "serial_number":"3536653457578789",  "valid_from_date":"2018-03-01T00:08:00Z", 
+"expires_date":"2020-12-31T00:08:00Z",  "enabled":true,  "cancelled":true,  
+"on_hot_list":true, "technology":"Visa",  "networks":["String"],  "allows":["credit"],
+"account_id":"12345678000", "replacement":{    "requested_date":"2013-01-22T00:08:00Z",
+"reason_requested":"Good Point"  }, "pin_reset":[{    "requested_date":"2013-01-22T00:08:00Z",
+"reason_requested":"forgot"  }], "collected":"2013-01-22T00:08:00Z",  "posted":"2013-01-22T00:08:00Z"}'
+```
+
 #### Querying the warehouse
 Do a query using plain elasticsearch search DSL in the body:
 
