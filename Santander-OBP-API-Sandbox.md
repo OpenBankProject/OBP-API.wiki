@@ -137,13 +137,30 @@ https://santander.openbankproject.com/obp/v3.0.0/banks/santander.01.uk.sanuk/car
 Example to create an account for user Rosalie.Uk.01
 
 ```
-curl -X POST \
+curl -X PUT \
 https://santander.openbankproject.com/obp/v3.0.0/banks/santander.01.uk.sanuk/accounts/1234567800000111123 \
   -H 'Authorization: DirectLogin token=$DirectLoginToken' \
   -H 'Content-Type: application/json' \
   -d '{  "user_id":"59197420-7148-41ca-82f8-76580a2e6476",  "label":"Label",  "type":"CURRENT",
   "balance":{    "currency":"EUR",    "amount":"0"  },  "branch_id":"1234",  "account_routing":
 {    "scheme":"OBP",    "address":"UK123456"  }}'
+```
+
+#### Creating a customer
+Example for creating a customer for user Rosalie.Uk.01
+
+```
+curl -X POST \
+https://santander.openbankproject.com/obp/v3.0.0/banks/santander.01.uk.sanuk/customers \
+  -H 'Authorization: DirectLogin token=$DirectLoginToken' \
+  -H 'Content-Type: application/json' \
+  -d '{  "user_id":"59197420-7148-41ca-82f8-76580a2e6476",  "customer_number":"new customer number 687687678",
+  "legal_name":"NONE",  "mobile_phone_number":"+44 07972 444 876",  "email":"person@example.com",  "face_image":
+{    "url":"www.openbankproject",    "date":"2013-01-22T00:08:00Z"  },  "date_of_birth":"2013-01-22T00:08:00Z",
+  "relationship_status":"Single",  "dependants":5,  "dob_of_dependants":["2013-01-22T00:08:00Z"],
+  "credit_rating":{    "rating":"OBP",    "source":"OBP"  },  "credit_limit":{    "currency":"EUR",
+  "amount":"10"  },  "highest_education_attained":"Bachelor’s Degree",  "employment_status":"Employed",
+  "kyc_status":true,  "last_ok_date":"2013-01-22T00:08:00Z"}'
 ```
 
 #### Querying the warehouse
