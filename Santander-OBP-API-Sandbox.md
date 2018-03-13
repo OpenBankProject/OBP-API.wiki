@@ -133,6 +133,19 @@ https://santander.openbankproject.com/obp/v3.0.0/banks/santander.01.uk.sanuk/car
 "reason_requested":"forgot"  }], "collected":"2013-01-22T00:08:00Z",  "posted":"2013-01-22T00:08:00Z"}'
 ```
 
+#### Creating an account
+Example to create an account for user Rosalie.Uk.01
+
+```
+curl -X POST \
+https://santander.openbankproject.com/obp/v3.0.0/banks/santander.01.uk.sanuk/accounts/1234567800000111123 \
+  -H 'Authorization: DirectLogin token=$DirectLoginToken' \
+  -H 'Content-Type: application/json' \
+  -d '{  "user_id":"59197420-7148-41ca-82f8-76580a2e6476",  "label":"Label",  "type":"CURRENT",
+  "balance":{    "currency":"EUR",    "amount":"0"  },  "branch_id":"1234",  "account_routing":
+{    "scheme":"OBP",    "address":"UK123456"  }}'
+```
+
 #### Querying the warehouse
 Do a query using plain elasticsearch search DSL in the body:
 
