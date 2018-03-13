@@ -154,7 +154,8 @@ Do a query using plain elasticsearch search DSL in the body:
 
 Example for searchWarehouse using all indices:
 
-```curl -X POST \
+```
+curl -X POST \
   https://santander.openbankproject.com/obp/v3.0.0/search/warehouse/ALL \
   -H 'Authorization: DirectLogin token=$DirectLoginToken' \
   -H 'Content-Type: application/json' \
@@ -168,7 +169,8 @@ Example for searchWarehouse using just one index:
 
 
 
-```curl -X POST \
+```
+curl -X POST \
   https://santander.openbankproject.com/obp/v3.0.0/search/warehouse/testone-customer_transactions \
   -H 'Authorization: DirectLogin token=$DirectLoginToken' \
   -H 'Content-Type: application/json' \
@@ -180,7 +182,8 @@ Example for searchWarehouse using just one index:
 ```
 Do a stats aggregation over one specific numeric field:
 
-```curl -X POST \
+```
+curl -X POST \
   https://santander.openbankproject.com/obp/v3.0.0/search/warehouse/statistics/testone-customer_transactions/amount \
   -H 'Authorization: DirectLogin token=$DirectLoginToken' \
   -H 'Content-Type: application/json' \
