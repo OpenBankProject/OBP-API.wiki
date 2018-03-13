@@ -163,6 +163,24 @@ https://santander.openbankproject.com/obp/v3.0.0/banks/santander.01.uk.sanuk/cus
   "kyc_status":true,  "last_ok_date":"2013-01-22T00:08:00Z"}'
 ```
 
+#### Creating a counterparty
+Example for creating a counterparty for one of the accounts of user Rosalie.Uk.01
+
+```
+curl -X POST \
+/banks/santander.01.uk.sanuk/accounts/c4082df5-1683-44b0-9bc7-78e73fd15c0e/owner/counterparties \
+  -H 'Authorization: DirectLogin token=$DirectLoginToken' \
+  -H 'Content-Type: application/json' \
+  -d '{  "name":"CounterpartyName5",  "description":"My landlord", "other_account_routing_scheme":"IBAN",
+  "other_account_routing_address":"7987987-2348987-234234", 
+"other_account_secondary_routing_scheme":"accountNumber",  
+"other_account_secondary_routing_address":"BIC201483",  "other_bank_routing_scheme":"bankCode",  
+"other_bank_routing_address":"10",  "other_branch_routing_scheme":"branchNumber",  
+"other_branch_routing_address":"10010",  "is_beneficiary":true,  "bespoke":[{    "key":"englishName",    
+"value":"english Name"  }]}'
+```
+
+
 #### Querying the warehouse
 Do a query using plain elasticsearch search DSL in the body:
 
