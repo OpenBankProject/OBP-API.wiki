@@ -1,5 +1,3 @@
-Where is a WYSIWYG editor?!
-
 #### Hello!
 
 Welcome. This page is about the **General** OBP API sandbox.
