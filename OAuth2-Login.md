@@ -29,3 +29,35 @@ OAuth 2 defines four grant types, each of which is useful in different cases:
 * **Client Credentials:** used with Applications API access
 
 **OBP-API** supports at the moment only **Authorization Code**
+
+## Grant Type: Authorization Code
+### Step 1: Authorization Code Link
+http://localhost:8080/openid-connect-server-webapp/authorize?response_type=code&client_id=client&redirect_uri=https://openbankproject.com/&scope=openid
+
+Here is an explanation of the link components:
+
+* http://localhost:8080/openid-connect-server-webapp/authorize: the API authorization endpoint
+* client_id=**client_id**: the application's client ID (how the API identifies the application)
+* redirect_uri=**CALLBACK_URL**: where the service redirects the user-agent after an authorization code is granted
+* response_type=**code**: specifies that your application is requesting an authorization code grant
+* scope=**openid**: specifies the level of access that the application is requesting
+
+### Step 2: User Authorizes Application
+![screenshot from 2018-02-24 21-20-09](https://user-images.githubusercontent.com/29032407/38407345-5e2415c6-3979-11e8-9556-eb34c0fb78e6.png)
+
+### Step 3: Application Receives Authorization Code
+https://openbankproject.com/?code=htm4zN
+
+### Step 4: Application Requests Access Token
+curl -i -X POST "http://localhost:8080/openid-connect-server-webapp/token?client_id=client&client_secret=1234&grant_type=authorization_code&code=gHOPDa&redirect_uri=https://openbankproject.com/"
+
+### Step 5: Application Receives Access Token
+
+```
+{
+  "access_token": "eyJraWQiOiJyc2ExIiwiYWxnIjoiUlMyNTYifQ.eyJzdWIiOiJhZG1pbiIsImF6cCI6ImNsaWVudCIsImlzcyI6Imh0dHA6XC9cL2xvY2FsaG9zdDo4MDgwXC9vcGVuaWQtY29ubmVjdC1zZXJ2ZXItd2ViYXBwXC8iLCJleHAiOjE1MTk1MDMxODAsImlhdCI6MTUxOTQ5OTU4MCwianRpIjoiMmFmZjNhNGMtZjY5Zi00ZWM1LWE2MzEtYWUzMGYyYzQ4MjZiIn0.NwlK2EJKutaybB4YyEhuwb231ZNkD-BEwhScadcWWn8PFftjVyjqjD5_BwSiWHHa_QaESNPdZugAnF4I2DxtXmpir_x2fB2ch888AzXw6CgTT482I16m1jpL-2iSlQk1D-ZW6fJ2Qemdi3x2V13Xgt9PBvk5CsUukJ8SSqTPbSNNER9Nq2dlS-qQfg61TzhPkuuXDlmCQ3b8QHgUf6UnCfee1jRaohHQoCvJJJubmUI3dY0Df1ynTodTTZm4J1TV6Wp6ZhsPkQVmdBAUsE5kIFqADaE179lldh86-97bVHGU5a4aTYRRKoTPDltt1NvY5XJrjLCgZH8AEW7mOHz9mw",
+  "token_type": "Bearer",
+  "expires_in": 3599,
+  "scope": "email"
+}
+```
