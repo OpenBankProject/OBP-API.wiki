@@ -65,7 +65,43 @@ curl -i -X POST "http://localhost:8080/openid-connect-server-webapp/token?client
 ```
 
 # Resource Server: API
-### Step 6: Try a REST call using the header
+### Step 6: Configure OBP API to accept Gateway Login.
+```
+# -- OAuth 2 --------------------------------------------------------------------
+# Enable/Disable OAuth 2 workflow at a server instance
+# In case isn't defined default value is false
+# allow_oauth2_login=false
+# oauth2.token_secret=secret
+# Enable SSL for JWT
+# If set to true must set paths for the keystore locations
+# In case isn't defined default value is false
+# oauth2.jwt.use.ssl=false
+# URL of Public server JWK set used for validating bearer JWT access tokens
+# oauth2.jwk_set.url=http://localhost:8080/jwk.json
+# ----------------------------------------------------------- OAuth 2 -----------
+```
+```
+# Paths to the SSL keystore files - has to be jks    
+#keystore.path=/path/to/api.keystore.jks
+#keystore.password = redf1234
+#keystore.passphrase = redf1234
+#keystore.alias = localhost
+```
+Typical endpoint response of URL of Public server JWK set used for validating bearer JWT access tokens :
+```
+{
+  "keys": [
+    {
+      "kty": "RSA",
+      "e": "AQAB",
+      "kid": "rsa1",
+      "alg": "RS256",
+      "n": "qt6yOiI_wCoCVlGO0MySsez0VkSqhPvDl3rfabOslx35mYEO-n4ABfIT5Gn2zN-CeIcOZ5ugAXvIIRWv5H55-tzjFazi5IKkOIMCiz5__MtsdxKCqGlZu2zt-BLpqTOAPiflNPpM3RUAlxKAhnYEqNha6-allPnFQupnW_eTYoyuzuedT7dSp90ry0ZcQDimntXWeaSbrYKCj9Rr9W1jn2uTowUuXaScKXTCjAmJVnsD75JNzQfa8DweklTyWQF-Y5Ky039I0VIu-0CIGhXY48GAFe2EFb8VpNhf07DP63p138RWQ1d3KPEM9mYJVpQC68j3wzDQYSljpLf9by7TGw"
+    }
+  ]
+}
+```
+### Step 7: Try a REST call using the header
 Using your favorite http client:
 
 GET /obp/v3.0.0/users/current
