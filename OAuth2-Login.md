@@ -65,7 +65,7 @@ curl -i -X POST "http://localhost:8080/openid-connect-server-webapp/token?client
 ```
 
 # Resource Server: API
-### Step 6: Configure OBP API to accept Gateway Login.
+### Step 6: Configure OBP API to accept OAuth2 Login.
 ```
 # -- OAuth 2 --------------------------------------------------------------------
 # Enable/Disable OAuth 2 workflow at a server instance
