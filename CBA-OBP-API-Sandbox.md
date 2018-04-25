@@ -53,66 +53,6 @@ Here are some example logins to test your Direct Login or OAuth flow:
 
 
     {
-            "user_name":"Robert.Uk.01",
-            "password":"X!d1edcafd",
-            "email":"robert.uk.01@x.y"
-          },{
-            "user_name":"Susan.Uk.01",
-            "password":"X!90e4e3e4",
-            "email":"susan.uk.01@x.y"
-          },{
-            "user_name":"Anil.Uk.01",
-            "password":"X!eb06b005",
-            "email":"anil.uk.01@x.y"
-          },{
-            "user_name":"Ellie.Uk.01",
-            "password":"X!5bc94405",
-            "email":"ellie.uk.01@x.y"
-          },{
-            "user_name":"Rosalie.Uk.01",
-            "password":"X!039941de",
-            "email":"rosalie.uk.01@x.y"
-          },{
-            "user_name":"Chris.Uk.01",
-            "password":"X!bb4efa3d",
-            "email":"chris.uk.01@x.y"
-          },{
-            "user_name":"Dennis.Uk.01",
-            "password":"X!098915cd",
-            "email":"dennis.uk.01@x.y"
-          },{
-            "user_name":"Jane.Uk.01",
-            "password":"X!6170b37b",
-            "email":"jane.uk.01@x.y"
-          },{
-            "user_name":"Emma.Uk.01",
-            "password":"X!be934fa8",
-            "email":"emma.uk.01@x.y"
-          },{
-            "user_name":"Sebastien.Uk.01",
-            "password":"X!aaff1977",
-            "email":"sebastien.uk.01@x.y"
-          },{
-            "user_name":"Wim.Uk.01",
-            "password":"X!f1c93c21",
-            "email":"wim.uk.01@x.y"
-          },{
-            "user_name":"Simon.Uk.01",
-            "password":"X!3c72bf6d",
-            "email":"simon.uk.01@x.y"
-          },{
-            "user_name":"Jean-paul.Uk.01",
-            "password":"X!d6651d7c",
-            "email":"jean-paul.uk.01@x.y"
-          },{
-            "user_name":"Elise.Uk.01",
-            "password":"X!50e27049",
-            "email":"elise.uk.01@x.y"
-          },{
-            "user_name":"Eleanor.Uk.01",
-            "password":"X!c755f3f1",
-            "email":"eleanor.uk.01@x.y"
-          },{
             "user_name":"Robert.Cbas.01",
             "password":"X!e55cba66",
             "email":"robert.cbas.01@x.y"
@@ -172,68 +112,7 @@ Here are some example logins to test your Direct Login or OAuth flow:
             "user_name":"Eleanor.Cbas.01",
             "password":"X!97b63f00",
             "email":"eleanor.cbas.01@x.y"
-          },{
-            "user_name":"Robert.Cbam.01",
-            "password":"X!fd795ad9",
-            "email":"robert.cbam.01@x.y"
-          },{
-            "user_name":"Susan.Cbam.01",
-            "password":"X!dbe12d34",
-            "email":"susan.cbam.01@x.y"
-          },{
-            "user_name":"Anil.Cbam.01",
-            "password":"X!605a5d6f",
-            "email":"anil.cbam.01@x.y"
-          },{
-            "user_name":"Ellie.Cbam.01",
-            "password":"X!9e8de950",
-            "email":"ellie.cbam.01@x.y"
-          },{
-            "user_name":"Rosalie.Cbam.01",
-            "password":"X!e0cde3d9",
-            "email":"rosalie.cbam.01@x.y"
-          },{
-            "user_name":"Chris.Cbam.01",
-            "password":"X!64e86619",
-            "email":"chris.cbam.01@x.y"
-          },{
-            "user_name":"Dennis.Cbam.01",
-            "password":"X!63622d0a",
-            "email":"dennis.cbam.01@x.y"
-          },{
-            "user_name":"Jane.Cbam.01",
-            "password":"X!23bbe1a2",
-            "email":"jane.cbam.01@x.y"
-          },{
-            "user_name":"Emma.Cbam.01",
-            "password":"X!b6184042",
-            "email":"emma.cbam.01@x.y"
-          },{
-            "user_name":"Sebastien.Cbam.01",
-            "password":"X!4394740d",
-            "email":"sebastien.cbam.01@x.y"
-          },{
-            "user_name":"Wim.Cbam.01",
-            "password":"X!019c504a",
-            "email":"wim.cbam.01@x.y"
-          },{
-            "user_name":"Simon.Cbam.01",
-            "password":"X!389a1f76",
-            "email":"simon.cbam.01@x.y"
-          },{
-            "user_name":"Jean-paul.Cbam.01",
-            "password":"X!10c77e97",
-            "email":"jean-paul.cbam.01@x.y"
-          },{
-            "user_name":"Elise.Cbam.01",
-            "password":"X!0738087e",
-            "email":"elise.cbam.01@x.y"
-          },{
-            "user_name":"Eleanor.Cbam.01",
-            "password":"X!70f60c2e",
-            "email":"eleanor.cbam.01@x.y"
           }
-
 
 Please ask a member of the Open Bank Project team for more logins if you require. You can use this [application](https://cba-sofit.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
