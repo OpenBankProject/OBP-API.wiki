@@ -55,21 +55,21 @@ Please ask a member of the Open Bank Project team for more logins if you require
 #### REST client examples (Curl format)
 
 
-#### Direct Login Citizens Bank Robert
+#### Direct Login ABC Bank Robert
 curl -X "POST" "https://abc.openbankproject.com/my/logins/direct" \
      -H 'Cookie: JSESSIONID=17ndfpl0wl8eu564gy3a2i6yb' \
      -H 'Authorization: DirectLogin username="Robert.Us.44",   password="X!252b3849",  consumer_key="rguxbfjoynfmydwt3553dtwf0mcxdkeyzrmadd0q"' \
      -H 'Content-Type: application/json'
 
 
-#### Get Accounts Citizens Bank
+#### Get Accounts ABC Bank
 curl "https://abc.openbankproject.com/obp/v3.0.0/my/accounts" \
      -H 'Cookie: JSESSIONID=17ndfpl0wl8eu564gy3a2i6yb' \
      -H 'Authorization: DirectLogin token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyIiOiIifQ.tsQ4uvy9nrNGVUnbSuS_FxSdEObcY-LDYgvGlrgCMxg"' \
      -H 'Content-Type: application/json'
 
 
-#### Create Transation Request Citizens Bank
+#### Create Transation Request ABC Bank
 curl -X "POST" "https://abc.openbankproject.com/obp/v3.0.0/banks/cb.44.us.cb/accounts/b73579ec-a6d0-4c68-9442-f25f65ab4700/owner/transaction-request-types/SANDBOX_TAN/transaction-requests" \
      -H 'Cookie: JSESSIONID=17ndfpl0wl8eu564gy3a2i6yb' \
      -H 'Authorization: DirectLogin token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyIiOiIifQ.tsQ4uvy9nrNGVUnbSuS_FxSdEObcY-LDYgvGlrgCMxg"' \
@@ -86,7 +86,7 @@ curl -X "POST" "https://abc.openbankproject.com/obp/v3.0.0/banks/cb.44.us.cb/acc
   "description": "Small Beer"
 }'
 
-#### Get Transactions Citizens Bank
+#### Get Transactions ABC Bank
 curl "https://abc.openbankproject.com/obp/v2.1.0/my/banks/cb.44.us.cb/accounts/b73579ec-a6d0-4c68-9442-f25f65ab4700/transactions" \
      -H 'Cookie: JSESSIONID=17ndfpl0wl8eu564gy3a2i6yb' \
      -H 'Authorization: DirectLogin token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyIiOiIifQ.tsQ4uvy9nrNGVUnbSuS_FxSdEObcY-LDYgvGlrgCMxg"' \
