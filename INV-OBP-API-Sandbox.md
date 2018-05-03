@@ -1,6 +1,6 @@
 #### Hello!
 
-Welcome. This page is about the **INV** OBP API sandbox.
+Welcome. This page is about the **INV OBP API sandbox**.
 
 INV Fintech, the global fintech accelerator, and the Open Bank Project, the leading open API solution for banks, have teamed up to release an Industry Sandbox for the US.
 
