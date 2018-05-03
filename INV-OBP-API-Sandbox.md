@@ -35,7 +35,7 @@ Join our slack channel via this link: http://bit.ly/obpslack1
 
 Now,
 
-A) Register as a developer using 1 above.
+A) Register as a developer using on https://apisandbox.openbankproject.com/
 
 B) Build your App! See the [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS) to help you!
 
@@ -56,24 +56,6 @@ Customer facing retail banking and fintech applications for consumers, SMEs, ass
 * Initiate payments
 * Access Customer messages
 * Access data related to branches, ATMs and financial products
-
-
-#### API Endpoint:
-[https://apisandbox.openbankproject.com/obp/v1.4.0](https://apisandbox.openbankproject.com/obp/v1.4.0)
-
-#### API Explorer:
-Use the [OBP API Explorer](https://apiexplorersandbox.openbankproject.com) to browse and test the API.
-
-
-
-#### This OBP instance contains simulated test accounts for test banks: 
-* [Bank X](https://apiexplorersandbox.openbankproject.com/?bank_id=obp-bankx-n)
-* [Bank Y](https://apiexplorersandbox.openbankproject.com/?bank_id=obp-banky-n) 
-
-#### Public Data
-Some sandbox data has a public view available, which does not require OAuth to access. For example, here is a list of transactions: 
-https://apisandbox.openbankproject.com/obp/v1.2.1/banks/rbs/accounts/savings-kids-john/public/transactions
-
 
 #### Important Note to Developers:
 In order to build and test your Apps, you will use **two** different logins:
@@ -113,10 +95,10 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
     https://apisandbox.openbankproject.com/obp/v1.4.0/banks/
     200 OK {"error":"error"}
 
-    https://apisandbox.openbankproject.com/obp/v1.4.0/banks/rbs-rbs-c
+    https://apisandbox.openbankproject.com/obp/v1.2.1/banks/inv.01.us.inv
     200 OK
 
-    https://apisandbox.openbankproject.com/obp/v1.4.0/banks/rbs-rbs-c/
+    https://apisandbox.openbankproject.com/obp/v1.2.1/banks/inv.01.us.inv/
     404 Not Found
 
 *   Q: I'm getting 404s when POSTing
