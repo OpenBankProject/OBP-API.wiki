@@ -1,37 +1,35 @@
 #### Hello!
 
-Welcome. This page is about the **General** OBP API sandbox.
+Welcome. This page is about the **INV** OBP API sandbox.
 
-Short link to this page: http://bit.ly/obpsb
+INV Fintech, the global fintech accelerator, and the Open Bank Project, the leading open API solution for banks, have teamed up to release an Industry Sandbox for the US.
+
+This sandbox offers a shared and controlled development environment to bring fintech ideas to life. Approved fintech solution providers can access data and services from participating banks to build and showcase their innovative solutions. Powered by Open Bank Project technology, the sandbox contains test data which emulates real transactions and offers access to over 160 standard banking APIs for transactions, payment initiation, KYC checks, and much more.
+
+The sandbox is available to startups selected to join INV’s upcoming cohort and to the twelve financial institution partners supporting the program. Each startup will be able to demonstrate its solution in a simulated bank environment without the difficulties associated with integrating with a real bank infrastructure.
+
+Short link to this page: http://bit.ly/obp-inv
 
 #### TL;DR
 
 Useful links and minimal instructions:
 
-1) The OBP API:
+1) *The OBP API* - where you need to register first
 
 https://apisandbox.openbankproject.com/
 
-2) The API Explorer:
+2) *The API Explorer* - where you can see all available APIs
 
 https://apiexplorersandbox.openbankproject.com
 
-3) Example data on Social Finance (An App to browse the transactions, edit counterparties etc.):
-
-https://sofisandbox.openbankproject.com/
+3) *Example data * to test your application
 
 Login with the credentials below or more examples below
  
-    username / password : robert.uk.29@example.com / d9c663
+       "user_name":"Robert.Us.01",
+       "password":"X!39670561"
 
-4) The stable and draft APIs endpoints:
-
-https://apisandbox.openbankproject.com/obp/v1.4.0
-
-https://apisandbox.openbankproject.com/obp/v2.0.0
-
-5) Questions:
-
+4) *Questions*: if you have any questions or need support, 
 Join our slack channel via this link: http://bit.ly/obpslack1
 
 
@@ -41,7 +39,7 @@ A) Register as a developer using 1 above.
 
 B) Build your App! See the [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS) to help you!
 
-C) Login as an Example Bank Customer (see more logins below) so your App has access to customer data. You may need to first logout on 1 above as you may already be logged in as a developer! 
+C) Login as an INV Bank Customer (see more logins below) so your App has access to customer data. You may need to first logout on 1 above as you may already be logged in as a developer! 
 
 The logins above and below are valid for *all three* services since 2 and 3 above are Apps that authenticate against the API using OAuth just like any other App.
 
@@ -152,62 +150,6 @@ During the OAuth login, the user of your app will be asked for a customer userna
 Here are some simulated customer logins to test your App / OAuth flow (use the API Explorer to see which banks they relate to): 
 
         {
-            "user_name":"Susan.Uk.01",
-            "password":"X!a1bd94d9",
-            "email":"susan.uk.01@x.y"
-          },{
-            "user_name":"Anil.Uk.01",
-            "password":"X!5ca8537e",
-            "email":"anil.uk.01@x.y"
-          },{
-            "user_name":"Ellie.Uk.01",
-            "password":"X!9c761218",
-            "email":"ellie.uk.01@x.y"
-          },{
-            "user_name":"Rosalie.Uk.01",
-            "password":"X!17cd72ac",
-            "email":"rosalie.uk.01@x.y"
-          },{
-            "user_name":"Chris.Uk.01",
-            "password":"X!f0ccaafa",
-            "email":"chris.uk.01@x.y"
-          },{
-            "user_name":"Dennis.Uk.01",
-            "password":"X!dd43a5b7",
-            "email":"dennis.uk.01@x.y"
-          },{
-            "user_name":"Jane.Uk.01",
-            "password":"X!2b34edf3",
-            "email":"jane.uk.01@x.y"
-          },{
-            "user_name":"Emma.Uk.01",
-            "password":"X!e5e4adf6",
-            "email":"emma.uk.01@x.y"
-          },{
-            "user_name":"Sebastien.Uk.01",
-            "password":"X!7af4cefa",
-            "email":"sebastien.uk.01@x.y"
-          },{
-            "user_name":"Wim.Uk.01",
-            "password":"X!6d580c69",
-            "email":"wim.uk.01@x.y"
-          },{
-            "user_name":"Simon.Uk.01",
-            "password":"X!40a9ba1e",
-            "email":"simon.uk.01@x.y"
-          },{
-            "user_name":"Jean-paul.Uk.01",
-            "password":"X!8b46e410",
-            "email":"jean-paul.uk.01@x.y"
-          },{
-            "user_name":"Elise.Uk.01",
-            "password":"X!e1d1f443",
-            "email":"elise.uk.01@x.y"
-          },{
-            "user_name":"Eleanor.Uk.01",
-            "password":"X!da77ee0b",
-            "email":"eleanor.uk.01@x.y"
-          },{
             "user_name":"Robert.Us.01",
             "password":"X!39670561",
             "email":"robert.us.01@x.y"
@@ -268,6 +210,62 @@ Here are some simulated customer logins to test your App / OAuth flow (use the A
             "password":"X!3abbc8c2",
             "email":"eleanor.us.01@x.y"
           }
+            "user_name":"Susan.Uk.01",
+            "password":"X!a1bd94d9",
+            "email":"susan.uk.01@x.y"
+          },{
+            "user_name":"Anil.Uk.01",
+            "password":"X!5ca8537e",
+            "email":"anil.uk.01@x.y"
+          },{
+            "user_name":"Ellie.Uk.01",
+            "password":"X!9c761218",
+            "email":"ellie.uk.01@x.y"
+          },{
+            "user_name":"Rosalie.Uk.01",
+            "password":"X!17cd72ac",
+            "email":"rosalie.uk.01@x.y"
+          },{
+            "user_name":"Chris.Uk.01",
+            "password":"X!f0ccaafa",
+            "email":"chris.uk.01@x.y"
+          },{
+            "user_name":"Dennis.Uk.01",
+            "password":"X!dd43a5b7",
+            "email":"dennis.uk.01@x.y"
+          },{
+            "user_name":"Jane.Uk.01",
+            "password":"X!2b34edf3",
+            "email":"jane.uk.01@x.y"
+          },{
+            "user_name":"Emma.Uk.01",
+            "password":"X!e5e4adf6",
+            "email":"emma.uk.01@x.y"
+          },{
+            "user_name":"Sebastien.Uk.01",
+            "password":"X!7af4cefa",
+            "email":"sebastien.uk.01@x.y"
+          },{
+            "user_name":"Wim.Uk.01",
+            "password":"X!6d580c69",
+            "email":"wim.uk.01@x.y"
+          },{
+            "user_name":"Simon.Uk.01",
+            "password":"X!40a9ba1e",
+            "email":"simon.uk.01@x.y"
+          },{
+            "user_name":"Jean-paul.Uk.01",
+            "password":"X!8b46e410",
+            "email":"jean-paul.uk.01@x.y"
+          },{
+            "user_name":"Elise.Uk.01",
+            "password":"X!e1d1f443",
+            "email":"elise.uk.01@x.y"
+          },{
+            "user_name":"Eleanor.Uk.01",
+            "password":"X!da77ee0b",
+            "email":"eleanor.uk.01@x.y"
+          }
 
 ---
 **NOTE**
@@ -288,4 +286,4 @@ You can use this [application](https://sofisandbox.openbankproject.com) which al
  		
     Twitter: **[@OpenBankProject](https://twitter.com/openbankproject)**
 
-    Slack: [openbankproject.slack.com/](https://openbankproject.slack.com/) Please email or tweet us for access
+    Slack: [openbankproject.slack.com/](https://openbankproject.slack.com/) 
