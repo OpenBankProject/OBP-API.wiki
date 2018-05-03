@@ -152,10 +152,6 @@ During the OAuth login, the user of your app will be asked for a customer userna
 Here are some simulated customer logins to test your App / OAuth flow (use the API Explorer to see which banks they relate to): 
 
         {
-            "user_name":"Robert.Uk.01",
-            "password":"X!6acaf26f",
-            "email":"robert.uk.01@x.y"
-          },{
             "user_name":"Susan.Uk.01",
             "password":"X!a1bd94d9",
             "email":"susan.uk.01@x.y"
