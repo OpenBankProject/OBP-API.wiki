@@ -54,6 +54,11 @@ This OBP instance contains simulated customer related data.
 
 ## Search Warehouse examples
 
+# ElasticSearch Indexes
+Please use the following indexes
+
+		irb-declared-products,irb-revenues,irb-taxes,irb-markets,irb-charges,irb-contracts,irb-transactions,irb-individual-clients,irb-assets,irb-sme-transactions,irb-sme-contracts,irb-sme-client,bow-declared-products,bow-revenues,bow-taxes,bow-markets,bow-charges,bow-contracts,bow-transactions,bow-individual-clients,bow-assets,bow-sme-transactions,bow-sme-contracts,bow-sme-client
+
 ### Individuals (using OBP v2.0.0)
 
 * Get all customers' transactions: `https://bnpparibas-irb.openbankproject.com/obp/v2.0.0/search/warehouse/q=_index:irb-transactions`
