@@ -13,9 +13,26 @@ Shows separation of core banking system and OBP storage from the OBP API layer:
 
 See here for [OBP-API-Setup-for-Fault-Tolerance](https://github.com/OpenBankProject/OBP-API/wiki/OBP-API-Setup-for-Fault-Tolerance)
 
-### Gateway Deployment
+## Deployment Scenarios
 
-![](https://user-images.githubusercontent.com/485218/36485042-721ab1dc-171b-11e8-8078-888279393f7f.png)
+### Large Bank: Using Kafka and Remote Data
+
+![](https://user-images.githubusercontent.com/485218/39924375-c9a0fa98-5527-11e8-93e1-e2a8c404e877.png)
+
+
+### Medium Bank: Direct Connector to CBS / ESB
+
+![](https://user-images.githubusercontent.com/485218/39924376-c9d6ccb8-5527-11e8-8b7d-6b33bffce8a6.png)
+
+
+### Small Bank: Mapped Connector to RDBS Transaciton Store
+
+![](https://user-images.githubusercontent.com/485218/39924377-ca088fc8-5527-11e8-895f-d13461232f88.png)
+
+
+
+
+
 
 ### Transaction Request sequence diagram
 
