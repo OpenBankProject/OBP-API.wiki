@@ -47,7 +47,71 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 
 #### Customer logins
 
-During the OAuth login, the user of your app will be asked for a customer username/password.
+Developers can use the following logins to get access to dummy customer accounts and transactions.
+
+     {
+        "user_name":"Robert.Nl.01",
+        "password":"X!903ed8f3",
+        "email":"robert.nl.01@x.y"
+      },{
+        "user_name":"Susan.Nl.01",
+        "password":"X!34aa8de2",
+        "email":"susan.nl.01@x.y"
+      },{
+        "user_name":"Anil.Nl.01",
+        "password":"X!8d6a1699",
+        "email":"anil.nl.01@x.y"
+      },{
+        "user_name":"Ellie.Nl.01",
+        "password":"X!c9d97180",
+        "email":"ellie.nl.01@x.y"
+      },{
+        "user_name":"Rosalie.Nl.01",
+        "password":"X!c5e377db",
+        "email":"rosalie.nl.01@x.y"
+      },{
+        "user_name":"Chris.Nl.01",
+        "password":"X!911e202a",
+        "email":"chris.nl.01@x.y"
+      },{
+        "user_name":"Dennis.Nl.01",
+        "password":"X!725591de",
+        "email":"dennis.nl.01@x.y"
+      },{
+        "user_name":"Jane.Nl.01",
+        "password":"X!80ec9e40",
+        "email":"jane.nl.01@x.y"
+      },{
+        "user_name":"Emma.Nl.01",
+        "password":"X!8b0116a3",
+        "email":"emma.nl.01@x.y"
+      },{
+        "user_name":"Sebastien.Nl.01",
+        "password":"X!b6782c03",
+        "email":"sebastien.nl.01@x.y"
+      },{
+        "user_name":"Wim.Nl.01",
+        "password":"X!4d4e1740",
+        "email":"wim.nl.01@x.y"
+      },{
+        "user_name":"Simon.Nl.01",
+        "password":"X!5034d1bc",
+        "email":"simon.nl.01@x.y"
+      },{
+        "user_name":"Jean-paul.Nl.01",
+        "password":"X!8f547183",
+        "email":"jean-paul.nl.01@x.y"
+      },{
+        "user_name":"Elise.Nl.01",
+        "password":"X!99dc34d7",
+        "email":"elise.nl.01@x.y"
+      },{
+        "user_name":"Eleanor.Nl.01",
+        "password":"X!9aedf1b2",
+        "email":"eleanor.nl.01@x.y"
+      }
+
+
 
 Please ask a member of the Open Bank Project team for more logins if you require. You can use this [application](https://beyondbanking-sofit.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
