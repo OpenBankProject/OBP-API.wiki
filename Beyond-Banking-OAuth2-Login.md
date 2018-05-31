@@ -1,27 +1,27 @@
-## Introduction
+# Introduction
 OAuth 2 is an authorization framework that enables applications to obtain limited access to user accounts on an HTTP service, in this case any OBP REST call. It works by delegating user authentication to the service that hosts the user account, and authorizing third-party applications to access the user account. OAuth 2 provides authorization flows for web and desktop applications, and mobile devices.
 
-## OAuth2 Roles
+### OAuth2 Roles
 * Resource Owner
 * Client
 * Resource Server
 * Authorization Server
 
-## Resource Owner: User
+### Resource Owner: User
 The resource owner is the user who authorizes an application to access their account. The application's access to the user's account is limited to the "scope" of the authorization granted (e.g. openid).
 
-## Authorization Server: API
+### Authorization Server: API
 The authorization server verifies the identity of the user then issues access tokens to the application.
 E.g. [MITREid Connect](https://github.com/mitreid-connect/OpenID-Connect-Java-Spring-Server)
 
-## Resource Server: API
+### Resource Server: API
 The resource server hosts the protected user resources.
 E.g. [OP-API](https://github.com/OpenBankProject/OBP-API)
 
-## Client: Application
+### Client: Application
 The client is the application that wants to access the user's resource. In order to do that, it must be authorized by the user, and the authorization must be validated by the Authorization Server: API.
 
-## Authorization Grant
+### Authorization Grant
 OAuth 2 defines four grant types, each of which is useful in different cases:
 * **Authorization Code:** used with server-side Applications
 * **Implicit:** used with Mobile Apps or Web Applications (applications that run on the user's device)
@@ -30,11 +30,31 @@ OAuth 2 defines four grant types, each of which is useful in different cases:
 
 **OBP-API** supports at the moment only **Authorization Code**
 
+# Implementation
 
-# MITREid(Authorization Server): API
+## MITREid(Authorization Server): GUI
+
+### Step 1: Register a new client 
+At next page: https://beyondbanking-oauth2.openbankproject.com/manage/dev/dynreg
+
+Mandatory fields at Main tab:
+* Client name
+* Redirect URI(s)
+
+Mandatory fields at Access tab:
+* Scope
+* Grant Types
+
+
+## MITREid(Authorization Server): API
 ## Grant Type: Authorization Code
 ### Step 1: Authorization Code Link
-https://beyondbanking-oauth2.openbankproject.com/authorize?response_type=code&client_id=client&redirect_uri=https://beyondbanking.openbankproject.com/&scope=openid
+
+Using your favorite web browser request a URL like this one: https://beyondbanking-oauth2.openbankproject.com/authorize?response_type=code&client_id=client&redirect_uri=https://beyondbanking.openbankproject.com/&scope=openid.
+
+It is assumed that you are already logged at server https://beyondbanking-oauth2.openbankproject.com.
+
+If case you are NOT you will be redirected to this login page https://beyondbanking-oauth2.openbankproject.com/login.
 
 Here is an explanation of the link components:
 
@@ -75,8 +95,32 @@ If the authorization is valid, the API will send a response containing the acces
 }
 ```
 
-# OBP-API(Resource Server): API
-### Step 6: Configure OBP API to accept OAuth2 Login.
+## OBP-API(Resource Server): API
+
+### Step 6: Try a REST call using the header
+Using your favorite http client:
+
+GET /obp/v3.0.0/users/current
+
+Body
+
+Leave Empty!
+
+Headers:
+```
+Authorization: Bearer ACCESS_TOKEN
+```
+Here is it all together:
+
+GET /obp/v3.0.0/users/current HTTP/1.1 Host: localhost:8080 User-Agent: curl/7.47.0 Accept: / Authorization: Bearer "eyJraWQiOiJyc2ExIiwiYWxnIjoiUlMyNTYifQ.eyJzdWIiOiJhZG1pbiIsImF6cCI6ImNsaWVudCIsImlzcyI6Imh0dHA6XC9cL2xvY2FsaG9zdDo4MDgwXC9vcGVuaWQtY29ubmVjdC1zZXJ2ZXItd2ViYXBwXC8iLCJleHAiOjE1MTk1MDMxODAsImlhdCI6MTUxOTQ5OTU4MCwianRpIjoiMmFmZjNhNGMtZjY5Zi00ZWM1LWE2MzEtYWUzMGYyYzQ4MjZiIn0.NwlK2EJKutaybB4YyEhuwb231ZNkD-BEwhScadcWWn8PFftjVyjqjD5_BwSiWHHa_QaESNPdZugAnF4I2DxtXmpir_x2fB2ch888AzXw6CgTT482I16m1jpL-2iSlQk1D-ZW6fJ2Qemdi3x2V13Xgt9PBvk5CsUukJ8SSqTPbSNNER9Nq2dlS-qQfg61TzhPkuuXDlmCQ3b8QHgUf6UnCfee1jRaohHQoCvJJJubmUI3dY0Df1ynTodTTZm4J1TV6Wp6ZhsPkQVmdBAUsE5kIFqADaE179lldh86-97bVHGU5a4aTYRRKoTPDltt1NvY5XJrjLCgZH8AEW7mOHz9mw"
+
+CURL example:
+```
+curl -v -H 'Authorization: Bearer "eyJraWQiOiJyc2ExIiwiYWxnIjoiUlMyNTYifQ.eyJzdWIiOiJhZG1pbiIsImF6cCI6ImNsaWVudCIsImlzcyI6Imh0dHA6XC9cL2xvY2FsaG9zdDo4MDgwXC9vcGVuaWQtY29ubmVjdC1zZXJ2ZXItd2ViYXBwXC8iLCJleHAiOjE1MTk1MDMxODAsImlhdCI6MTUxOTQ5OTU4MCwianRpIjoiMmFmZjNhNGMtZjY5Zi00ZWM1LWE2MzEtYWUzMGYyYzQ4MjZiIn0.NwlK2EJKutaybB4YyEhuwb231ZNkD-BEwhScadcWWn8PFftjVyjqjD5_BwSiWHHa_QaESNPdZugAnF4I2DxtXmpir_x2fB2ch888AzXw6CgTT482I16m1jpL-2iSlQk1D-ZW6fJ2Qemdi3x2V13Xgt9PBvk5CsUukJ8SSqTPbSNNER9Nq2dlS-qQfg61TzhPkuuXDlmCQ3b8QHgUf6UnCfee1jRaohHQoCvJJJubmUI3dY0Df1ynTodTTZm4J1TV6Wp6ZhsPkQVmdBAUsE5kIFqADaE179lldh86-97bVHGU5a4aTYRRKoTPDltt1NvY5XJrjLCgZH8AEW7mOHz9mw" http://localhost:8080/obp/v3.0.0/users/current
+```
+
+### More information
+Configure OBP API to accept OAuth2 Login.
 ```
 # -- OAuth 2 --------------------------------------------------------------------
 # Enable/Disable OAuth 2 workflow at a server instance
@@ -107,25 +151,4 @@ Typical endpoint response of URL of Public server JWK set used for validating be
     }
   ]
 }
-```
-### Step 7: Try a REST call using the header
-Using your favorite http client:
-
-GET /obp/v3.0.0/users/current
-
-Body
-
-Leave Empty!
-
-Headers:
-```
-Authorization: Bearer ACCESS_TOKEN
-```
-Here is it all together:
-
-GET /obp/v3.0.0/users/current HTTP/1.1 Host: localhost:8080 User-Agent: curl/7.47.0 Accept: / Authorization: Bearer "eyJraWQiOiJyc2ExIiwiYWxnIjoiUlMyNTYifQ.eyJzdWIiOiJhZG1pbiIsImF6cCI6ImNsaWVudCIsImlzcyI6Imh0dHA6XC9cL2xvY2FsaG9zdDo4MDgwXC9vcGVuaWQtY29ubmVjdC1zZXJ2ZXItd2ViYXBwXC8iLCJleHAiOjE1MTk1MDMxODAsImlhdCI6MTUxOTQ5OTU4MCwianRpIjoiMmFmZjNhNGMtZjY5Zi00ZWM1LWE2MzEtYWUzMGYyYzQ4MjZiIn0.NwlK2EJKutaybB4YyEhuwb231ZNkD-BEwhScadcWWn8PFftjVyjqjD5_BwSiWHHa_QaESNPdZugAnF4I2DxtXmpir_x2fB2ch888AzXw6CgTT482I16m1jpL-2iSlQk1D-ZW6fJ2Qemdi3x2V13Xgt9PBvk5CsUukJ8SSqTPbSNNER9Nq2dlS-qQfg61TzhPkuuXDlmCQ3b8QHgUf6UnCfee1jRaohHQoCvJJJubmUI3dY0Df1ynTodTTZm4J1TV6Wp6ZhsPkQVmdBAUsE5kIFqADaE179lldh86-97bVHGU5a4aTYRRKoTPDltt1NvY5XJrjLCgZH8AEW7mOHz9mw"
-
-CURL example:
-```
-curl -v -H 'Authorization: Bearer "eyJraWQiOiJyc2ExIiwiYWxnIjoiUlMyNTYifQ.eyJzdWIiOiJhZG1pbiIsImF6cCI6ImNsaWVudCIsImlzcyI6Imh0dHA6XC9cL2xvY2FsaG9zdDo4MDgwXC9vcGVuaWQtY29ubmVjdC1zZXJ2ZXItd2ViYXBwXC8iLCJleHAiOjE1MTk1MDMxODAsImlhdCI6MTUxOTQ5OTU4MCwianRpIjoiMmFmZjNhNGMtZjY5Zi00ZWM1LWE2MzEtYWUzMGYyYzQ4MjZiIn0.NwlK2EJKutaybB4YyEhuwb231ZNkD-BEwhScadcWWn8PFftjVyjqjD5_BwSiWHHa_QaESNPdZugAnF4I2DxtXmpir_x2fB2ch888AzXw6CgTT482I16m1jpL-2iSlQk1D-ZW6fJ2Qemdi3x2V13Xgt9PBvk5CsUukJ8SSqTPbSNNER9Nq2dlS-qQfg61TzhPkuuXDlmCQ3b8QHgUf6UnCfee1jRaohHQoCvJJJubmUI3dY0Df1ynTodTTZm4J1TV6Wp6ZhsPkQVmdBAUsE5kIFqADaE179lldh86-97bVHGU5a4aTYRRKoTPDltt1NvY5XJrjLCgZH8AEW7mOHz9mw" http://localhost:8080/obp/v3.0.0/users/current
 ```
