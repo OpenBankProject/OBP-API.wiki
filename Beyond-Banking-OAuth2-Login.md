@@ -50,7 +50,7 @@ Mandatory fields at Access tab:
 ## Grant Type: Authorization Code
 ### Step 1: Authorization Code Link
 
-Using your favorite web browser request a URL like this one: https://beyondbanking-oauth2.openbankproject.com/authorize?response_type=code&client_id=client&redirect_uri=https://beyondbanking.openbankproject.com/&scope=openid.
+Using your favorite web browser request a URL like this one: https://beyondbanking-oauth2.openbankproject.com/authorize?response_type=code&client_id=client&redirect_uri=https://YOUR-APPLICATION.com/&scope=openid/&scope=openid.
 
 It is assumed that you are already logged at server https://beyondbanking-oauth2.openbankproject.com.
 
@@ -70,10 +70,10 @@ Here is an explanation of the link components:
 ### Step 3: Application Receives Authorization Code
 If the user clicks "Authorize Application", the service redirects the user-agent to the application redirect URI, which was specified during the client registration, along with an authorization code. 
 
-https://beyondbanking-oauth2.openbankproject.com/?code=AUTHORIZATION_CODE
+https://YOUR-APPLICATION.com/&scope=openid/?code=AUTHORIZATION_CODE
 
 The redirect would look something like this:
-https://beyondbanking.openbankproject.com/?code=h7jSgP
+https://YOUR-APPLICATION.com/&scope=openid/?code=h7jSgP
 
 ### Step 4: Application Requests Access Token
 The application requests an access token from the API, by passing the authorization code along with authentication details, including the client secret, to the API token endpoint.
