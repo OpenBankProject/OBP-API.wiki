@@ -54,7 +54,7 @@ Using your favorite web browser request a URL like this one: https://beyondbanki
 
 It is assumed that you are already logged at server https://beyondbanking-oauth2.openbankproject.com.
 
-If case you are NOT you will be redirected to this login page https://beyondbanking-oauth2.openbankproject.com/login.
+In case you are NOT you will be redirected to this login page https://beyondbanking-oauth2.openbankproject.com/login. Please note that user credentials are the same as at instance: [Beyond Banking](https://beyondbanking.openbankproject.com/)
 
 Here is an explanation of the link components:
 
