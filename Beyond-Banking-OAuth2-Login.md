@@ -16,7 +16,7 @@ E.g. [MITREid Connect](https://github.com/mitreid-connect/OpenID-Connect-Java-Sp
 
 ### Resource Server: API
 The resource server hosts the protected user resources.
-E.g. [OP-API](https://github.com/OpenBankProject/OBP-API)
+E.g. [OBP-API](https://github.com/OpenBankProject/OBP-API)
 
 ### Client: Application
 The client is the application that wants to access the user's resource. In order to do that, it must be authorized by the user, and the authorization must be validated by the Authorization Server: API.
