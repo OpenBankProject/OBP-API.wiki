@@ -34,7 +34,7 @@ OAuth 2 defines four grant types, each of which is useful in different cases:
 
 ## MITREid (Authorization Server): GUI
 
-### Step 1: Register a new client 
+### Step 1: Register a new client (aka application or consumer)
 At next page: https://beyondbanking-oauth2.openbankproject.com/manage/dev/dynreg
 
 Mandatory fields at Main tab:
