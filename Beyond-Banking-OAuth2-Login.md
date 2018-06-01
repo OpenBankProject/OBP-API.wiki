@@ -65,7 +65,7 @@ Here is an explanation of the link components:
 * scope=**openid**: specifies the level of access that the application is requesting
 
 ### Step 2: User Authorizes Application
-![screenshot from 2018-02-24 21-20-09](https://user-images.githubusercontent.com/29032407/38407345-5e2415c6-3979-11e8-9556-eb34c0fb78e6.png)
+![screenshot from 2018-02-24 21-20-09](https://user-images.githubusercontent.com/29032407/40834253-9934e94a-6590-11e8-908d-ff76424f221e.png)
 
 ### Step 3: Application Receives Authorization Code
 If the user clicks "Authorize Application", the service redirects the user-agent to the application redirect URI, which was specified during the client registration, along with an authorization code. 
