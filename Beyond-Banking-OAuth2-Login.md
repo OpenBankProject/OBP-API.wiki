@@ -30,9 +30,9 @@ OAuth 2 defines four grant types, each of which is useful in different cases:
 
 **OBP-API** supports at the moment only **Authorization Code**
 
-# Implementation
+# Usage
 
-## MITREid(Authorization Server): GUI
+## MITREid (Authorization Server): GUI
 
 ### Step 1: Register a new client 
 At next page: https://beyondbanking-oauth2.openbankproject.com/manage/dev/dynreg
@@ -46,7 +46,7 @@ Mandatory fields at Access tab:
 * Grant Types
 
 
-## MITREid(Authorization Server): API
+## MITREid (Authorization Server): API
 ## Grant Type: Authorization Code
 ### Step 1: Authorization Code Link
 
