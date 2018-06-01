@@ -50,7 +50,7 @@ Mandatory fields at Access tab:
 ## Grant Type: Authorization Code
 ### Step 1: Authorization Code Link
 
-Using your favorite web browser request a URL like this one: https://beyondbanking-oauth2.openbankproject.com/authorize?response_type=code&client_id=client&redirect_uri=https://YOUR-APPLICATION.com/&scope=openid/&scope=openid.
+Using your favorite web browser request a URL like this one: https://beyondbanking-oauth2.openbankproject.com/authorize?response_type=code&client_id=client&redirect_uri=https://YOUR-APPLICATION.com/&scope=openid
 
 It is assumed that you are already logged at server https://beyondbanking-oauth2.openbankproject.com.
 
