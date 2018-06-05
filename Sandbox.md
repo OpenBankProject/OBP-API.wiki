@@ -283,67 +283,7 @@ Here are some simulated customer logins to test your App / OAuth flow (use the A
 
 Users on INV Bank:
 
-        {
-            "user_name":"Robert.Uk.01",
-            "password":"X!6acaf26f",
-            "email":"robert.uk.01@x.y"
-          },{
-            "user_name":"Susan.Uk.01",
-            "password":"X!a1bd94d9",
-            "email":"susan.uk.01@x.y"
-          },{
-            "user_name":"Anil.Uk.01",
-            "password":"X!5ca8537e",
-            "email":"anil.uk.01@x.y"
-          },{
-            "user_name":"Ellie.Uk.01",
-            "password":"X!9c761218",
-            "email":"ellie.uk.01@x.y"
-          },{
-            "user_name":"Rosalie.Uk.01",
-            "password":"X!17cd72ac",
-            "email":"rosalie.uk.01@x.y"
-          },{
-            "user_name":"Chris.Uk.01",
-            "password":"X!f0ccaafa",
-            "email":"chris.uk.01@x.y"
-          },{
-            "user_name":"Dennis.Uk.01",
-            "password":"X!dd43a5b7",
-            "email":"dennis.uk.01@x.y"
-          },{
-            "user_name":"Jane.Uk.01",
-            "password":"X!2b34edf3",
-            "email":"jane.uk.01@x.y"
-          },{
-            "user_name":"Emma.Uk.01",
-            "password":"X!e5e4adf6",
-            "email":"emma.uk.01@x.y"
-          },{
-            "user_name":"Sebastien.Uk.01",
-            "password":"X!7af4cefa",
-            "email":"sebastien.uk.01@x.y"
-          },{
-            "user_name":"Wim.Uk.01",
-            "password":"X!6d580c69",
-            "email":"wim.uk.01@x.y"
-          },{
-            "user_name":"Simon.Uk.01",
-            "password":"X!40a9ba1e",
-            "email":"simon.uk.01@x.y"
-          },{
-            "user_name":"Jean-paul.Uk.01",
-            "password":"X!8b46e410",
-            "email":"jean-paul.uk.01@x.y"
-          },{
-            "user_name":"Elise.Uk.01",
-            "password":"X!e1d1f443",
-            "email":"elise.uk.01@x.y"
-          },{
-            "user_name":"Eleanor.Uk.01",
-            "password":"X!da77ee0b",
-            "email":"eleanor.uk.01@x.y"
-          },{
+           {
             "user_name":"Robert.Us.01",
             "password":"X!39670561",
             "email":"robert.us.01@x.y"
