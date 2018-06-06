@@ -45,6 +45,35 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 
 * For the latest version **(recommended)** [see 3.0.0](https://beyondbanking-explorer.openbankproject.com/?version=3.0.0&list-all-banks=false&core=&psd2=&obwg=&ignoredefcat=true)
 
+#### Power Users
+The following are power user accounts on the sandbox which have the following entitlements
+
+	CanCreateAccount
+	CanCreateCardsForBank
+	CanCreateConsumer
+	CanCreateAtmAtAnyBank
+	CanCreateBank
+	CanCreateBranchAtAnyBank
+	CanCreateCustomerAtAnyBank
+	CanCreateFxRateAtAnyBank
+	CanCreateProductAtAnyBank
+	CanCreateUserCustomerLinkAtAnyBank
+	CanUseFirehoseAtAnyBank
+ 
+       {
+        "user_name":"Power User 1",
+        "password":"X!79877201a",
+        "email":"poweruser1@example.com"
+       }, {
+        "user_name":"Power User 2",
+        "password":"X!79877201b",
+        "email":"poweruser2@example.com"
+       }, {
+        "user_name":"Power User 3",
+        "password":"X!79877201c",
+        "email":"poweruser3@example.com"
+       }
+
 #### Customer logins
 
 Developers can use the following logins to get access to dummy customer accounts and transactions.
