@@ -31,24 +31,19 @@ OAuth 2 defines four grant types, each of which is useful in different cases:
 **OBP-API** supports at the moment only **Authorization Code**
 
 # Usage
+## OBP-API(Resource Server): GUI
+### Step 1: Get your App key
 
-## MITREid (Authorization Server): GUI
+[Sign up](https://beyondbanking.openbankproject.com/user_mgt/sign_up) or [login](https://beyondbanking.openbankproject.com/user_mgt/login) as a developer
 
-### Step 1: Register a new client (aka application or consumer)
-At next page: https://beyondbanking-oauth2.openbankproject.com/manage/dev/dynreg
+Register your App key [HERE](https://beyondbanking.openbankproject.com/consumer-registration)
 
-Mandatory fields at Main tab:
-* Client name
-* Redirect URI(s)
-
-Mandatory fields at Access tab:
-* Scope
-* Grant Types
+Copy and paste the CONSUMER_KEY, CONSUMER_SECRET and REDIRECT_URL for the subsequent steps below.
 
 
 ## MITREid (Authorization Server): API
 ## Grant Type: Authorization Code
-### Step 1: Authorization Code Link
+### Step 2: Authorization Code Link
 
 Using your favorite web browser request a URL like this one: https://beyondbanking-oauth2.openbankproject.com/authorize?response_type=code&client_id=client&redirect_uri=https://YOUR-APPLICATION.com/&scope=openid
 
@@ -64,10 +59,10 @@ Here is an explanation of the link components:
 * response_type=**code**: specifies that your application is requesting an authorization code grant
 * scope=**openid**: specifies the level of access that the application is requesting
 
-### Step 2: User Authorizes Application
+### Step 3: User Authorizes Application
 ![screenshot from 2018-02-24 21-20-09](https://user-images.githubusercontent.com/29032407/40834253-9934e94a-6590-11e8-908d-ff76424f221e.png)
 
-### Step 3: Application Receives Authorization Code
+### Step : Application Receives Authorization Code
 If the user clicks "Authorize Application", the service redirects the user-agent to the application redirect URI, which was specified during the client registration, along with an authorization code. 
 
 https://YOUR-APPLICATION.com/&scope=openid/?code=AUTHORIZATION_CODE
@@ -75,7 +70,7 @@ https://YOUR-APPLICATION.com/&scope=openid/?code=AUTHORIZATION_CODE
 The redirect would look something like this:
 https://YOUR-APPLICATION.com/&scope=openid/?code=h7jSgP
 
-### Step 4: Application Requests Access Token
+### Step 5: Application Requests Access Token
 The application requests an access token from the API, by passing the authorization code along with authentication details, including the client secret, to the API token endpoint.
 
 https://beyondbanking-oauth2.openbankproject.com/token?client_id=CLIENT_ID&client_secret=CLIENT_SECRET&grant_type=authorization_code&code=AUTHORIZATION_CODE&redirect_uri=CALLBACK_URL
@@ -83,7 +78,7 @@ https://beyondbanking-oauth2.openbankproject.com/token?client_id=CLIENT_ID&clien
 E.g. :
 curl -i -X POST "https://beyondbanking-oauth2.openbankproject.com/token?client_id=e7f275a4-d19f-4acd-a1a4-0b94d958f5bf&client_secret=AKJEpsbHIp2vxy6G9hT5KCX81tqZsI-Q-Q8dVeR-j9I6JtvFAvNck6tjW7ML0EjOEKDbRqQoj0rqOWMZzY0LdvI&grant_type=authorization_code&code=h7jSgP&redirect_uri=https://beyondbanking.openbankproject.com/"
 
-### Step 5: Application Receives Access Token
+### Step 6: Application Receives Access Token
 If the authorization is valid, the API will send a response containing the access token to the application. The entire response will look something like this:
 ```
 {
@@ -97,7 +92,7 @@ If the authorization is valid, the API will send a response containing the acces
 
 ## OBP-API(Resource Server): API
 
-### Step 6: Try a REST call using the header
+### Step 7: Try a REST call using the header
 Using your favorite http client:
 
 GET /obp/v3.0.0/users/current
