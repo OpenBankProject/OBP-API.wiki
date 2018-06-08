@@ -43,7 +43,7 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 #### Recorded webinar - Get Started with OBP API
 * Watch the following recorded webinar to see how you can register as a developer on the sandbox, get API keys, authenticate using Direct Login and OAuth 2.0.
 
-[![Watch the video](https://static.openbankproject.com/images/OBP_full_stack_web.png)](https://static.openbankproject.com/beyondbanking/recorded_webinar_beyondbanking_mulugeta.mp4)
+[![Watch the video](https://static.openbankproject.com/images/OBP_full_stack_web_play_button.png)](https://static.openbankproject.com/beyondbanking/recorded_webinar_beyondbanking_mulugeta.mp4)
 
 
 #### API documentation
