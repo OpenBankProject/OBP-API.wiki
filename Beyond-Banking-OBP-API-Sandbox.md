@@ -61,15 +61,15 @@ The following are power user accounts on the sandbox which have the following en
 	CanUseFirehoseAtAnyBank
  
        {
-        "user_name":"Power User 1",
+        "user_name":"poweruser1",
         "password":"X!79877201a",
         "email":"poweruser1@example.com"
        }, {
-        "user_name":"Power User 2",
+        "user_name":"poweruser2",
         "password":"X!79877201b",
         "email":"poweruser2@example.com"
        }, {
-        "user_name":"Power User 3",
+        "user_name":"poweruser3",
         "password":"X!79877201c",
         "email":"poweruser3@example.com"
        }
