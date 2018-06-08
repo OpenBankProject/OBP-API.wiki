@@ -59,6 +59,7 @@ The following are power user accounts on the sandbox which have the following en
 	CanCreateProductAtAnyBank
 	CanCreateUserCustomerLinkAtAnyBank
 	CanUseFirehoseAtAnyBank
+        CanCreateAnyTransactionRequest
  
        {
         "user_name":"poweruser1",
