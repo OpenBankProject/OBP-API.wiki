@@ -40,6 +40,11 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
  
 **Note**: Many examples in the docs / SDKs use the general OBP sandbox domain. Make sure you use the correct domain in all calls i.e. ***beyondbanking.openbankproject.com*** !
 
+#### Recorded webinar - On Open Bank Project API and Sandbox
+* Watch this recorded webinar to learn about Open Bank Project, OBP API and the beyondbanking sandbox
+[![Watch the video](https://static.openbankproject.com/images/OBP_full_stack_web_play_button.png)](https://static.openbankproject.com/beyondbanking/beyondbanking_apis_webinar_simon.mp4)
+
+
 #### Recorded webinar - Get Started with OBP API
 * Watch the following recorded webinar to see how you can register as a developer on the sandbox, get API keys, authenticate using Direct Login and OAuth 2.0.
 
