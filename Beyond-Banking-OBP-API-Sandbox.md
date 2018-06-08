@@ -48,8 +48,9 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 #### Power Users
 The following are power user accounts on the sandbox which have the following entitlements
 
-	CanCreateAccount
-	CanCreateCardsForBank
+	CanCreateAccount (for banks bb.03.uk.uk, bb.03.nl.nl, bb.03.nlbb.nlbb)
+	CanCreateCardsForBank (for banks bb.03.uk.uk, bb.03.nl.nl, bb.03.nlbb.nlbb)
+        CanCreateAnyTransactionRequest (for banks bb.03.uk.uk, bb.03.nl.nl, bb.03.nlbb.nlbb)
 	CanCreateConsumer
 	CanCreateAtmAtAnyBank
 	CanCreateBank
@@ -59,7 +60,7 @@ The following are power user accounts on the sandbox which have the following en
 	CanCreateProductAtAnyBank
 	CanCreateUserCustomerLinkAtAnyBank
 	CanUseFirehoseAtAnyBank
-        CanCreateAnyTransactionRequest
+        
  
        {
         "user_name":"poweruser1",
