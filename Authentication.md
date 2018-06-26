@@ -13,7 +13,7 @@ For more information, see [OAuth client / SDKS](https://github.com/OpenBankProje
 ### 2) OAuth 2 + Open ID connect using an external server 
 OAuth 2 is a *framework* which Open ID connect builds upon.
 
-This mode is experimental and requires an external OAuth2 + Open ID Connect server such as [Mitreid](https://mitreid.org/) the source code of which is [here](https://github.com/mitreid-connect/OpenID-Connect-Java-Spring-Server). 
+OBP API supports OAuth2 + Open ID Connect using an external server such as [Mitreid](https://mitreid.org/) the source code of which is [here](https://github.com/mitreid-connect/OpenID-Connect-Java-Spring-Server). 
 
 ### 3) Direct Login.
 Direct Login is a protocol for use in innovation and trusted environments.
