@@ -26,6 +26,6 @@ See here for [OBP-API-Setup-for-Fault-Tolerance](https://github.com/OpenBankProj
 
 
 
-![Sequence Diagrams have moved here](https://github.com/OpenBankProject/OBP-API/wiki/OBP-Sequence-Diagrams)
+[Sequence Diagrams have moved here](https://github.com/OpenBankProject/OBP-API/wiki/OBP-Sequence-Diagrams)
 
 
