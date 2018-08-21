@@ -14,6 +14,8 @@ Welcome to the OBP-API wiki!
 
 * [Security links](https://github.com/OpenBankProject/OBP-API/wiki/Security)
 
+* [Licences / Legal](https://github.com/OpenBankProject/OBP-API/wiki/OBP-Licences)
+
 #### Application registration
 OBP protected resources use OAuth. You can use one of our sandboxes [(register here)](https://apisandbox.openbankproject.com/consumer-registration) to test.
 You will get a consumer key and consumer secret for the calls requiring OAuth authentication.
