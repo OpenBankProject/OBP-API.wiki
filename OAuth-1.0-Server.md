@@ -131,7 +131,7 @@ If you want to use a OAuth library to handle the OAuth process for your applicat
 * PHP: 
   * [OAuth Consumer And Server Library](https://code.google.com/p/oauth-php/)
 * Scala: 
-  * [Dispatch](http://dispatch.databinder.net/Dispatch.html)
+  * [Dispatch](https://dispatchhttp.org/Dispatch.html)
 
 * OBP SDKs / examples of client code with OAuth:
   * [OBP SDKs](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
