@@ -64,7 +64,7 @@ curl -X "POST" "https://abc.openbankproject.com/my/logins/direct" \
 ```
 
 #### Get Accounts ABC Bank
-````
+```
 curl "https://abc.openbankproject.com/obp/v3.0.0/my/accounts" \
      -H 'Cookie: JSESSIONID=17ndfpl0wl8eu564gy3a2i6yb' \
      -H 'Authorization: DirectLogin token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyIiOiIifQ.tsQ4uvy9nrNGVUnbSuS_FxSdEObcY-LDYgvGlrgCMxg"' \
