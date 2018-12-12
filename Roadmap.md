@@ -1,1 +1,1 @@
-Our road map is [here](http://www.openbankproject.com/roadmap)
+Our road map is [here](https://github.com/OpenBankProject/OBP-API/blob/develop/roadmap.md)
