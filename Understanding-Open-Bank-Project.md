@@ -1,9 +1,10 @@
 Open Bank Project (OBP) is made up of several tools
 
+- OBP API ([demo](https://apisandbox.openbankproject.com/), [code](https://github.com/OpenBankProject/OBP-API))
+    - The core product, provides a RESTFUL Open Banking implementation
+
 - API Explorer ([demo](https://apiexplorersandbox.openbankproject.com/), [code](https://github.com/OpenBankProject/API-Explorer))
     - The complete OBP API reference 
-- OBP API ([demo](https://apisandbox.openbankproject.com/), [code](https://github.com/OpenBankProject/OBP-API))
-    - The core product, provides a RESTFUL Open Banking implementation  
 
 - OBP API-Manager ([demo](https://apimanagersandbox.openbankproject.com/), [code](https://github.com/OpenBankProject/API-Manager))
     - Use case: For banks to manage access to their OBP API instance e.g. permissions, access. It sends authenticated ajax requests to OBP API instances to change permissions etc
