@@ -1,4 +1,4 @@
-Open Banking Project (OBP) is made up of several tools
+Open Bank Project (OBP) is made up of several tools
 
 - API Explorer ([demo](https://apiexplorersandbox.openbankproject.com/), [code](https://github.com/OpenBankProject/API-Explorer))
     - The complete OBP API reference 
