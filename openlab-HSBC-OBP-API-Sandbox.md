@@ -1,10 +1,10 @@
 #### Hello!
 
-This is a special page for the **Openlab HSBC** OBP API sandbox.
+This is a special page for the **openlab HSBC** OBP API sandbox.
 
 #### TL;DR 
 
-Go here: [OpenLab HSBC](https://openlab.openbankproject.com/)   
+Go here: [openlab HSBC](https://openlab.openbankproject.com/)   
 
 
 #### Status
