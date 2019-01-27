@@ -24,15 +24,15 @@ Login with the credentials below or more examples below
  
     username / password : robert.uk.29@example.com / d9c663
 
-4) The stable and draft APIs endpoints:
+4) The latest (at 27 Jan 2019) STABLE and DRAFT APIs endpoints are:
 
-https://apisandbox.openbankproject.com/obp/v1.4.0
+https://apisandbox.openbankproject.com/obp/v2.2.0
 
-https://apisandbox.openbankproject.com/obp/v2.0.0
+https://apisandbox.openbankproject.com/obp/v3.1.0
 
 5) Questions:
 
-Join our slack channel via this link: http://bit.ly/obpslack1
+Join our slack channel via this link: https://slack.openbankproject.com/
 
 
 Now,
