@@ -55,15 +55,14 @@ You can also authenticate using your Google account and the Google OAuth 2 serve
 #### Power Users
 The following are power user accounts on the sandbox which have the following entitlements
 
-	Coming soon.
-
-#### Customer logins
-
-Power Users : already have roles
 {
  "user_name":"powerUser1",
  "password":"X!b3726b94",
+ "email":"robert.hk.02@x.y"
+ 
 }
+
+#### Customer logins
 
 Developers can use the following logins to get access to dummy customer accounts and transactions.
 
