@@ -59,6 +59,12 @@ The following are power user accounts on the sandbox which have the following en
 
 #### Customer logins
 
+Power Users : already have roles
+{
+ "user_name":"powerUser1",
+ "password":"X!b3726b94",
+}
+
 Developers can use the following logins to get access to dummy customer accounts and transactions.
 
     {
