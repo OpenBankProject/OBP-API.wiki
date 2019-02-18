@@ -56,11 +56,6 @@ You can also authenticate using your Google account and the Google OAuth 2 serve
 The following are power user accounts on the sandbox which have the following entitlements
 
     {
-      "user_name":"powerUser1",
-      "password":"X!b3726b94",
-      "email":"robert.hk.04@x.y"
-    },
-    {
       "user_name": "super.user.1",
       "password": "X!16a99a4e",
       "email": "super.user.1@x.y"
