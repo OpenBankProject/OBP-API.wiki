@@ -187,6 +187,86 @@ Developers can use the following logins to get access to dummy customer accounts
     }
 
 
+
+        {
+          "user_name":"Robert.Hk.02",
+          "password":"X!f18356c1",
+          "email":"robert.hk.02@x.y"
+        },
+        {
+          "user_name":"Susan.Hk.02",
+          "password":"X!c8b90e6d",
+          "email":"susan.hk.02@x.y"
+        },
+        {
+          "user_name":"Anil.Hk.02",
+          "password":"X!f1719d8d",
+          "email":"anil.hk.02@x.y"
+        },
+        {
+          "user_name":"Ellie.Hk.02",
+          "password":"X!8b678fa4",
+          "email":"ellie.hk.02@x.y"
+        },
+        {
+          "user_name":"Rosalie.Hk.02",
+          "password":"X!ad3b892b",
+          "email":"rosalie.hk.02@x.y"
+        },
+        {
+          "user_name":"Chris.Hk.02",
+          "password":"X!19dbee82",
+          "email":"chris.hk.02@x.y"
+        },
+        {
+          "user_name":"Dennis.Hk.02",
+          "password":"X!d0f8e48f",
+          "email":"dennis.hk.02@x.y"
+        },
+        {
+          "user_name":"Jane.Hk.02",
+          "password":"X!19f23462",
+          "email":"jane.hk.02@x.y"
+        },
+        {
+          "user_name":"Emma.Hk.02",
+          "password":"X!239fb376",
+          "email":"emma.hk.02@x.y"
+        },
+        {
+          "user_name":"Sebastien.Hk.02",
+          "password":"X!d9d2ab4c",
+          "email":"sebastien.hk.02@x.y"
+        },
+        {
+          "user_name":"Wim.Hk.02",
+          "password":"X!6cfee3ce",
+          "email":"wim.hk.02@x.y"
+        },
+        {
+          "user_name":"Simon.Hk.02",
+          "password":"X!d889ded0",
+          "email":"simon.hk.02@x.y"
+        },
+        {
+          "user_name":"Jean-paul.Hk.02",
+          "password":"X!a086d920",
+          "email":"jean-paul.hk.02@x.y"
+        },
+        {
+          "user_name":"Elise.Hk.02",
+          "password":"X!c123ecc1",
+          "email":"elise.hk.02@x.y"
+        },
+        {
+          "user_name":"Eleanor.Hk.02",
+          "password":"X!9c9893e7",
+          "email":"eleanor.hk.02@x.y"
+        }
+
+
+
+
 Please ask a member of the Open Bank Project team for more logins if you require. You can use this [application](https://openlab-sofit.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
 
