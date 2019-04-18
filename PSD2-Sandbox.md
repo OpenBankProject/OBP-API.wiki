@@ -1,6 +1,6 @@
 #### Hello!
 
-This is a special page for the **PSD2** OBP API sandbox. See [www.PSD2.it](http://www.psd2.it/) for some background information.
+This is a special page for the **PSD2** OBP API sandbox. See [https://psd2-api.openbankproject.com/](https://psd2-api.openbankproject.com/) for some background information.
 
 If you have any questions, please ask us! Contact details are at the bottom of this page. 
 
