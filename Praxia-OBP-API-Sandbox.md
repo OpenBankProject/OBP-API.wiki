@@ -56,82 +56,81 @@ The following are power user accounts on the sandbox which have the following en
 #### Customer logins
 
 Developers can use the following logins to get access to dummy customer accounts and transactions.
-
     {
-      "user_name":"Fotis.Praxia.0001",
-      "password":"X!ea299c5a",
-      "email":"fotis.praxia.0001@x.y"
+      "user_name":"Fotis.Praxia.0002",
+      "password":"X!3257eadd",
+      "email":"fotis.praxia.0002@x.y"
     },
     {
-      "user_name":"Vasiliki.Praxia.0001",
-      "password":"X!1eef777e",
-      "email":"vasiliki.praxia.0001@x.y"
+      "user_name":"Vasiliki.Praxia.0002",
+      "password":"X!ca53d398",
+      "email":"vasiliki.praxia.0002@x.y"
     },
     {
-      "user_name":"Nikos.Praxia.0001",
-      "password":"X!7ce74cfa",
-      "email":"nikos.praxia.0001@x.y"
+      "user_name":"Nikos.Praxia.0002",
+      "password":"X!2e7c5c72",
+      "email":"nikos.praxia.0002@x.y"
     },
     {
-      "user_name":"Aggeliki.Praxia.0001",
-      "password":"X!b35c7066",
-      "email":"aggeliki.praxia.0001@x.y"
+      "user_name":"Aggeliki.Praxia.0002",
+      "password":"X!5cc4f94c",
+      "email":"aggeliki.praxia.0002@x.y"
     },
     {
-      "user_name":"Barbra.Praxia.0001",
-      "password":"X!8465b454",
-      "email":"barbra.praxia.0001@x.y"
+      "user_name":"Barbra.Praxia.0002",
+      "password":"X!535a3929",
+      "email":"barbra.praxia.0002@x.y"
     },
     {
-      "user_name":"Christos.Praxia.0001",
-      "password":"X!c57b6b0e",
-      "email":"christos.praxia.0001@x.y"
+      "user_name":"Christos.Praxia.0002",
+      "password":"X!e8c6fa1c",
+      "email":"christos.praxia.0002@x.y"
     },
     {
-      "user_name":"Denes.Praxia.0001",
-      "password":"X!86135cc0",
-      "email":"denes.praxia.0001@x.y"
+      "user_name":"Denes.Praxia.0002",
+      "password":"X!1bc17308",
+      "email":"denes.praxia.0002@x.y"
     },
     {
-      "user_name":"Filippa.Praxia.0001",
-      "password":"X!401feeb0",
-      "email":"filippa.praxia.0001@x.y"
+      "user_name":"Filippa.Praxia.0002",
+      "password":"X!6bf676c4",
+      "email":"filippa.praxia.0002@x.y"
     },
     {
-      "user_name":"Angelique.Praxia.0001",
-      "password":"X!c9f970e1",
-      "email":"angelique.praxia.0001@x.y"
+      "user_name":"Angelique.Praxia.0002",
+      "password":"X!f39128f2",
+      "email":"angelique.praxia.0002@x.y"
     },
     {
-      "user_name":"Aesop.Praxia.0001",
-      "password":"X!1183c289",
-      "email":"aesop.praxia.0001@x.y"
+      "user_name":"Aesop.Praxia.0002",
+      "password":"X!200a4576",
+      "email":"aesop.praxia.0002@x.y"
     },
     {
-      "user_name":"Pericles.Praxia.0001",
-      "password":"X!c07718dd",
-      "email":"pericles.praxia.0001@x.y"
+      "user_name":"Pericles.Praxia.0002",
+      "password":"X!7616ca80",
+      "email":"pericles.praxia.0002@x.y"
     },
     {
-      "user_name":"Simon.Praxia.0001",
-      "password":"X!7b5204d2",
-      "email":"simon.praxia.0001@x.y"
+      "user_name":"Simon.Praxia.0002",
+      "password":"X!bfbc1da8",
+      "email":"simon.praxia.0002@x.y"
     },
     {
-      "user_name":"George.Praxia.0001",
-      "password":"X!44f7e26b",
-      "email":"george.praxia.0001@x.y"
+      "user_name":"George.Praxia.0002",
+      "password":"X!4c06165c",
+      "email":"george.praxia.0002@x.y"
     },
     {
-      "user_name":"Elias.Praxia.0001",
-      "password":"X!7b14b2f0",
-      "email":"elias.praxia.0001@x.y"
+      "user_name":"Elias.Praxia.0002",
+      "password":"X!c5ea3f66",
+      "email":"elias.praxia.0002@x.y"
     },
     {
-      "user_name":"Eleanor.Praxia.0001",
-      "password":"X!00a45a13",
-      "email":"eleanor.praxia.0001@x.y"
-    }   
+      "user_name":"Eleanor.Praxia.0002",
+      "password":"X!71c726f7",
+      "email":"eleanor.praxia.0002@x.y"
+    } 
 
 
 Please ask a member of the Open Bank Project team for more logins if you require. You can use this [application](https://praxia-sofit.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
