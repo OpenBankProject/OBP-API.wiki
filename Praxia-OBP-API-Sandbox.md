@@ -56,6 +56,8 @@ The following are power user accounts on the sandbox which have the following en
 #### Customer logins
 
 Developers can use the following logins to get access to dummy customer accounts and transactions.
+
+
     {
       "user_name":"Fotis.Praxia.0002",
       "password":"X!3257eadd",
