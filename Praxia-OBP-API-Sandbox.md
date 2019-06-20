@@ -32,7 +32,7 @@ You will need to register your application [here](https://praxia.openbankproject
 
 #### Direct Login and OAuth
 
-The recommended way to authenticate during the hackathon context is to use [**Direct Login**](https://praxia-explorer.openbankproject.com/glossary#Direct-Login).
+The easiest way to authenticate is to use [**Direct Login**](https://praxia-explorer.openbankproject.com/glossary#Direct-Login).
 
 To use OAuth1 we recommend you use (and fork) one of our [**OAuth Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
 
@@ -49,8 +49,6 @@ You can also authenticate using your Google account and the Google OAuth 2 serve
 
 * For the latest version **(recommended)** [see 3.1.0](https://praxia-explorer.openbankproject.com/?version=3.1.0&list-all-banks=false&core=&psd2=&obwg=&ignoredefcat=true)
 
-#### Power Users
-The following are power user accounts on the sandbox which have the following entitlements
 
 
 #### Customer logins
