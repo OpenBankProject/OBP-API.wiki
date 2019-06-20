@@ -4,7 +4,7 @@ This is a special page for the **Praxia** OBP API sandbox.
 
 #### TL;DR 
 
-Go here: [Praxia API Sandbox](https://praxia.openbankproject.com/)   
+Go here: [Praxia Bank API Sandbox](https://praxia.openbankproject.com/)   
 
 
 #### Overview
