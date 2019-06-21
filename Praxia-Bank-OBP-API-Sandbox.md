@@ -1,6 +1,6 @@
 #### Hello!
 
-This is a special page for the **Praxia** OBP API sandbox.
+This is a special page for the **Praxia Bank** Open API Sandbox.
 
 #### TL;DR 
 
@@ -8,16 +8,16 @@ Go here: [Praxia Bank API Sandbox](https://praxia.openbankproject.com/)
 
 
 #### Overview
-Open Bank Project is an open source API for banks that provides a RESTful interface for developers to build customer facing applications without needing to code for each bank or account type differently. You can use it as a flexible toolbox of data and services to help realise your ideas. This sandbox contains *simulated* transaction data for imaginary customers that match certain customer profiles.   
+Praxia Bank's Open API provides a RESTful interface for developers to build customer facing applications accessing Praxia Bank's financial information.  This sandbox contains *simulated* transaction data for imaginary customers that match certain customer profiles.   
 
-#### What sort of applications can I build with the OBP API?
+#### What sort of applications can I build with the Praxia Bank Open API?
 Customer facing retail banking and fintech applications for consumers, SMEs, associations, charities, governments and NGOs; including (but not limited to!) Personal Finance Management (PFM) Solutions, online accounting integration, financial widgets, Savings Apps, Education Apps, Gamification, Peace of Mind Apps, Transparency Apps, Crowd funding, on boarding, CRM etc.. 
 
 #### What data and services can I access?
 
-This OBP instance contains simulated customer related data. You can create sandbox payments, customer, products and accounts. 
+This instance contains simulated customer related data. You can create sandbox payments, customer, products and accounts. 
 
-#### Using the OBP APIs you can:
+#### Using the Praxia Bank Open APIs you can:
  
 * Get account information, balance and transaction history of multiple bank accounts
 * Enrich bank transactions with metadata (tags, comments, urls and geolocation) for example to link a receipt or video to a transaction
@@ -34,9 +34,9 @@ You will need to register your application [here](https://praxia.openbankproject
 
 The easiest way to authenticate is to use [**Direct Login**](https://praxia-explorer.openbankproject.com/glossary#Direct-Login).
 
-To use OAuth1 we recommend you use (and fork) one of our [**OAuth Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
+To use OAuth1 we recommend you use (and fork) one of the [**OAuth Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS)
 
-Both Direct Login and OAuth1 will allow you to access the dummy sandbox customer accounts we have created for you. 
+Both Direct Login and OAuth1 will allow you to access the dummy sandbox customer accounts that have created for you. 
 
 You can also authenticate using your Google account and the Google OAuth 2 server (link to follow). Note that if you authenticate with your Google account, you will need to create your own accounts and transactions by making payments between accounts.
  
