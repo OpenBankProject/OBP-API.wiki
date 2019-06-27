@@ -20,11 +20,8 @@ This instance contains simulated customer related data. You can create sandbox p
 #### Using the Praxia Bank Open APIs you can:
  
 * Get account information, balance and transaction history of multiple bank accounts
-* Enrich bank transactions with metadata (tags, comments, urls and geolocation) for example to link a receipt or video to a transaction
 * Create/Access different views on accounts. Each view grants a subset of the data to a restricted group of users. For example, a customer could offer special views on his account to his accountants, auditors or regulators. A charity might open their accounts to the public
 * Initiate payments
-* Onboard Customers (KYC etc.)
-* Define Webhooks
 
 #### Application registration 
 You will need to register your application [here](https://praxia.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring OAuth or Direct Login authentication.
