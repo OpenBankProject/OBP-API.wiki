@@ -1,6 +1,6 @@
 #### Hello!
 
-This is a special page for the **Praxia Bank** Open API Sandbox.
+Thi is a special page for the **Praxia Bank** Open API Sandbox.
 
 #### TL;DR 
 
