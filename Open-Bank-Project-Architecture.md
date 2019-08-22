@@ -29,4 +29,8 @@ See here for [OBP-API-Setup-for-Fault-Tolerance](https://github.com/OpenBankProj
 
 [Sequence Diagrams have moved here](https://github.com/OpenBankProject/OBP-API/wiki/OBP-Sequence-Diagrams)
 
+### OBP Data Model
 
+![OBP-Data-Model-Functional-Overview](https://user-images.githubusercontent.com/485218/63519307-04e93480-c4f3-11e9-8bfc-b64096d2f034.png)
+
+See the OBP Glossary for more [information](https://apiexplorersandbox.openbankproject.com/glossary).
