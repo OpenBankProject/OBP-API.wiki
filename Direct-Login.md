@@ -23,9 +23,9 @@ Headers:
 	Content-Type:  application/json  
 
 
-    Authorization: DirectLogin username="janeburel",
-                    password="the-password-of-jane",
-                    consumer_key="your-consumer-key-from-step-one"
+    Authorization: DirectLogin username=janeburel,
+                    password=the-password-of-jane,
+                    consumer_key=your-consumer-key-from-step-one
 
 Here is it all together:
 
@@ -64,7 +64,7 @@ Headers:
 
 	Content-Type:  application/json
 	
-	Authorization: DirectLogin token="your-token-from-step-2"
+	Authorization: DirectLogin token=your-token-from-step-2
 
 Here is another example:
 	
