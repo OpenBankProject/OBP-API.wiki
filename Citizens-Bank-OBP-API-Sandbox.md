@@ -46,7 +46,8 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 * For the latest version **(recommended)** [see 3.0.0](https://citizensbank-explorer.openbankproject.com/?version=3.0.0&list-all-banks=false&core=&psd2=&obwg=&ignoredefcat=true)
 #### Power Users
 The following are power user accounts on the sandbox which have the following entitlements
-     {
+
+            {
                 "username": "power.user.0",
                 "password": "X!16a99a40",
                 "email": "power0@tesobe.com"
