@@ -44,6 +44,59 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 #### API documentation
 
 * For the latest version **(recommended)** [see 3.0.0](https://citizensbank-explorer.openbankproject.com/?version=3.0.0&list-all-banks=false&core=&psd2=&obwg=&ignoredefcat=true)
+#### Power Users
+The following are power user accounts on the sandbox which have the following entitlements
+     {
+                "username": "power.user.0",
+                "password": "X!16a99a40",
+                "email": "power0@tesobe.com"
+            },
+            {
+                "username": "power.user.1",
+                "password": "X!16a99a41",
+                "email": "power1@tesobe.com"
+            },
+            {
+                "username": "power.user.2",
+                "password": "X!16a99a42",
+                "email": "power2@tesobe.com"
+            },
+            {
+                "username": "power.user.3",
+                "password": "X!16a99a43",
+                "email": "power3@tesobe.com"
+            },
+            {
+                "username": "power.user.4",
+                "password": "X!16a99a44",
+                "email": "power4@tesobe.com"
+            },
+            {
+                "username": "power.user.5",
+                "password": "X!16a99a45",
+                "email": "power5@tesobe.com"
+            },
+            {
+                "username": "power.user.6",
+                "password": "X!16a99a46",
+                "email": "power6@tesobe.com"
+            },
+            {
+                "username": "power.user.7",
+                "password": "X!16a99a47",
+                "email": "power7@tesobe.com"
+            },
+            {
+                "username": "power.user.8",
+                "password": "X!16a99a48",
+                "email": "power8@tesobe.com"
+            },
+            {
+                "username": "power.user.9",
+                "password": "X!16a99a49",
+                "email": "power9@tesobe.com"
+            }
+
 
 #### Customer logins
 
