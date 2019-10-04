@@ -45,9 +45,11 @@ You will need to register your application [here](https://citizensbank.openbankp
 
 5) **Send us your Full Name, Project Name, email and the user_id(s) that should access this data** via Slack.
 
-6) **Once we have granted you access we will notify you on Slack** 
+6) **Come and see a member of the Open Bank Project / TESOBE team. 
 
-7) **Now you can use the end point** documented at [Search Warehouse](https://citizensbank-explorer.openbankproject.com/#OBPv3_0_0-dataWarehouseSearch) 
+7) **Once we have granted you access we will notify you on Slack** 
+
+8) **Now you can use the end point** documented at [Search Warehouse](https://citizensbank-explorer.openbankproject.com/#OBPv3_0_0-dataWarehouseSearch) 
 
 
 #### Available indices in the warehouse:
