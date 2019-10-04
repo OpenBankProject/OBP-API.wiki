@@ -18,7 +18,7 @@ Customer facing retail banking and fintech applications for consumers, SMEs, ass
 
 #### What data and services can I access?
 
-This OBP instance contains simulated customer related data. 
+This OBP instance contains a) Synthetic Customer, Account and Transaction data. b) Anonymised Cutomer Account and Transaction data. 
 
 #### Simulated Customer related data / APIs include:
  
@@ -88,7 +88,7 @@ https://citizensbank.openbankproject.com/obp/v4.0.0/search/warehouse/accounts
 }
 ```
 
-* Get next from 10000 - 20000  records: 
+* Get the next "page" from 10000 - 20000  records: 
 
 ```
 https://citizensbank.openbankproject.com/obp/v4.0.0/search/warehouse/accounts
@@ -125,7 +125,9 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 
 During the OAuth login, the user of your app will be asked for a customer username/password.
 
-Here are some example logins to test your Direct Login or OAuth flow:
+These credentials give you access to ** synthetic sandbox data **
+
+You can use Direct Login or OAuth 1:
 
 
           {
@@ -225,7 +227,7 @@ Here are some example logins to test your Direct Login or OAuth flow:
 Please ask a member of the Open Bank Project team for more logins if you require. You can use this [application](https://citizensbank-sofit.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/password).
 
 #### Power Users
-The following are power user accounts on the sandbox which have the following entitlements
+The following are power user accounts on the sandbox which have permissions to create banks, create products etc.
 
             {
                 "username": "power.user.0",
