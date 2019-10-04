@@ -277,48 +277,6 @@ The following are power user accounts on the sandbox which have the following en
             }
 
 
-
-#### REST client examples (Curl format)
-
-
-#### Direct Login Citizens Bank Robert
-curl -X "POST" "https://citizensbank.openbankproject.com/my/logins/direct" \
-     -H 'Cookie: JSESSIONID=17ndfpl0wl8eu564gy3a2i6yb' \
-     -H 'Authorization: DirectLogin username="Robert.Us.44",   password="X!252b3849",  consumer_key="rguxbfjoynfmydwt3553dtwf0mcxdkeyzrmadd0q"' \
-     -H 'Content-Type: application/json'
-
-
-#### Get Accounts Citizens Bank
-curl "https://citizensbank.openbankproject.com/obp/v3.0.0/my/accounts" \
-     -H 'Cookie: JSESSIONID=17ndfpl0wl8eu564gy3a2i6yb' \
-     -H 'Authorization: DirectLogin token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyIiOiIifQ.tsQ4uvy9nrNGVUnbSuS_FxSdEObcY-LDYgvGlrgCMxg"' \
-     -H 'Content-Type: application/json'
-
-
-#### Create Transation Request Citizens Bank
-curl -X "POST" "https://citizensbank.openbankproject.com/obp/v3.0.0/banks/cb.44.us.cb/accounts/b73579ec-a6d0-4c68-9442-f25f65ab4700/owner/transaction-request-types/SANDBOX_TAN/transaction-requests" \
-     -H 'Cookie: JSESSIONID=17ndfpl0wl8eu564gy3a2i6yb' \
-     -H 'Authorization: DirectLogin token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyIiOiIifQ.tsQ4uvy9nrNGVUnbSuS_FxSdEObcY-LDYgvGlrgCMxg"' \
-     -H 'Content-Type: application/json' \
-     -d $'{
-  "value": {
-    "currency": "USD",
-    "amount": "21"
-  },
-  "to": {
-    "bank_id": "cb.44.us.cb",
-    "account_id": "fffa4d8c-29b0-49d0-adde-1c63680865be"
-  },
-  "description": "Small Beer"
-}'
-
-#### Get Transactions Citizens Bank
-curl "https://citizensbank.openbankproject.com/obp/v2.1.0/my/banks/cb.44.us.cb/accounts/b73579ec-a6d0-4c68-9442-f25f65ab4700/transactions" \
-     -H 'Cookie: JSESSIONID=17ndfpl0wl8eu564gy3a2i6yb' \
-     -H 'Authorization: DirectLogin token="eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyIiOiIifQ.tsQ4uvy9nrNGVUnbSuS_FxSdEObcY-LDYgvGlrgCMxg"' \
-     -H 'Content-Type: application/json'
-
-
 #### FAQ:
 
 *   Q: I'm getting a 401 even if I enter the right consumer key and secret. Is the endpoint: apisandbox... correct ?
