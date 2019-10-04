@@ -52,14 +52,36 @@ You will need to register your application [here](https://citizensbank.openbankp
 8) **Now you can use the end point** documented at [Search Warehouse](https://citizensbank-explorer.openbankproject.com/#OBPv3_0_0-dataWarehouseSearch) 
 
 
-#### Available indices in the warehouse:
+### Available indices in the warehouse:
 
-* accounts (141013 records)
-* transactions (1090845 records)
-* customers (22046 records)
-* transactionscredit (40947 records)
+#### accounts (141013 records)
 
+#### transactions (1090845 records)
+#### customers (22046 records)
+| Fields       | Description          | 
+| ------------- |-------------|
+ |"ACCOUNT_ID"| unique identifier|
+ |"CUSTOMER_ID"| unique identifier|
+ |"ACCOUNT_OPEN_DATE"| date the account was opened|
+ |"ACCOUNT_RATE_PCT"| interest rate|
+ |"ACCOUNT_STATUS"| account status|
+ |"CUSTOMER_AGE"| customer age|
+ |"DDA_BALANCE_AMT"| account balance|
+ |"AVERAGE_BALANCE_LAST_3_MO_AMT"| average balance for the last 3 months|
+ |"AVERAGE_BALANCE_LAST_12_MO_AMT"| average balance for the last 12 months|
+ |"PRODUCT_CD"| product code, see product code mapping|
+ |"PRODUCT_TYPE_NM"| product name|
+ |"PORTFOLIO_TYPE_NM"|  |
+ |"ACCOUNT_CLOSE_DT"| date of account closing|
+ |"CUSTOMER_STATE_NM"| state of the account holder|
+ |"CUSTOMER_ZIP_CODE_NUM"| zip code|
+ |"DATA_DATE"| |
+ |"ORIGINAL_FICO_SCR"|  |
+ |"CC_AVAILABLE_BALANCE_AMT"| available balance amount|
+ |"CREDIT_LIMIT_AMT"| Credit limit amount|
+ |"CHARGED_OFF_IND"| |
 
+#### transactionscredit (40947 records)
 #### Individuals Using [OBP v4.0.0](https://citizensbank-explorer.openbankproject.com/#OBPv3_0_0-dataWarehouseSearch) 
 
 * Get default 10 records: 
