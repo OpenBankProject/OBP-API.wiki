@@ -43,7 +43,7 @@ You will need to register your application [here](https://citizensbank.openbankp
 
 4) **Get the user_id of this user** using the API / API Explorer https://citizensbank-explorer.openbankproject.com/?version=4.0.0&ignoredefcat=true#OBPv3_0_0-getCurrentUser
 
-5) **Send us your Full Name, Project Name, email and the user_id(s) that should access this data** via Slack.
+5) **Send us your Full Name, Project Name, email and the user_id(s) that should access this data** via Slack - Or just come and see us.
 
 6) **Come and see a member of the Open Bank Project / TESOBE team. 
 
