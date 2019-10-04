@@ -55,8 +55,61 @@ You will need to register your application [here](https://citizensbank.openbankp
 ### Available indices in the warehouse:
 
 #### accounts (141013 records)
-
+| Fields       | Description          | 
+| ------------- |-------------|
+| "ACCOUNT_ID" | unique identifier |
+| "DATA_DATE" | |
+| "LAST_DEPOSIT_DATE" | Last deposited date |
+| "LAST_MONETARY_ACTIVITY_DATE" | Last transaction Date |
+| "LAST_STATEMENT_DATE" | Last statement date |
+| "LAST_WITHDRAWAL_DATE" | Last withdrawal Date |
+| "MINIMUM_BALANCE_DATE_MTD" | Month To date Min Balance |
+| "NON_SUFFICIENT_FUNDS_NUMBER_OF_DAYS_ITD" | |
+| "NON_SUFFICIENT_FUNDS_NUMBER_OF_ITEMS_MTD" | |
+| "NON_SUFFICIENT_FUNDS_NUMBER_OF_TIMES_MTD" | |
+| "OVERDRAFT_NUMBER_OF_DAYS_MTD" | |
+| "OVERDRAFT_NUMBER_OF_TIMES_MTD" | |
+| "OVERDRAFT_THIS_TIME_NUMBER_OF_DAYS" ||
+| "OVERDRAFT_TOTAL_NUMBER_OF_DAYS" | |
+| "TOTAL_NUMBER_OF_STOPPED_ITEMS" | |
+| "UNAVAILABLE_FUNDS_NUMBER_OF_DAYS_MTD" | |
+| "UNAVAILABLE_FUNDS_NUMBER_OF_ITEMS_MTD" | |
+| "NUMBER_OF_CREDITS_THIS_CYCLE" | Total number of Credits  this month |
+| "NUMBER_OF_DEBITS_THIS_CYCLE" | Total Number of debits this month |
+| "AGGREGATE_NUMBER_OF_DAYS_LYTD" | |
+| "AGGREGATE_NUMBER_OF_DAYS_MTD" | |
+| "AGGREGATE_NUMBER_OF_DAYS_YTD" | |
+| "NUMBER_OF_DEPOSITS_MTD" | |
+| "NUMBER_OF_WITHDRAWALS_MTD" | |
+| "ACCRUAL_BALANCE" | |
+| "AGGREGATE_BALANCE_MTD" | |
+| "AGGREGATE_BALANCE_YTD" | |
+| "AGGREGATE_OVERDRAFT_AMOUNT_MTD" | |
+| "AVERAGE_BALANCE_LAST_YEAR" | |
+| "DDA_BALANCE" | Balance amount|
+| "HOLD_AMOUNT_BALANCE" | hold amount |
+| "LAST_DEPOSIT_AMOUNT" | last deposit amount |
+| "LAST_MONETARY_ACTIVITY_AMOUNT" | |
+| "MAXIMUM_BALANCE_MTD" | |
+| "MINIMUM_BALANCE_MTD" | |
+| "MAXIMUM_BALANCE_CTD" | |
+| "AMOUNT_OF_DEPOSITS_MTD" | |
+| "AMOUNT_OF_WITHDRAWALS_MTD" | |
+| "MAXIMUM_BALANCE_THIS_CYCLE" | |
+| "MINIMUM_BALANCE_LYTD" | |
+| "MINIMUM_BALANCE_YTD" | |
+}
 #### transactions (1090845 records)
+
+| Fields       | Description          | 
+| ------------- |-------------|
+| "ACCOUNT_ID" | unique identifier for the account |
+| "TRANSACTION_DT" | transaction date |
+| "TRANSACTION_CODE" | transaction code |
+| "TRANSACTION_TYPE" | |
+| "TRANSACTION_AMT" | |
+| "TRANSACTION_DESCRIPTION" | |
+
 #### customers (22046 records)
 | Fields       | Description          | 
 | ------------- |-------------|
@@ -82,6 +135,16 @@ You will need to register your application [here](https://citizensbank.openbankp
  |"CHARGED_OFF_IND"| |
 
 #### transactionscredit (40947 records)
+
+| Fields       | Description          | 
+| ------------- |-------------|
+| "ACCOUNT_ID" | |
+| "TRANSACTION_CODE" | |
+| "TRANSACTION_TYPE" | |
+| "TRANSACTION_AMOUNT" | |
+| "TRANSACTION_DATE" | |
+| "TRANSACTION_DESCRIPTION" | |
+
 #### Individuals Using [OBP v4.0.0](https://citizensbank-explorer.openbankproject.com/#OBPv3_0_0-dataWarehouseSearch) 
 
 * Get default 10 records: 
