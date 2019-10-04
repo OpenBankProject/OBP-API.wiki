@@ -31,7 +31,7 @@ This OBP instance contains simulated customer related data.
 #### Application registration 
 You will need to register your application [here](https://citizensbank.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring OAuth or Direct Login authentication.
 
-# Anonymised Data Warehouse data:
+#### Anonymised Data Warehouse data:
 
 **Please note: Access to the Anonymised Data Warehouse is restricted to the participants of the Internatational Hackathon**
 
@@ -50,7 +50,7 @@ You will need to register your application [here](https://citizensbank.openbankp
 7) **Now you can use the end point** documented at [Search Warehouse](https://citizensbank-explorer.openbankproject.com/#OBPv3_0_0-dataWarehouseSearch) 
 
 
-## Available indices in the warehouse:
+#### Available indices in the warehouse:
 
 * accounts (141013 records)
 * transactions (1090845 records)
@@ -58,7 +58,7 @@ You will need to register your application [here](https://citizensbank.openbankp
 * transactionscredit (40947 records)
 
 
-### Individuals Using [OBP v4.0.0](https://citizensbank-explorer.openbankproject.com/#OBPv3_0_0-dataWarehouseSearch) 
+#### Individuals Using [OBP v4.0.0](https://citizensbank-explorer.openbankproject.com/#OBPv3_0_0-dataWarehouseSearch) 
 
 * Get default 10 records: 
 
