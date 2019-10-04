@@ -31,6 +31,80 @@ This OBP instance contains simulated customer related data.
 #### Application registration 
 You will need to register your application [here](https://citizensbank.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring OAuth or Direct Login authentication.
 
+# Anonymised Data Warehouse data:
+
+**Please note: Access to the Anonymised Data Warehouse is restricted to the participants of the Internatational Hackathon**
+
+1) **Logout** here https://citizensbank.openbankproject.com/
+
+2) **Register** a username / password that will be used in your App to get access to the anonymised datawarehouse data. 
+
+3) **Login** here as that user https://citizensbank-explorer.openbankproject.com/
+
+4) **Get the user_id of this user** using the API / API Explorer https://citizensbank-explorer.openbankproject.com/?version=4.0.0&ignoredefcat=true#OBPv3_0_0-getCurrentUser
+
+5) **Send us your Full Name, Project Name, email and the user_id(s) that should access this data** via Slack.
+
+6) **Once we have granted you access we will notify you on Slack** 
+
+7) **Now you can use the end point** documented at [Search Warehouse](https://citizensbank-explorer.openbankproject.com/#OBPv3_0_0-dataWarehouseSearch) 
+
+
+## Available indices in the warehouse:
+
+* accounts (141013 records)
+* transactions (1090845 records)
+* customers (22046 records)
+* transactionscredit (40947 records)
+
+
+### Individuals Using [OBP v4.0.0](https://citizensbank-explorer.openbankproject.com/#OBPv3_0_0-dataWarehouseSearch) 
+
+* Get default 10 records: 
+
+```
+https://citizensbank.openbankproject.com/obp/v4.0.0/search/warehouse/accounts
+
+{
+    "query": {
+        "match_all": {}
+    }
+}
+```
+
+* Get first 0 - 10000 records: 
+
+```
+https://citizensbank.openbankproject.com/obp/v4.0.0/search/warehouse/accounts
+
+{
+    "size": 10000,
+    "from": 0,
+    "query": {
+        "match_all": {}
+    }
+}
+```
+
+* Get next from 10000 - 20000  records: 
+
+```
+https://citizensbank.openbankproject.com/obp/v4.0.0/search/warehouse/accounts
+
+{
+    "size": 10000,
+    "from": 10000,
+    "query": {
+        "match_all": {}
+    }
+}
+```
+
+
+For more information about Elastic Search query syntax see 
+
+https://www.elastic.co/guide/en/elasticsearch/reference/current/query-dsl-query-string-query.html#query-string-syntax
+
 
 #### Direct Login and OAuth
 
