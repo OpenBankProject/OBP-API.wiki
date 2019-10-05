@@ -23,6 +23,9 @@
 ### Available indices in the warehouse:
 
 #### accounts (141013 records)
+Summaries for the Customer accounts in index customer
+
+
 | Fields       | Description          | 
 | ------------- |-------------|
 | "ACCOUNT_ID" | unique identifier |
@@ -67,18 +70,11 @@
 | "MINIMUM_BALANCE_LYTD" | |
 | "MINIMUM_BALANCE_YTD" | |
 }
-#### transactions (1090845 records)
-
-| Fields       | Description          | 
-| ------------- |-------------|
-| "ACCOUNT_ID" | unique identifier for the account |
-| "TRANSACTION_DT" | transaction date |
-| "TRANSACTION_CODE" | transaction code |
-| "TRANSACTION_TYPE" | |
-| "TRANSACTION_AMT" | |
-| "TRANSACTION_DESCRIPTION" | |
 
 #### customers (22046 records)
+Customer accounts
+
+
 | Fields       | Description          | 
 | ------------- |-------------|
  |"ACCOUNT_ID"| unique identifier|
@@ -101,6 +97,17 @@
  |"CC_AVAILABLE_BALANCE_AMT"| available balance amount|
  |"CREDIT_LIMIT_AMT"| Credit limit amount|
  |"CHARGED_OFF_IND"| |
+
+#### transactions (1090845 records)
+
+| Fields       | Description          | 
+| ------------- |-------------|
+| "ACCOUNT_ID" | unique identifier for the account |
+| "TRANSACTION_DT" | transaction date |
+| "TRANSACTION_CODE" | transaction code |
+| "TRANSACTION_TYPE" | |
+| "TRANSACTION_AMT" | |
+| "TRANSACTION_DESCRIPTION" | |
 
 #### transactionscredit (40947 records)
 
