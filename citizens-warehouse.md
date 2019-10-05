@@ -134,13 +134,13 @@ https://citizensbank.openbankproject.com/obp/v4.0.0/search/warehouse/accounts
 }
 ```
 
-* Get first 0 - 10000 records: 
+* Get first 0 - 1000 records: 
 
 ```
 https://citizensbank.openbankproject.com/obp/v4.0.0/search/warehouse/accounts
 
 {
-    "size": 10000,
+    "size": 1000,
     "from": 0,
     "query": {
         "match_all": {}
@@ -148,14 +148,14 @@ https://citizensbank.openbankproject.com/obp/v4.0.0/search/warehouse/accounts
 }
 ```
 
-* Get the next "page" from 10000 - 20000  records: 
+* Get the next "page" from 1000 - 2000  records: 
 
 ```
 https://citizensbank.openbankproject.com/obp/v4.0.0/search/warehouse/accounts
 
 {
-    "size": 10000,
-    "from": 10000,
+    "size": 1000,
+    "from": 2000,
     "query": {
         "match_all": {}
     }
