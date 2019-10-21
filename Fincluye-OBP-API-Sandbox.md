@@ -31,12 +31,6 @@ This OBP instance contains a) Synthetic Customer, Account and Transaction data. 
 #### Application registration 
 You will need to register your application [here](https://fincluye.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring OAuth or Direct Login authentication.
 
-#### Anonymised Data Warehouse data:
-
-[Information about the anonymized data sets here ](https://github.com/OpenBankProject/OBP-API/wiki/citizens-warehouse)
-
-
-
 #### Direct Login and OAuth
 
 The recommended way to authenticate in the hackathon context is to use [**Direct Login**](https://github.com/OpenBankProject/OBP-API/wiki/Direct-Login).
@@ -48,7 +42,7 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 
 #### API documentation
 
-* For the latest version **(recommended)** [see 3.0.0](https://fincluye-explorer.openbankproject.com/?version=3.0.0&list-all-banks=false&core=&psd2=&obwg=&ignoredefcat=true)
+* For the latest version **(recommended)** [see 4.0.0](https://fincluye-explorer.openbankproject.com/?version=4.0.0&list-all-banks=false&core=&psd2=&obwg=&ignoredefcat=true)
 
 #### Customer logins
 
