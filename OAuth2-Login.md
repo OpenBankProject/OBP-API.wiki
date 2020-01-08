@@ -44,6 +44,19 @@ Here is an explanation of the link components:
 * response_type=**code**: specifies that your application is requesting an authorization code grant
 * scope=**openid**: specifies the level of access that the application is requesting
 
+**Note:**
+* To get the id token, you have to include the **openid** scope.
+* To get both the id token and refresh token, you have to include both the **openid** and **offline_access** scopes in the request.
+**...&scope=openid offline_access**
+
+Available scopes:
+* openid 	
+* profile 	
+* email 	
+* address 	
+* phone 	
+* offline_access
+
 ### Step 2: User Authorizes Application
 ![screenshot from 2018-02-24 21-20-09](https://user-images.githubusercontent.com/29032407/38407345-5e2415c6-3979-11e8-9556-eb34c0fb78e6.png)
 
