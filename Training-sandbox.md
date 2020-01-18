@@ -384,10 +384,6 @@ Here are some simulated customer logins to test your App / Authentication flow
 
 
 
----
-**NOTE**
-
-It works with almost all markdown flavours (the below blank line matters).
 
 ---
 To get different logins just for you / your team please ask a member of the Open Bank Project team. 
