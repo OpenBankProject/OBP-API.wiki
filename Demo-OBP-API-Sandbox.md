@@ -20,11 +20,7 @@ https://demo-sofit.openbankproject.com/
 
 Login with the credentials below or more examples below
  
-        username / password : Anil.Uk.33 / X!41f61aee
-
-
-
-
+        username / password : Anil.Uk.07 / X!2deeac4b
 
 4) The latest (at 27 Jan 2019) STABLE and DRAFT APIs endpoints are:
 
