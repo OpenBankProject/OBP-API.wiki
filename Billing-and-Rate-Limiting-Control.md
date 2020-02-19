@@ -3,7 +3,7 @@ API Billing in OBP can be acheived using the [OBP Billing App](https://github.co
 * [OBP Consumer APIs](https://apiexplorersandbox.openbankproject.com/?tags=#OBPv2_1_0-enableDisableConsumers) (enable / disable consumers)
 * [OBP Rate Limiting APIs](https://apiexplorersandbox.openbankproject.com/?tags=#OBPv3_1_0-callsLimit) (set rate limits per consumer)
 * OBP Rate Limiting functionality on all OBP APIs (Call counters)
-* OBP Metrics and Aggregate Metrics APIs (query Consumer usage of APIs)
+* OBP Metrics and [Aggregate Metrics APIs](https://apiexplorersandbox.openbankproject.com/?tags=#OBPv3_0_0-getAggregateMetrics) (query Consumer usage of APIs)
 
 * External Invoicing / Payment solution. e.g. [Invoice Ninja](https://www.invoiceninja.org/)
  
