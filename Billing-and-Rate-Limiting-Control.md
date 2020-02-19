@@ -1,0 +1,10 @@
+API Billing in OBP can be acheived with a combination of: 
+
+* OBP Consumer APIs (enable / disable consumers)
+* OBP Rate Limiting APIs (set rate limits per consumer)
+* OBP Rate Limiting functionality on all OBP APIs (Call counters)
+* OBP Metrics and Aggregate Metrics APIs (query Consumer usage of APIs)
+* OBP Billing App (which calls above APIs and below Invoice solution)
+* External Invoicing / Payment solution. e.g. Invoice Ninja
+ 
+![OBP Billing](https://user-images.githubusercontent.com/485218/74542852-ac946c00-4f44-11ea-9ac7-58a2b1453fa4.png)
