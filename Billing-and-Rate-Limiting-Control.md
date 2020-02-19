@@ -5,7 +5,7 @@ API Billing in OBP can be acheived using the [OBP Billing App](https://github.co
 * OBP Rate Limiting functionality on all OBP APIs (Call counters)
 * [OBP Metrics](https://apiexplorersandbox.openbankproject.com/?tags=#OBPv2_1_0-getMetrics) and [OBP Aggregate Metrics APIs](https://apiexplorersandbox.openbankproject.com/?tags=#OBPv3_0_0-getAggregateMetrics) (query Consumer usage of APIs)
 
-* Third party Invoicing APIs and Payment solution. e.g. [Invoice Ninja](https://www.invoiceninja.org/)
+* Third party Invoicing APIs e.g. [Invoice Ninja](https://www.invoiceninja.org/) and integrated payment solution.
  
 ![OBP Billing](https://user-images.githubusercontent.com/485218/74542852-ac946c00-4f44-11ea-9ac7-58a2b1453fa4.png)
 
