@@ -8,7 +8,7 @@ This document aims to answer the question:
 Thus we first need to define: 
 “What do we mean by a concurrent user?” 
 
-For our purposes, we define a User as:
+Let's define a User as:
 “A user using a mobile App for 5 minutes and making 10 API calls.” 
 
 An average user session lasts 5 minutes.
