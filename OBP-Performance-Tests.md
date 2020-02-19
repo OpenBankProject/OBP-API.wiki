@@ -64,6 +64,8 @@ The response times during one execution averaged at about 100ms per API call, de
 
 ![Load Test Graph](https://static.openbankproject.com/tesobe/loadtest/loadtest-graph.png)
 
+![APIs](https://static.openbankproject.com/tesobe/loadtest/APIs.png)
+
 A near linear scaling of this setup can be assumed, as all the components can be run on separate and dedicated VMs or containers. I.e. If the load balancers, database cluster and OBP API instances all run with dedicated resources, they will be able to perform their dedicated tasks.
 
 
