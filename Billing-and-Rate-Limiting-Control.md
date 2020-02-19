@@ -8,3 +8,17 @@ API Billing in OBP can be acheived using the [OBP Billing App](https://github.co
 * External Invoicing / Payment solution. e.g. [Invoice Ninja](https://www.invoiceninja.org/)
  
 ![OBP Billing](https://user-images.githubusercontent.com/485218/74542852-ac946c00-4f44-11ea-9ac7-58a2b1453fa4.png)
+
+## Generated data in InvoiceNinja
+Generated Clients
+
+![Generated Clients](https://user-images.githubusercontent.com/2577334/74840212-8e25da80-5361-11ea-9a3e-d25adef5b1dd.png)
+
+Generated Invoices
+![Generated Invoices](https://user-images.githubusercontent.com/2577334/74840222-93832500-5361-11ea-993d-a46d97a5371e.png)
+
+One Invoice detail
+![One Invoice detail](https://user-images.githubusercontent.com/2577334/74840234-967e1580-5361-11ea-97b0-13f585a81b16.png)
+
+Invoice pdf
+![Invoice pdf](https://user-images.githubusercontent.com/2577334/74840225-94b45200-5361-11ea-8fdf-e564efe2121f.png)
