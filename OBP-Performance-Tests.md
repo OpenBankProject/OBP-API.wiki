@@ -68,6 +68,3 @@ The response times during one execution averaged at about 80ms per API call, det
 
 A near linear scaling of this setup can be assumed, as all the components can be run on separate and dedicated VMs or containers. I.e. If the load balancers, database cluster and OBP API instances all run with dedicated resources, they will be able to perform their dedicated tasks.
 
-
-
-
