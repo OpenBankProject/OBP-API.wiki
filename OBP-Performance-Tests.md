@@ -42,12 +42,12 @@ This Test Plan reflects a simple AISP (Transaction history) and PISP (Payment) s
 
 Although authentication is not typically part of the main OBP-API responsibility we include a simple authentication call for ease of running the tests.
 
-DirectLogin: Login with username and password, generate a login token.
-GetCurrentUser: Gets details about the currently logged in user 
-GetAccountsAtBank: List all bank accounts the user has
-GetBalances: Gets balances of all bank accounts of the user
-GetTransactions: Gets transaction history of one bank account
-CreateTransactionRequest: Initiates a bank transfer
+1. DirectLogin: Login with username and password, generate a login token.
+2. GetCurrentUser: Gets details about the currently logged in user 
+3. GetAccountsAtBank: List all bank accounts the user has
+4. GetBalances: Gets balances of all bank accounts of the user
+5. GetTransactions: Gets transaction history of one bank account
+6. CreateTransactionRequest: Initiates a bank transfer
 
 In between these API calls, there are random pauses; the runtime of the entire simulated app was set to between 30s and 75s.
 
@@ -58,7 +58,7 @@ The test plan was configured to run over roughly 4 minutes during which a total 
 
 ## Results
 
-The response times during one execution averaged at about 100ms per API call, detailed metrics are as follows:
+The response times during one execution averaged at about 80ms per API call, detailed metrics are as follows:
 
 ![Load Test Statistics](https://static.openbankproject.com/tesobe/loadtest/loadtest-statistics.png)
 
