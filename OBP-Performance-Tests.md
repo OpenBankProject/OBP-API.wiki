@@ -49,7 +49,7 @@ Although authentication is not typically part of the main OBP-API responsibility
 5. GetTransactions: Gets transaction history of one bank account
 6. CreateTransactionRequest: Initiates a bank transfer
 
-In between these API calls, there are random pauses; the runtime of the entire simulated app was set to between 30s and 75s.
+In between these API calls, there are pauses of random length.
 
 The OBP instance tested consisted of a single-host installation with all components on one virtual machine: OBP API, database backend (PostgreSQL), and reverse http proxy (NGINX). The VM had 4 vCPU and 8GB of RAM.
 
