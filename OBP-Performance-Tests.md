@@ -9,7 +9,7 @@ Thus we first need to define:
 “What do we mean by a concurrent user?” 
 
 Let's define a User as:
-“A user using a mobile App for 5 minutes and making 10 API calls.” 
+“A user using a mobile App for 5 minutes and making 6 API calls.” 
 
 An average user session lasts 5 minutes.
 
@@ -19,15 +19,15 @@ In an hour we will have 60 / 5 = 12 of these 5 min sessions:
 
 |-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|-----|
 
-So our famous “Concurrent User” will make 120 calls in an hour.
+So our famous “Concurrent User” will make 72 calls in an hour.
 
 So if we want to support 50,000 concurrent users:
- We will handle 50,000 * 120 = 6,000,000  requests per hour
+ We will handle 50,000 * 72 = 3,600,000  requests per hour
 
 i.e. 50,000 concurrent users...
- Make 1666 requests per second.
+ Make 1000 requests per second.
 
-We want to support an average response time of 500ms
+We want to support an average response time of under 500ms.
 
 So the question is:
 “How many OBP instances do we need to support this?”
@@ -53,7 +53,7 @@ In between these API calls, there are random pauses; the runtime of the entire s
 
 The OBP instance tested consisted of a single-host installation with all components on one virtual machine: OBP API, database backend (PostgreSQL), and reverse http proxy (NGINX). The VM had 4 vCPU and 8GB of RAM.
 
-The test plan was configured to run over roughly 4 minutes during which a total number of 500 simultaneous iterations of the simulated app were run from a separate JMeter VM over a 1000MBit/s network connection. Each iteration was using a different user account on the instance. This test plan was executed several times, with similar results every time.
+The test plan was configured to run over 5 minutes during which a total number of 1000 simultaneous iterations of the simulated app were run from a separate JMeter VM over a 1000MBit/s network connection. Each iteration was using a different user account on the instance. This test plan was executed several times, with similar results every time.
 
 
 ## Results
@@ -68,3 +68,4 @@ The response times during one execution averaged at about 80ms per API call, det
 
 A near linear scaling of this setup can be assumed, as all the components can be run on separate and dedicated VMs or containers. I.e. If the load balancers, database cluster and OBP API instances all run with dedicated resources, they will be able to perform their dedicated tasks.
 
+So when one OBP instance can serve 1000 concurrent users, 10 instances will be required for 10,000 users and 50 instances for 50,000 users.
