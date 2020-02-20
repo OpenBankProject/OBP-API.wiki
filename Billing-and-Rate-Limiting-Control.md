@@ -12,13 +12,14 @@ API Billing in OBP can be acheived using the [OBP Billing App](https://github.co
 ## Generated data in InvoiceNinja
 Generated Clients
 
-![Generated Clients](https://user-images.githubusercontent.com/2577334/74840212-8e25da80-5361-11ea-9a3e-d25adef5b1dd.png)
+![Generated Clients](https://user-images.githubusercontent.com/2577334/74892333-4ab08800-53c4-11ea-896e-4834030fdf2f.png)
 
 Generated Invoices
 ![Generated Invoices](https://user-images.githubusercontent.com/2577334/74840222-93832500-5361-11ea-993d-a46d97a5371e.png)
 
 One Invoice detail
-![One Invoice detail](https://user-images.githubusercontent.com/2577334/74840234-967e1580-5361-11ea-97b0-13f585a81b16.png)
+![One Invoice detail](https://user-images.githubusercontent.com/2577334/74892355-54d28680-53c4-11ea-9804-d468f5e0f10c.png)
 
 Invoice pdf
-![Invoice pdf](https://user-images.githubusercontent.com/2577334/74840225-94b45200-5361-11ea-8fdf-e564efe2121f.png)
+![Invoice pdf](https://user-images.githubusercontent.com/2577334/74892369-58660d80-53c4-11ea-91c5-17cb89f2db99.png)
+
