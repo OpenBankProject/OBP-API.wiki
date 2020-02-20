@@ -51,7 +51,7 @@ Although authentication is not typically part of the main OBP-API responsibility
 
 In between these API calls, there are pauses of random length.
 
-The OBP instance tested consisted of a single-host installation with all components on one virtual machine: OBP API, database backend (PostgreSQL), and reverse http proxy (NGINX). The VM had 4 vCPU and 8GB of RAM.
+The OBP instance tested consisted of a single-host installation with all components on one virtual machine: OBP API, database backend (PostgreSQL), and reverse http proxy (NGINX). The VM had 4 dedicated vCPUs and 8GB of RAM.
 
 The test plan was configured to run over 5 minutes during which a total number of 1000 simultaneous iterations of the simulated app were run from a separate JMeter VM over a 1000MBit/s network connection. Each iteration was using a different user account on the instance. This test plan was executed several times, with similar results every time.
 
