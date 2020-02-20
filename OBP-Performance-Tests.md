@@ -60,9 +60,9 @@ The test plan was configured to run over roughly 4 minutes during which a total 
 
 The response times during one execution averaged at about 80ms per API call, detailed metrics are as follows:
 
-![Load Test Statistics](https://static.openbankproject.com/tesobe/loadtest/loadtest-statistics.png)
+![Load Test Statistics](https://static.openbankproject.com/tesobe/loadtest/loadtest-statistics2.png)
 
-![Load Test Graph](https://static.openbankproject.com/tesobe/loadtest/loadtest-graph.png)
+![Load Test Graph](https://static.openbankproject.com/tesobe/loadtest/loadtest-graph2.png)
 
 ![APIs](https://static.openbankproject.com/tesobe/loadtest/APIs.png)
 
