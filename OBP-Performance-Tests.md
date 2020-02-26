@@ -58,7 +58,9 @@ The test plan was configured to run over 5 minutes during which a total number o
 
 ## Results
 
-The response times during one execution averaged at about 80ms per API call, detailed metrics are as follows:
+The response times during one execution averaged at about 80ms per API call, detailed metrics are as below:
+
+See a recent [JMeter test session here](https://test.openbankproject.com/load-tests/101/index.html)
 
 ![Load Test Statistics](https://static.openbankproject.com/tesobe/loadtest/loadtest-statistics2.png)
 
