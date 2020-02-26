@@ -1,6 +1,6 @@
 The API Billing module for OBP can use any compliant Invoicing / Accounting solution. 
 
-The [OBP Billing App](https://github.com/OpenBankProject/OBP-Billing/tree/develop) which uses the following:
+The [OBP Billing App](https://github.com/OpenBankProject/OBP-Billing/tree/develop) calls the following APIs to create invoices for OBP API usage. It can also limit or disable Consumers in case of non payement.
 
 * [OBP Consumer APIs](https://apiexplorersandbox.openbankproject.com/?tags=#OBPv2_1_0-enableDisableConsumers) (enable / disable consumers)
 * [OBP Rate Limiting APIs](https://apiexplorersandbox.openbankproject.com/?tags=#OBPv3_1_0-callsLimit) (set rate limits per consumer)
