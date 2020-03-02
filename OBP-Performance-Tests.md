@@ -61,9 +61,9 @@ The response times during one execution averaged at about 150ms per API call; wi
 
 See a recent [JMeter test session here](https://test.openbankproject.com/load-tests/101/index.html)
 
-![Load Test Statistics](https://static.openbankproject.com/tesobe/loadtest/loadtest-statistics3.png)
+![Load Test Statistics](https://static.openbankproject.com/tesobe/loadtest/loadtest-statistics4.png)
 
-![Load Test Graph](https://static.openbankproject.com/tesobe/loadtest/loadtest-graph3.png)
+![Load Test Graph](https://static.openbankproject.com/tesobe/loadtest/loadtest-graph4.png)
 
 ![APIs](https://static.openbankproject.com/tesobe/loadtest/APIs.png)
 
