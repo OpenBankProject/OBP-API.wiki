@@ -63,7 +63,7 @@ See a recent [JMeter test session here](https://test.openbankproject.com/load-te
 
 ![Load Test Statistics](https://static.openbankproject.com/tesobe/loadtest/loadtest-statistics3.png)
 
-![Load Test Graph](https://static.openbankproject.com/tesobe/loadtest/loadtest-graph2.png)
+![Load Test Graph](https://static.openbankproject.com/tesobe/loadtest/loadtest-graph3.png)
 
 ![APIs](https://static.openbankproject.com/tesobe/loadtest/APIs.png)
 
