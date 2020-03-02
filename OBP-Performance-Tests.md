@@ -35,12 +35,11 @@ So the question is:
 
 ## Method 
 
-
 To measure performance of an OBP API system, we use a JMeter test plan that simulates a typical client facing Application making a range of HTTP requests (calls) to the API.
 
 This Test Plan reflects a simple AISP (Transaction history) and PISP (Payment) scenario.
 
-Although authentication is not typically part of the main OBP-API responsibility we include a simple authentication call for ease of running the tests.
+Although authentication is not typically part of the main OBP-API responsibility we include a simple authentication call for ease of running the tests. Also, the DirectLogin API call is by far the most expensive in the tests.
 
 1. DirectLogin: Login with username and password, generate a login token.
 2. GetCurrentUser: Gets details about the currently logged in user 
@@ -58,11 +57,11 @@ The test plan was configured to run over 5 minutes during which a total number o
 
 ## Results
 
-The response times during one execution averaged at about 80ms per API call, detailed metrics are as below:
+The response times during one execution averaged at about 150ms per API call; without DirectLogin, the average is around 50ms per call. Detailed metrics are as follows:
 
 See a recent [JMeter test session here](https://test.openbankproject.com/load-tests/101/index.html)
 
-![Load Test Statistics](https://static.openbankproject.com/tesobe/loadtest/loadtest-statistics2.png)
+![Load Test Statistics](https://static.openbankproject.com/tesobe/loadtest/loadtest-statistics3.png)
 
 ![Load Test Graph](https://static.openbankproject.com/tesobe/loadtest/loadtest-graph2.png)
 
