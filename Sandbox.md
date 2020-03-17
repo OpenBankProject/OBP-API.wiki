@@ -53,7 +53,7 @@ Itself is OBP able to function as a basic Core Banking Account ledger if configu
 
 The Open Bank Project is an Open-Source Open Banking API and App-Store for Banks & FinTechs that empowers any type of institutions to securely and rapidly enhance their digital offerings around financial services and products using an ecosystem of 3rd party applications and services.
 
-* https://apisandbox.openbankproject.com/
+* https://apisandbox.openbankproject.com
 
 #### 2. The API Explorer:
 
@@ -65,7 +65,7 @@ API Explorer for OBP API is a Scala & Lift web application that consumes the OBP
 
 The Charity Application Example allows the user to browse the transactions, edit counterparties, and more. The information is in this example application the Public Domain, meaning the transaction can be seen by anybody with internet access. You may configure "normal" (private) accounts to check out the differences.
 
-* https://sofisandbox.openbankproject.com/
+* https://sofisandbox.openbankproject.com
 
 A Test Login with the credentials you can find below:
  
