@@ -8,13 +8,13 @@ Open Bank Project is the longest established Open Banking API in the market and 
 
 You can use it as a flexible toolbox of data and services to help realize (a.k.a. hack!) your ideas together. When a Hackathons takes place, interested Developers have access to *simulated* transaction data for imaginary customers. It is available upon request for our Customers.
 
-## What sort of financial applications can I build with the OBP API?
+### What sort of financial applications can I build with the OBP API?
 
 **_Any Financial Application or Service, to be short._**
 
 Customer-facing Retail-Banking, Capital Market Products or Trading Apps as well as  FinTech applications for Consumers, SMEs, associations, charities, governments, and NGOs; including (but not limited to!) Personal Finance Management (PFM) Solutions, online accounting integration, financial widgets, Savings Apps, Education Apps, Gamification, Peace of Mind Apps, Transparency Apps, Crowdfunding, onboarding, CRM, etc.. 
 
-## What sort of products can I hold or make available via OBP API?
+### What sort of products can I hold or make available via OBP API?
 
 **_Any Financial Product, to be short._**
 
@@ -24,7 +24,7 @@ We continue to update the OBP API on a regular basis and provided so fare on ave
 
 We are happy to speak with you about the process, and what is involved.
 
-#### What data and Services can I access?
+### What data and Services can I access?
 
 **_Any Bank Data, to be short._**
 
@@ -39,7 +39,7 @@ allows to grants a subset of the data to a restricted group of users. For
 example, a customer could offer particular views on his report to his 
 Tax accountants, Company auditors, or Financial regulators. A Charity might open its accounts to the public.
 
-#### Which Core Banking System and related Services can I access?
+### Which Core Banking System and related Services can I access?
 
 **_Any Core Bank System, to date, be short._**
 
