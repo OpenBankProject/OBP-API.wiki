@@ -414,7 +414,7 @@ To contact Open Bank Project use:
  		
 * Twitter: **[@OpenBankProject](https://twitter.com/openbankproject)**
 
-* Slack: [openbankproject.slack.com/](https://openbankproject.slack.com/) Please email or tweet us for access
+* Slack: [openbankproject.slack.com](https://openbankproject.slack.com) - Please email or tweet us for access
 
  
 
