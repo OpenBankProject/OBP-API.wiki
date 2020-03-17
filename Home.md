@@ -4,7 +4,9 @@ Welcome to the OBP-API wiki!
 
 * [REST API V2.1.0 DRAFT](https://apiexplorersandbox.openbankproject.com/?version=2.1.0)
 
-* [REST API V3.0.0 BLEEDING-EDGE](https://apiexplorersandbox.openbankproject.com/?version=3.0.0)
+* [REST API V3.0.0 STABLE](https://apiexplorersandbox.openbankproject.com/?version=3.0.0)
+
+* [REST API V4.0.0 BLEEDING-EDGE](https://apiexplorersandbox.openbankproject.com/?version=4.0.0)
 
 * [Sandbox](https://github.com/OpenBankProject/OBP-API/wiki/Sandbox)
 
