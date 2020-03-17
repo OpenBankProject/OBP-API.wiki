@@ -41,7 +41,7 @@ Tax accountants, Company auditors, or Financial regulators. A Charity might open
 
 ### Which Core Banking System and related Services can I access?
 
-**_Any Core Bank System, to date, be short._**
+**_Any Core Bank System, to date, as you might have read it by now "to be short!._**
 
 We connect to any "legacy" or modern Core Banking System, as part of our commercial offering. In principle do we provide the stubs within the Open Source Repository but see this as a way to financially support the work of OBP. 
 
@@ -89,7 +89,7 @@ Bleeding Edge Endpoints (Public)
 
 Swagger Endpoints (Public)
 
-* The overall API is available as a Swagger.json file, which allows the generation of the Open API SDK automatically via the API Explorer.
+* The overall OBP API is available as a Swagger.json file, in the API Explorer. It allows the generation of Open API SDK in multiple languages automatically, e.g. via Swagger Hub.
 
 #### 5. Questions:
 
@@ -133,12 +133,13 @@ In order to build and test your Apps, you will use **two** different logins:
 
 
 #### Application registration 
-Please register your application [here](https://apisandbox.openbankproject.com/consumer-registration). You will get a consumer key and consumer secret for the calls requiring **OAuth** authentication.
+
+Please register your application [here](https://apisandbox.openbankproject.com/consumer-registration) before you connect. You will get a consumer key and consumer secret for the calls required by the **OAuth** authentication.
 
 
 #### OAuth1 or OAuth2
 
-To get started with OBP and OAuth we recommend you use (and fork) one of our [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS) or make use of our Python Django 3.0 Example
+To get started with OBP and OAuth we recommend you use (and fork) one of our [**Starter SDKs**](https://github.com/OpenBankProject/OBP-API/wiki/OAuth-Client-SDKS) or e.g. make use of our Python Django 3.0 Example
  
 **Note**: Make sure you use the correct domain in all calls, i.e., for this sandbox use: **apisandbox.openbankproject.com**!
 
@@ -151,7 +152,7 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 
 *   Q: I'm getting 404's / errors
 
-    A: Avoid trailing slashes:
+    A: Avoid trailing slashes, check the following examples:
 
     https://apisandbox.openbankproject.com/obp/v4.0.0
     200 OK
