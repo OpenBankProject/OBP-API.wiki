@@ -41,11 +41,11 @@ Tax accountants, Company auditors, or Financial regulators. A Charity might open
 
 #### Which Core Banking System and related Services can I access?
 
-_**Any Bank Data, to date, be short. **_
+**_Any Core Bank System, to date, be short._**
 
 We connect to any "legacy" or modern Core Banking System, as part of our commercial offering. In principle do we provide the stubs within the Open Source Repository but see this as a way to financially support the work of OBP. 
 
-Itself is OBP able to function as a Core Banking Account ledger if configured accordingly.
+Itself is OBP able to function as a basic Core Banking Account ledger if configured accordingly.
 
 ## Useful links and initial instructions:
 
