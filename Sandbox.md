@@ -41,7 +41,7 @@ Tax accountants, Company auditors, or Financial regulators. A Charity might open
 
 ### Which Core Banking System and related Services can I access?
 
-**_Any Core Bank System, to date, as you might have read it by now "to be short!._**
+**_Any Core Bank System, to date, as you might have read it by now "to be short!"_**
 
 We connect to any "legacy" or modern Core Banking System, as part of our commercial offering. In principle do we provide the stubs within the Open Source Repository but see this as a way to financially support the work of OBP. 
 
