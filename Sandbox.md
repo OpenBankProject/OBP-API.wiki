@@ -410,11 +410,11 @@ You can use this [application](https://sofisandbox.openbankproject.com), which a
 
 To contact Open Bank Project use:
 
-    Email: contact@openbankproject.com 
+* Email: contact@openbankproject.com 
  		
-    Twitter: **[@OpenBankProject](https://twitter.com/openbankproject)**
+* Twitter: **[@OpenBankProject](https://twitter.com/openbankproject)**
 
-    Slack: [openbankproject.slack.com/](https://openbankproject.slack.com/) Please email or tweet us for access
+* Slack: [openbankproject.slack.com/](https://openbankproject.slack.com/) Please email or tweet us for access
 
  
 
