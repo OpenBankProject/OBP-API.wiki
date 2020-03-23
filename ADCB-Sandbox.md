@@ -20,7 +20,7 @@ https://adcb-sofit.openbankproject.com/
 
 Login with the credentials below or more examples below
  
-        username / password : Anil.Uk.33 / X!41f61aee
+        username / password : Robert.Uk.01 / !931599ca
 
 
 
