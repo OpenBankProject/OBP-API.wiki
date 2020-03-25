@@ -74,9 +74,7 @@ Use the [OBP API Explorer](https://adcb-explorer.openbankproject.com) to browse 
 * [Bank X](https://adcb-explorer.openbankproject.com/?bank_id=obp-bankx-n)
 * [Bank Y](https://adcb-explorer.openbankproject.com/?bank_id=obp-banky-n) 
 
-#### Public Data
-Some sandbox data has a public view available, which does not require OAuth to access. For example, here is a list of transactions: 
-https://adcb.openbankproject.com/obp/v4.0.0/banks/trn.31.uk.uk/accounts/savings-kids-john/public/transactions
+
 
 
 #### Important Note to Developers:
@@ -153,83 +151,81 @@ Here are some simulated customer logins to test your App / Authentication flow
 
 (use [API Explorer](https://adcb-explorer.openbankproject.com) to see which banks each user has accounts at): 
 
-[
     {
-      "user_name":"Robert.Uk.01",
-      "password":"X!931599ca",
-      "email":"robert.uk.01@x.y"
+      "user_name":"Robert.Uk.02",
+      "password":"X!82f45d3b",
+      "email":"robert.uk.02@x.y"
     },
     {
-      "user_name":"Susan.Uk.01",
-      "password":"X!9a39844b",
-      "email":"susan.uk.01@x.y"
+      "user_name":"Susan.Uk.02",
+      "password":"X!82fa08e8",
+      "email":"susan.uk.02@x.y"
     },
     {
-      "user_name":"Anil.Uk.01",
-      "password":"X!27c9402f",
-      "email":"anil.uk.01@x.y"
+      "user_name":"Anil.Uk.02",
+      "password":"X!0620cda4",
+      "email":"anil.uk.02@x.y"
     },
     {
-      "user_name":"Ellie.Uk.01",
-      "password":"X!6509deaf",
-      "email":"ellie.uk.01@x.y"
+      "user_name":"Ellie.Uk.02",
+      "password":"X!d4c85df3",
+      "email":"ellie.uk.02@x.y"
     },
     {
-      "user_name":"Rosalie.Uk.01",
-      "password":"X!939ecb3c",
-      "email":"rosalie.uk.01@x.y"
+      "user_name":"Rosalie.Uk.02",
+      "password":"X!2c4be55f",
+      "email":"rosalie.uk.02@x.y"
     },
     {
-      "user_name":"Chris.Uk.01",
-      "password":"X!9b4502d3",
-      "email":"chris.uk.01@x.y"
+      "user_name":"Chris.Uk.02",
+      "password":"X!e4a4aa9c",
+      "email":"chris.uk.02@x.y"
     },
     {
-      "user_name":"Dennis.Uk.01",
-      "password":"X!ec722fec",
-      "email":"dennis.uk.01@x.y"
+      "user_name":"Dennis.Uk.02",
+      "password":"X!d86d8c2c",
+      "email":"dennis.uk.02@x.y"
     },
     {
-      "user_name":"Jane.Uk.01",
-      "password":"X!010857fb",
-      "email":"jane.uk.01@x.y"
+      "user_name":"Jane.Uk.02",
+      "password":"X!6ce94d09",
+      "email":"jane.uk.02@x.y"
     },
     {
-      "user_name":"Emma.Uk.01",
-      "password":"X!0b477a0b",
-      "email":"emma.uk.01@x.y"
+      "user_name":"Emma.Uk.02",
+      "password":"X!9f7a4f1f",
+      "email":"emma.uk.02@x.y"
     },
     {
-      "user_name":"Sebastien.Uk.01",
-      "password":"X!c1794a56",
-      "email":"sebastien.uk.01@x.y"
+      "user_name":"Sebastien.Uk.02",
+      "password":"X!5733d804",
+      "email":"sebastien.uk.02@x.y"
     },
     {
-      "user_name":"Wim.Uk.01",
-      "password":"X!6994f67c",
-      "email":"wim.uk.01@x.y"
+      "user_name":"Wim.Uk.02",
+      "password":"X!6b5f99af",
+      "email":"wim.uk.02@x.y"
     },
     {
-      "user_name":"Simon.Uk.01",
-      "password":"X!c32472d3",
-      "email":"simon.uk.01@x.y"
+      "user_name":"Simon.Uk.02",
+      "password":"X!bad6b84d",
+      "email":"simon.uk.02@x.y"
     },
     {
-      "user_name":"Jean-paul.Uk.01",
-      "password":"X!85131045",
-      "email":"jean-paul.uk.01@x.y"
+      "user_name":"Jean-paul.Uk.02",
+      "password":"X!13302f1b",
+      "email":"jean-paul.uk.02@x.y"
     },
     {
-      "user_name":"Elise.Uk.01",
-      "password":"X!58259fa1",
-      "email":"elise.uk.01@x.y"
+      "user_name":"Elise.Uk.02",
+      "password":"X!71044dd6",
+      "email":"elise.uk.02@x.y"
     },
     {
-      "user_name":"Eleanor.Uk.01",
-      "password":"X!20a7c293",
-      "email":"eleanor.uk.01@x.y"
+      "user_name":"Eleanor.Uk.02",
+      "password":"X!d9a20eb0",
+      "email":"eleanor.uk.02@x.y"
     }
-  ]
 
 ---
 To get different logins just for you / your team please ask a member of the Open Bank Project team. 
