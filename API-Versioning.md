@@ -16,7 +16,6 @@ Once an API version (say 1.4.0) is marked as STABLE, we won't introduce any brea
 ## Which changes are allowed for a STABLE version? 
 
     Adding new optional request parameters to existing API methods.
-    Adding new properties to existing API responses.
     Changing the order of properties in existing API responses.
     Changing the length or format of object IDs or other opaque strings.
     Changing the ResourceDoc for an endpoint (as long as this wouldn't impact the endpoint itself)
