@@ -1,5 +1,3 @@
-# OBP Performance Tests
-
 ## Scope
 
 This document aims to answer the question: 
