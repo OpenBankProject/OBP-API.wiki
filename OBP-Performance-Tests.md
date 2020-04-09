@@ -58,14 +58,13 @@ The test plan was configured to run over 5 minutes during which a total number o
 The response times during one execution averaged at about 150ms per API call; without DirectLogin, the average is around 50ms per call. Detailed metrics are as follows:
 
 See a recent [JMeter test session here](https://test.openbankproject.com/load-tests/101/index.html)
+(JMeter files of the test plan [here](https://static.openbankproject.com/jmeter/LoadTest1.jmx))
 
 ![Load Test Statistics](https://static.openbankproject.com/tesobe/loadtest/loadtest-statistics4.png)
 
 ![Load Test Graph](https://static.openbankproject.com/tesobe/loadtest/loadtest-graph4.png)
 
 ![APIs](https://static.openbankproject.com/tesobe/loadtest/APIs.png)
-
-[JMeter files of the test plan here](https://static.openbankproject.com/jmeter/LoadTest1.jmx)
 
 A near linear scaling of this setup can be assumed, as all the components can be run on separate and dedicated VMs or containers. I.e. If the load balancers, database cluster and OBP API instances all run with dedicated resources, they will be able to perform their dedicated tasks.
 
