@@ -65,6 +65,8 @@ See a recent [JMeter test session here](https://test.openbankproject.com/load-te
 
 ![APIs](https://static.openbankproject.com/tesobe/loadtest/APIs.png)
 
+[JMeter files of the test plan here](https://static.openbankproject.com/jmeter/LoadTest1.jmx)
+
 A near linear scaling of this setup can be assumed, as all the components can be run on separate and dedicated VMs or containers. I.e. If the load balancers, database cluster and OBP API instances all run with dedicated resources, they will be able to perform their dedicated tasks.
 
 The results of our load test show that one OBP instance can serve 1000 concurrent users. Therefore, 10 instances will be required for 10,000 concurrent users and 50 instances for 50,000 concurrent users.
