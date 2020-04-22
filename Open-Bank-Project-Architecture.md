@@ -40,3 +40,7 @@ See the OBP Glossary for more [information](https://apiexplorersandbox.openbankp
 
 ![Billing and Rate Limiting Control](https://user-images.githubusercontent.com/485218/74542852-ac946c00-4f44-11ea-9ac7-58a2b1453fa4.png) 
 
+### Functional Overview.
+
+![Functional Overview](https://user-images.githubusercontent.com/485218/79570925-95940680-80ba-11ea-9fb2-0239ea6af9c5.png)
+
