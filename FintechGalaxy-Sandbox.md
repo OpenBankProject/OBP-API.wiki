@@ -163,7 +163,6 @@ Here are some simulated customer logins to test your App / Authentication flow
 "user_name":"Sebastien.Uk.01","password":"X!7b44c7c2","email":"sebastien.uk.01@x.y"
 "user_name":"Wim.Uk.01","password":"X!7865dd03","email":"wim.uk.01@x.y"
 "user_name":"Simon.Uk.01","password":"X!567d2572","email":"simon.uk.01@x.y"
-
 "user_name":"Jean-paul.Uk.01","password":"X!a73689d0","email":"jean-paul.uk.01@x.y"
 "user_name":"Elise.Uk.01","password":"X!e62455db","email":"elise.uk.01@x.y"
 "user_name":"Eleanor.Uk.01","password":"X!6dc432e5","email":"eleanor.uk.01@x.y"
