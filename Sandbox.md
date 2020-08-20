@@ -178,7 +178,7 @@ To get started with OBP and OAuth we recommend you use (and fork) one of our [**
 
 *   Q: Why am I not seeing any data for the test user?
 
-    A: Make sure you are using the correct bank_id/account_id for the user. Use the OBP API Explorer to [check](https://sofisandbox.openbankproject.com/api-explorer)
+    A: Make sure you are using the correct bank_id/account_id for the user. Use the OBP API Explorer to [check](https://apiexplorersandbox.openbankproject.com)
 
 *   Q: It still doesn't work. Why?
 
