@@ -24,8 +24,6 @@ Welcome! This page is about the **CNBV** Open Finance API sandbox.
 
 5) Authentication
 
-The following authentication flows are supported.
-
 OAuth2
 
 	https://apiexplorer.ofpilot.com/glossary#authorization-server-api
