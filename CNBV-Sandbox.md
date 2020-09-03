@@ -20,10 +20,7 @@ https://sofit.ofpilot.com/
 
 Login with the credentials below or more examples below
  
-        username / password : Robert.Uk.01 / X!4835cca5
-
-
-
+        username / password : Cliente_uno / publicuserslongpass
 
 
 4) The latest STABLE and DRAFT APIs endpoints are:
