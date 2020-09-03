@@ -13,7 +13,10 @@ Welcome! This page is about the **CNBV** Open Finance API sandbox.
 
 	https://apiexplorer.ofpilot.com
 
-3) [Example credentials](#customer-logins)
+3) Customer Logins
+
+	These give you access to dummy accounts and transactions
+	(More dummy credentials will follow)
 
         username / password : Cliente_uno / publicuserslongpass
 
