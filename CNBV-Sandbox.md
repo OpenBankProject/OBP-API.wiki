@@ -13,7 +13,7 @@ Welcome! This page is about the **CNBV** Open Finance API sandbox.
 
 	https://apiexplorer.ofpilot.com
 
-3) Example credentials (more to follow)
+3) [Example credentials](#customer-logins)
 
         username / password : Cliente_uno / publicuserslongpass
 
