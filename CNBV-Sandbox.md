@@ -1,9 +1,9 @@
-#### Hello!
+## ¡Hola!
 
 Welcome! This page is about the **CNBV** Open Finance API sandbox.
 
 
-#### Useful links and minimal instructions:
+### Useful links and minimal instructions:
 
 1) The Portal where you register as a developer and get your consumer key:
 
@@ -17,34 +17,32 @@ Welcome! This page is about the **CNBV** Open Finance API sandbox.
 
         username / password : Cliente_uno / publicuserslongpass
 
-
 4) Example App to view the above data:
 
 	https://sofit.ofpilot.com
 
-5) Authentication
 
-OAuth2
+5) OAuth2
 
 	https://apiexplorer.ofpilot.com/glossary#authorization-server-api
 	
-OAuth2 & Open ID Connect with Google
+6) OAuth2 & Open ID Connect with Google
 	
 	https://apiexplorer.ofpilot.com/glossary#OAuth-2-with-Google
 
-OAuth1.0a
+7) OAuth1.0a
 
 	https://apiexplorer.ofpilot.com/glossary#OAuth-1.0a
 	
-Direct Login
+8) Direct Login
 
 	https://apiexplorer.ofpilot.com/glossary#Direct-Login
 	
-6) Mutual TLS
+8) Mutual TLS
 
 	To obtain a certificate to enable your App with MTLS, contact support below: 
 
 
-5) Public Support
+9) Support
 
 	https://chat.openbankproject.com/channel/ofpilot-support
