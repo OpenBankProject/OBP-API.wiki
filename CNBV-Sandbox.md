@@ -2,7 +2,7 @@
 
 Welcome! This page is about the **CNBV** Open Finance API sandbox.
 
-For an introduction and the dummy user accounts, please see
+Dummy users/customer logins with access to banking data on the sandbox can be found here:
 
 https://apisandbox.ofpilot.com/introduction#credenciales
 
