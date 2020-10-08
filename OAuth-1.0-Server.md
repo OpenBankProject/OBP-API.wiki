@@ -31,7 +31,7 @@ The **BASE-URL** alias in the following URLs must be replaced by __https://api.o
 ## Step 1 : Obtaining a request token :
 To start a sign in flow, the application must obtain a request token by sending a signed message to : 
 
-_POST **BASE-URL**/oauth/initiate_ with the following parameters : 
+_POST **BASE-URL**/oauth/initiate_ with the following protocol parameters : 
 
 * **oauth_callback**:  an absolute URI back to which the server will redirect the resource owner (user) when Authorization step is completed. If the application is unable to receive callbacks the parameter value MUST be set to “oob” (case sensitive), to indicate an out-of-band configuration.
 
@@ -46,6 +46,8 @@ _POST **BASE-URL**/oauth/initiate_ with the following parameters :
 * **oauth_timestamp** : The timestamp value MUST be a positive integer and is expressed in the number of seconds since January 1, 1970 00:00:00 GMT.
 
 * **oauth_version** : OPTIONAL.  If present, MUST be set to "1.0".  Provides the version of the authentication process as defined in the [OAuth 1.0 protocol specification](http://tools.ietf.org/html/rfc5849).
+
+The client adds the protocol parameters to the request using the OAuth HTTP "Authorization" header field:
 
 **Example :**
 
