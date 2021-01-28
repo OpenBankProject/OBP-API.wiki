@@ -193,7 +193,7 @@ POST&https%3A%2F%2Fapi.openbankproject.com&oauth_consumer_key%3D91919%26oauth_no
    3.  The name of each parameter is concatenated to its corresponding value using an "=" character     (ASCII code 61) as a separator, even if the value is empty. 
    4.  The sorted name/value pairs are concatenated together into a single string by using an "&"   character (ASCII code 38) as separator.
 
-## B)  Signing the request :
+## b)  Signing the request :
 
 The Open Bank Project OAuth 1.0 implementation uses the “HMAC-SHA1” and “HMAC-SHA256” as signing methods. 
 The key to sign the base string is the concatenation of the consumer secret and the token secret with the “&” character in the middle like this: oauth_consumer_secret&oauth_token_secret, in the first step the application does not have yet a token so it will be an empty string.  
