@@ -26,7 +26,7 @@ Login with the credentials below or more examples below
 
 
 
-4) The latest (at 27 Jan 2019) STABLE and DRAFT APIs endpoints are:
+4) The latest DRAFT and STABLE APIs endpoints are:
 
 https://ifcsandbox.openbankproject.com/obp/v4.0.0
 
