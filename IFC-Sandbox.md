@@ -151,81 +151,236 @@ Here are some simulated customer logins to test your App / Authentication flow
 
 (use [API Explorer](https://ifcsandbox-explorer.openbankproject.com) to see which banks each user has accounts at): 
 
+  "users":[
     {
-      "user_name":"Robert.Uk.33",
-      "password":"X!9664614a",
-      "email":"robert.uk.33@x.y"
+      "user_name":"Robert.Uk.02",
+      "password":"X!6c22bdd0",
+      "email":"robert.uk.02@x.y"
     },
     {
-      "user_name":"Susan.Uk.33",
-      "password":"X!5b6825dc",
-      "email":"susan.uk.33@x.y"
+      "user_name":"Susan.Uk.02",
+      "password":"X!db77f9dd",
+      "email":"susan.uk.02@x.y"
     },
     {
-      "user_name":"Anil.Uk.33",
-      "password":"X!41f61aee",
-      "email":"anil.uk.33@x.y"
+      "user_name":"Anil.Uk.02",
+      "password":"X!c5e1f065",
+      "email":"anil.uk.02@x.y"
     },
     {
-      "user_name":"Ellie.Uk.33",
-      "password":"X!42ff3b28",
-      "email":"ellie.uk.33@x.y"
+      "user_name":"Ellie.Uk.02",
+      "password":"X!6817467d",
+      "email":"ellie.uk.02@x.y"
     },
     {
-      "user_name":"Rosalie.Uk.33",
-      "password":"X!e26e9109",
-      "email":"rosalie.uk.33@x.y"
+      "user_name":"Rosalie.Uk.02",
+      "password":"X!e927257e",
+      "email":"rosalie.uk.02@x.y"
     },
     {
-      "user_name":"Chris.Uk.33",
-      "password":"X!de0b53a5",
-      "email":"chris.uk.33@x.y"
+      "user_name":"Chris.Uk.02",
+      "password":"X!da99889e",
+      "email":"chris.uk.02@x.y"
     },
     {
-      "user_name":"Dennis.Uk.33",
-      "password":"X!b44b40f9",
-      "email":"dennis.uk.33@x.y"
+      "user_name":"Dennis.Uk.02",
+      "password":"X!da78337b",
+      "email":"dennis.uk.02@x.y"
     },
     {
-      "user_name":"Jane.Uk.33",
-      "password":"X!b1171035",
-      "email":"jane.uk.33@x.y"
+      "user_name":"Jane.Uk.02",
+      "password":"X!2a7f4a22",
+      "email":"jane.uk.02@x.y"
     },
     {
-      "user_name":"Emma.Uk.33",
-      "password":"X!b7fc4a34",
-      "email":"emma.uk.33@x.y"
+      "user_name":"Emma.Uk.02",
+      "password":"X!e4bd31a3",
+      "email":"emma.uk.02@x.y"
     },
     {
-      "user_name":"Sebastien.Uk.33",
-      "password":"X!4ccfa66a",
-      "email":"sebastien.uk.33@x.y"
+      "user_name":"Sebastien.Uk.02",
+      "password":"X!7849fa7c",
+      "email":"sebastien.uk.02@x.y"
     },
     {
-      "user_name":"Wim.Uk.33",
-      "password":"X!8fb751cf",
-      "email":"wim.uk.33@x.y"
+      "user_name":"Wim.Uk.02",
+      "password":"X!7321f8da",
+      "email":"wim.uk.02@x.y"
     },
     {
-      "user_name":"Simon.Uk.33",
-      "password":"X!ef07efd0",
-      "email":"simon.uk.33@x.y"
+      "user_name":"Simon.Uk.02",
+      "password":"X!62ebee42",
+      "email":"simon.uk.02@x.y"
     },
     {
-      "user_name":"Jean-paul.Uk.33",
-      "password":"X!c913ae5f",
-      "email":"jean-paul.uk.33@x.y"
+      "user_name":"Jean.paul.Uk.02",
+      "password":"X!be8006c6",
+      "email":"jean.paul.uk.02@x.y"
     },
     {
-      "user_name":"Elise.Uk.33",
-      "password":"X!9b2f9d85",
-      "email":"elise.uk.33@x.y"
+      "user_name":"Elise.Uk.02",
+      "password":"X!e47bb5f1",
+      "email":"elise.uk.02@x.y"
     },
     {
-      "user_name":"Eleanor.Uk.33",
-      "password":"X!172c98c0",
-      "email":"eleanor.uk.33@x.y"
+      "user_name":"Eleanor.Uk.02",
+      "password":"X!fd910cc3",
+      "email":"eleanor.uk.02@x.y"
     },
+    {
+      "user_name":"Thiago.Ifc.02",
+      "password":"X!1cde22f7",
+      "email":"thiago.ifc.02@x.y"
+    },
+    {
+      "user_name":"Camila.Ifc.02",
+      "password":"X!da5ff680",
+      "email":"camila.ifc.02@x.y"
+    },
+    {
+      "user_name":"Timo.Ifc.02",
+      "password":"X!0647b5c3",
+      "email":"timo.ifc.02@x.y"
+    },
+    {
+      "user_name":"Isabella.Ifc.02",
+      "password":"X!47793e57",
+      "email":"isabella.ifc.02@x.y"
+    },
+    {
+      "user_name":"Daniela.Ifc.02",
+      "password":"X!d1e184bc",
+      "email":"daniela.ifc.02@x.y"
+    },
+    {
+      "user_name":"Santiago.Ifc.02",
+      "password":"X!9676657a",
+      "email":"santiago.ifc.02@x.y"
+    },
+    {
+      "user_name":"Dylan.Ifc.02",
+      "password":"X!b14e118f",
+      "email":"dylan.ifc.02@x.y"
+    },
+    {
+      "user_name":"Mariana.Ifc.02",
+      "password":"X!967ff38a",
+      "email":"mariana.ifc.02@x.y"
+    },
+    {
+      "user_name":"Emma.Ifc.02",
+      "password":"X!485b37ab",
+      "email":"emma.ifc.02@x.y"
+    },
+    {
+      "user_name":"Sebastian.Ifc.02",
+      "password":"X!2b918944",
+      "email":"sebastian.ifc.02@x.y"
+    },
+    {
+      "user_name":"Gonzalo.Ifc.02",
+      "password":"X!0e7914d7",
+      "email":"gonzalo.ifc.02@x.y"
+    },
+    {
+      "user_name":"Simon.Ifc.02",
+      "password":"X!9e51b24c",
+      "email":"simon.ifc.02@x.y"
+    },
+    {
+      "user_name":"Matias.Ifc.02",
+      "password":"X!7d2b52b1",
+      "email":"matias.ifc.02@x.y"
+    },
+    {
+      "user_name":"Elisa.Ifc.02",
+      "password":"X!5395668c",
+      "email":"elisa.ifc.02@x.y"
+    },
+    {
+      "user_name":"Eleanor.Ifc.02",
+      "password":"X!16963999",
+      "email":"eleanor.ifc.02@x.y"
+    },
+    {
+      "user_name":"Thiago.Tuya.02",
+      "password":"X!3ca6cd9b",
+      "email":"thiago.tuya.02@x.y"
+    },
+    {
+      "user_name":"Camila.Tuya.02",
+      "password":"X!6ec297bc",
+      "email":"camila.tuya.02@x.y"
+    },
+    {
+      "user_name":"Timo.Tuya.02",
+      "password":"X!db912a57",
+      "email":"timo.tuya.02@x.y"
+    },
+    {
+      "user_name":"Isabella.Tuya.02",
+      "password":"X!1998a483",
+      "email":"isabella.tuya.02@x.y"
+    },
+    {
+      "user_name":"Daniela.Tuya.02",
+      "password":"X!f8f7382f",
+      "email":"daniela.tuya.02@x.y"
+    },
+    {
+      "user_name":"Santiago.Tuya.02",
+      "password":"X!7b358182",
+      "email":"santiago.tuya.02@x.y"
+    },
+    {
+      "user_name":"Dylan.Tuya.02",
+      "password":"X!69250a35",
+      "email":"dylan.tuya.02@x.y"
+    },
+    {
+      "user_name":"Mariana.Tuya.02",
+      "password":"X!11e3cf7b",
+      "email":"mariana.tuya.02@x.y"
+    },
+    {
+      "user_name":"Emma.Tuya.02",
+      "password":"X!5da5c661",
+      "email":"emma.tuya.02@x.y"
+    },
+    {
+      "user_name":"Sebastian.Tuya.02",
+      "password":"X!f7ec7c2c",
+      "email":"sebastian.tuya.02@x.y"
+    },
+    {
+      "user_name":"Gonzalo.Tuya.02",
+      "password":"X!b5dd5964",
+      "email":"gonzalo.tuya.02@x.y"
+    },
+    {
+      "user_name":"Simon.Tuya.02",
+      "password":"X!4aba33c4",
+      "email":"simon.tuya.02@x.y"
+    },
+    {
+      "user_name":"Matias.Tuya.02",
+      "password":"X!c98cee70",
+      "email":"matias.tuya.02@x.y"
+    },
+    {
+      "user_name":"Elisa.Tuya.02",
+      "password":"X!68be296e",
+      "email":"elisa.tuya.02@x.y"
+    },
+    {
+      "user_name":"Eleanor.Tuya.02",
+      "password":"X!a017d1a5",
+      "email":"eleanor.tuya.02@x.y"
+    }
+  ]
+
+
+
 ---
 To get different logins just for you / your team please ask a member of the Open Bank Project team. 
 
