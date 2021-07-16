@@ -151,6 +151,7 @@ Here are some simulated customer logins to test your App / Authentication flow
 
 (use [API Explorer](https://ifcsandbox-explorer.openbankproject.com) to see which banks each user has accounts at): 
 
+`
   "users":[
     {
       "user_name":"Robert.Uk.02",
@@ -378,7 +379,7 @@ Here are some simulated customer logins to test your App / Authentication flow
       "email":"eleanor.tuya.02@x.y"
     }
   ]
-
+`
 
 
 ---
