@@ -22,10 +22,6 @@ Login with the credentials below or more examples below
  
         username / password : Robert.Uk.33 / X!9664614a
 
-
-
-
-
 4) The latest DRAFT and STABLE APIs endpoints are:
 
 https://ifcsandbox.openbankproject.com/obp/v4.0.0
@@ -36,6 +32,9 @@ https://ifcsandbox.openbankproject.com/obp/v3.1.0
 
 Join our slack channel via this link: https://slack.openbankproject.com/
 
+6) Swagger:
+
+The Swagger file of the Colombian Open Banking OBP APIs can be found here: https://static.openbankproject.com/ifc/swagger/OBP-Bank-Product-Swagger-20210910-16 43.json
 
 Now,
 
@@ -388,7 +387,6 @@ To get different logins just for you / your team please ask a member of the Open
 You can use this [application](https://ifcsandbox-sofit.openbankproject.com) which also uses OAuth to browse your transaction data (use the above username/passwords).
 
 #### Questions / Contact?
-
 
 * To contact Open Bank Project use:
 
