@@ -1,3 +1,23 @@
+getBanks:
+
+`curl --location --request GET 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks'`
+
+getBank: (replace BANGANADERO with your BANK_ID)
+
+`curl --location --request GET 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANGANADERO'`
+
+getProducts:
+
+`curl --location --request GET 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANGANADERO/products'`
+
+getProduct:
+
+`curl --location --request GET 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANGANADERO/products'`
+
+getProductFees:
+
+`curl --location --request GET 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANGANADERO/products/1200/fees'`
+
 create Product: ( replace YOURTOKEN, BANK_ID, PRODCUCT_CODE)
 
 `curl --location --request PUT 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANK_ID/products/PRODUCT_ID' \
