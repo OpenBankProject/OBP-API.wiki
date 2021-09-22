@@ -6,17 +6,35 @@ getBank: (replace BANGANADERO with your BANK_ID)
 
 `curl --location --request GET 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANGANADERO'`
 
-getProducts:
+getProducts: (replace BANGANADERO with your BANK_ID)
 
 `curl --location --request GET 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANGANADERO/products'`
 
-getProduct:
+getProduct: (replace BANGANADERO, 1200  with your BANK_ID, PRODUCT_CODE)
 
-`curl --location --request GET 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANGANADERO/products'`
+`curl --location --request GET 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANGANADERO/products/1200'`
 
 getProductFees:
 
 `curl --location --request GET 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANGANADERO/products/1200/fees'`
+
+createBank: ( replace YOURTOKEN)
+
+`curl --location --request POST 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: DirectLogin token=YOURTOKEN' \
+--data-raw '{
+    "id": "OBP_DEFAULT_BANK_ID",
+    "short_name": "obp",
+    "full_name": "obp",
+    "logo": "https://static.openbankproject.com/whatever",
+    "website": "https://www.openbankproject.com",
+    "bank_routings": [{
+        "scheme": "OBP",
+        "address": "OBP_DEFAULT_BANK"
+    }]
+}
+'`
 
 create Product: ( replace YOURTOKEN, BANK_ID, PRODCUCT_CODE)
 
