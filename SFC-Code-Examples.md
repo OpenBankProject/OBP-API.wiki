@@ -1,6 +1,6 @@
 create Product: ( replace YOURTOKEN, BANK_ID, PRODCUCT_CODE)
 
-curl --location --request PUT 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANK_ID/products/PRODUCT_ID' \
+`curl --location --request PUT 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANK_ID/products/PRODUCT_ID' \
 --header 'Content-Type: application/json' \
 --header 'Authorization: DirectLogin token=YOURTOKEN' \
 --data-raw '{
@@ -15,7 +15,7 @@ curl --location --request PUT 'https://ifcsandbox.openbankproject.com//obp/v4.0.
             "name": "TESOBE"
         }
     }
-}'
+}'`
 
 
 createFee ( replace YOURTOKEN, BANK_ID, PRODCUCT_CODE)
