@@ -1,5 +1,5 @@
 # Where does the data come from:
-## Bank
+## Bank:
 
 ```
 {
@@ -22,6 +22,30 @@
     ]
 }
 ```
+
+## Product:
+
+```
+{
+    "bank_id": "BANGANADERO", <- Obp bank_id, comming from rt1 ( see 'Bank' above)
+    "product_code": "1200",  <- data dictionary
+    "parent_product_code": "PRODUCTOS_Y_SERVICIOS_FINANCIEROS_MINORISTAS", <- data dictionary
+    "name": "CUENTA_DE_AHORRO",  <- rt4  field 5 Código de la Unidad de Captura , field 6 (Código de la Subcuenta), mapped against F365
+    "more_info_url": null,
+    "terms_and_conditions_url": null,
+    "description": null,
+    "meta": {
+        "license": {
+            "id": "ODbL",    <- The License that applies to the product data.
+            "name": "Open Database License"
+        }
+    },
+    "attributes": [],
+    "fees": [ List of fees, see 'Fee" below
+    ]
+}
+```
+
 ## Fee:
 
 ```
