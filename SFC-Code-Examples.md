@@ -64,6 +64,8 @@
 ```
 # Code examples
 
+## Get data
+
 getBanks:
 
 `curl --location --request GET 'https://ifcsandbox.openbankproject.com/obp/v4.0.0/banks'`
@@ -83,6 +85,13 @@ getProduct: (replace BANGANADERO, 1200  with your BANK_ID, PRODUCT_CODE)
 getProductFees:
 
 `curl --location --request GET 'https://ifcsandbox.openbankproject.com/obp/v4.0.0/banks/BANGANADERO/products/1200/fees'`
+
+## Upload data
+
+create Authorization Token (YOURTOKEN): ( replace YOUR_USER_NAME, YOUR_PASSWORD, YOUR_CONSUMER_KEY)
+
+`curl --location --request POST 'https://ifcsandbox.openbankproject.com/my/logins/direct' \
+--header 'Authorization: DirectLogin username="YOUR_USER_NAME",password="YOUR_PASSWORD",consumer_key=YOUR_CONSUMER_KEY'`
 
 createBank: ( replace YOURTOKEN)
 
