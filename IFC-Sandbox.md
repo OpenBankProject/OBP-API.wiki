@@ -30,7 +30,7 @@ https://ifcsandbox.openbankproject.com/obp/v3.1.0
 
 5) Questions:
 
-Join our chat channel via this link: https://chat.openbankproject.com/
+Join our Slack channel via this link: https://slack.openbankproject.com/
 
 ### Colombian SFC Open Banking OBP APIs:
 
