@@ -101,6 +101,24 @@ createBank: ( replace YOURTOKEN)
     }]
 }'`
 
+create Entitlements for managing bank data: replace USER_ID with your user_id. replace BANK_ID and YOURTOKEN.
+replace ROLE_NAME with the following one of the role names, call for each role name individually:
+'CanCreateBankAttribute',
+
+'CanCreateProduct',
+'CanCreateProductFee',
+'CanDeleteProductFee',
+'CanUpdateProductFee'
+
+
+`curl --location --request POST 'https://ifcsandbox.openbankproject.com//obp/v2.1.0/users/USER_ID/entitlements' \
+--header 'Content-Type: application/json' \
+--header 'Authorization: DirectLogin token=YOURTOKEN' \
+--data-raw '{
+    "bank_id": "BANK_ID",
+    "role_name": "ROLE_NAME"
+}'`
+
 create BankAttribute: (replace YOURTOKEN, BANK_ID)
 
 `curl --location --request POST 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANK_ID/attribute' \
@@ -112,7 +130,7 @@ create BankAttribute: (replace YOURTOKEN, BANK_ID)
     "is_active": true
 }'`
 
-create Product: ( replace YOURTOKEN, BANK_ID, PRODUCT_CODE)
+create or update Product: ( replace YOURTOKEN, BANK_ID, PRODUCT_CODE)
 
 `curl --location --request PUT 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANK_ID/products/PRODUCT_ID' \
 --header 'Content-Type: application/json' \
