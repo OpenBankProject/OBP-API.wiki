@@ -66,6 +66,8 @@
 
 ## Get data
 
+Postman collection can be found here: [https://static.openbankproject.com/ifc/SFC_Fees_API.postman_collection.json](https://static.openbankproject.com/ifc/SFC_Fees_API.postman_collection.json)
+
 getBanks:
 
 `curl --location --request GET 'https://ifcsandbox.openbankproject.com/obp/v4.0.0/banks'`
