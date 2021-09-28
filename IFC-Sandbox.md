@@ -30,13 +30,13 @@ https://ifcsandbox.openbankproject.com/obp/v3.1.0
 
 5) Questions:
 
-Join our slack channel via this link: https://slack.openbankproject.com/
+Join our chat channel via this link: https://chat.openbankproject.com/
 
-6) Swagger:
+#### Draft Colombian SFC Open Banking OBP APIs:
 
 The Swagger file of the Colombian Open Banking OBP APIs can be found here: https://static.openbankproject.com/ifc/swagger/OBP-Bank-Product-Swagger-20210910-16_43.json
 
-7) SFC Code Examples:
+SFC Code Examples:
 https://github.com/OpenBankProject/OBP-API/wiki/SFC-Code-Examples
 
 
