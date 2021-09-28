@@ -99,10 +99,20 @@ createBank: ( replace YOURTOKEN)
         "scheme": "OBP",
         "address": "OBP_DEFAULT_BANK"
     }]
-}
-'`
+}'`
 
-create Product: ( replace YOURTOKEN, BANK_ID, PRODCUCT_CODE)
+create BankAttribute: (replace YOURTOKEN, BANK_ID)
+
+`curl --location --request POST 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANK_ID/attribute' \
+--header 'Authorization: DirectLogin token=YOURTOKEN' \
+--data-raw '{
+    "name": "TAX_ID",
+    "type": "STRING",
+    "value": "1234567-8",
+    "is_active": true
+}'`
+
+create Product: ( replace YOURTOKEN, BANK_ID, PRODUCT_CODE)
 
 `curl --location --request PUT 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANK_ID/products/PRODUCT_ID' \
 --header 'Content-Type: application/json' \
