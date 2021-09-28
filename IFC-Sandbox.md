@@ -36,6 +36,8 @@ Join our Slack channel via this link: https://slack.openbankproject.com/
 
 The Swagger file of the Colombian Open Banking OBP APIs can be found here: https://static.openbankproject.com/ifc/swagger/OBP-Bank-Product-Swagger-20210910-16_43.json
 
+A copy of the SFC Swagger file has been uploaded here: https://app.swaggerhub.com/apis/tesobeobp/sfc-fees_api/v4.0.0
+
 SFC Code Examples:
 https://github.com/OpenBankProject/OBP-API/wiki/SFC-Code-Examples
 
