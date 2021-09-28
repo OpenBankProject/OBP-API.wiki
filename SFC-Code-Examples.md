@@ -66,27 +66,27 @@
 
 getBanks:
 
-`curl --location --request GET 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks'`
+`curl --location --request GET 'https://ifcsandbox.openbankproject.com/obp/v4.0.0/banks'`
 
 getBank: (replace BANGANADERO with your BANK_ID)
 
-`curl --location --request GET 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANGANADERO'`
+`curl --location --request GET 'https://ifcsandbox.openbankproject.com/obp/v4.0.0/banks/BANGANADERO'`
 
 getProducts: (replace BANGANADERO with your BANK_ID)
 
-`curl --location --request GET 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANGANADERO/products'`
+`curl --location --request GET 'https://ifcsandbox.openbankproject.com/obp/v4.0.0/banks/BANGANADERO/products'`
 
 getProduct: (replace BANGANADERO, 1200  with your BANK_ID, PRODUCT_CODE)
 
-`curl --location --request GET 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANGANADERO/products/1200'`
+`curl --location --request GET 'https://ifcsandbox.openbankproject.com/obp/v4.0.0/banks/BANGANADERO/products/1200'`
 
 getProductFees:
 
-`curl --location --request GET 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANGANADERO/products/1200/fees'`
+`curl --location --request GET 'https://ifcsandbox.openbankproject.com/obp/v4.0.0/banks/BANGANADERO/products/1200/fees'`
 
 createBank: ( replace YOURTOKEN)
 
-`curl --location --request POST 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks' \
+`curl --location --request POST 'https://ifcsandbox.openbankproject.com/obp/v4.0.0/banks' \
 --header 'Content-Type: application/json' \
 --header 'Authorization: DirectLogin token=YOURTOKEN' \
 --data-raw '{
@@ -111,7 +111,7 @@ replace ROLE_NAME with the following one of the role names, call for each role n
 'CanUpdateProductFee'
 
 
-`curl --location --request POST 'https://ifcsandbox.openbankproject.com//obp/v2.1.0/users/USER_ID/entitlements' \
+`curl --location --request POST 'https://ifcsandbox.openbankproject.com/obp/v2.1.0/users/USER_ID/entitlements' \
 --header 'Content-Type: application/json' \
 --header 'Authorization: DirectLogin token=YOURTOKEN' \
 --data-raw '{
@@ -121,7 +121,7 @@ replace ROLE_NAME with the following one of the role names, call for each role n
 
 create BankAttribute: (replace YOURTOKEN, BANK_ID)
 
-`curl --location --request POST 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANK_ID/attribute' \
+`curl --location --request POST 'https://ifcsandbox.openbankproject.com/obp/v4.0.0/banks/BANK_ID/attribute' \
 --header 'Authorization: DirectLogin token=YOURTOKEN' \
 --data-raw '{
     "name": "TAX_ID",
@@ -132,19 +132,19 @@ create BankAttribute: (replace YOURTOKEN, BANK_ID)
 
 create or update Product: ( replace YOURTOKEN, BANK_ID, PRODUCT_CODE)
 
-`curl --location --request PUT 'https://ifcsandbox.openbankproject.com//obp/v4.0.0/banks/BANK_ID/products/PRODUCT_ID' \
+`curl --location --request PUT 'https://ifcsandbox.openbankproject.com/obp/v4.0.0/banks/BANK_ID/products/PRODUCT_ID' \
 --header 'Content-Type: application/json' \
 --header 'Authorization: DirectLogin token=YOURTOKEN' \
 --data-raw '{
-    "parent_product_code": "no-example-provided",
-    "name": "no-example-provided",
+    "parent_product_code": "PRODUCTOS_Y_SERVICIOS_FINANCIEROS_MINORISTAS",
+    "name": "CUENTA_DE_AHORRO",
     "more_info_url": "no-example-provided",
     "terms_and_conditions_url": "no-example-provided",
     "description": "no-example-provided",
     "meta": {
         "license": {
-            "id": "5",
-            "name": "TESOBE"
+            "id": "ODbL",
+            "name": "Open Database License"
         }
     }
 }'`
