@@ -32,7 +32,7 @@ https://ifcsandbox.openbankproject.com/obp/v3.1.0
 
 Join our chat channel via this link: https://chat.openbankproject.com/
 
-#### Draft Colombian SFC Open Banking OBP APIs:
+### Colombian SFC Open Banking OBP APIs:
 
 The Swagger file of the Colombian Open Banking OBP APIs can be found here: https://static.openbankproject.com/ifc/swagger/OBP-Bank-Product-Swagger-20210910-16_43.json
 
