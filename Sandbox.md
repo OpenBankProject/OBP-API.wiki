@@ -120,10 +120,6 @@ Use the [OBP API Explorer](https://apiexplorersandbox.openbankproject.com) to br
 * [Bank X](https://apiexplorersandbox.openbankproject.com/?bank_id=obp-bankx-n)
 * [Bank Y](https://apiexplorersandbox.openbankproject.com/?bank_id=obp-banky-n) 
 
-#### Public Data
-Some sandbox data has a public view available, which does not require OAuth to access. For example, here is a list of transactions: 
-https://apisandbox.openbankproject.com/obp/v1.2.1/banks/rbs/accounts/savings-kids-john/public/transactions
-
 
 #### Important Note to Developers:
 In order to build and test your Apps, you will use **two** different logins:
