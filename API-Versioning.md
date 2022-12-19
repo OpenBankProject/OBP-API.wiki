@@ -11,7 +11,9 @@ The latest version on develop branch is likely to be BLEEDING-EDGE.
 
 We try to introduce a limited number of end-points per version so that each version can stabalise in a reasonable time.
 
-Once an API version (say 1.4.0) is marked as STABLE, we won't introduce any breaking changes to it. What, then, do we consider to be "non breaking" changes? 
+Once an API version (say 1.4.0) is marked as STABLE, we won't introduce any breaking changes to it. In fact, shortly after marking a version STABLE, we "freeze" (see README) the version which will cause automated tests to fail if a developer tries to introduce changes that change the internal Scala case classes etc. 
+
+What, do we consider to be "non breaking" changes? 
 
 ## Which changes are allowed for a STABLE version? 
 
